@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>AI Dictionary · TÜV AUSTRIA</title>
+    <meta name="description" content="The AI terms you meet at work, explained in plain language. For AI ambassadors and employees of TÜV AUSTRIA, with add-ons for Microsoft Copilot and agentic AI. Provided by dbrains academy." />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script>
+      try {
+        const t = localStorage.getItem("theme");
+        if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="loader" class="loader" aria-hidden="true">
+      <div class="loader-inner">
+        <img class="loader-logo" src="./tuv-austria-logo.png" alt="TÜV AUSTRIA" width="492" height="285" />
+        <h1 class="loader-title" id="loader-title">AI Dictionary</h1>
+        <div class="loader-bar"><span id="loader-fill"></span></div>
+        <p class="loader-by" id="loader-by">provided by dbrains academy</p>
+      </div>
+    </div>
+    <div id="graph" aria-label="Network of terms"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="search" id="search">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="search-input" type="search" placeholder="Search a term …" autocomplete="off" aria-label="Search a term" />
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </div>
+      <div class="topbar-right">
+        <div class="lang" role="group" aria-label="Language">
+          <button id="lang-en" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button id="lang-de" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+        <button id="btn-theme" class="iconbtn" aria-label="Toggle light/dark" title="Light/Dark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4V2M12 22v-2M4 12H2M22 12h-2M5.6 5.6L4.2 4.2M19.8 19.8l-1.4-1.4M5.6 18.4l-1.4 1.4M19.8 4.2l-1.4 1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+        <button id="btn-info" class="iconbtn" aria-label="Info" title="Info">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.5v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="brand">
+      <a href="https://www.tuv.at" target="_blank" rel="noopener" class="brand-link brand-client" aria-label="TÜV AUSTRIA">
+        <img class="brand-logo" src="./tuv-austria-logo.png" alt="TÜV AUSTRIA" width="492" height="285" />
+      </a>
+      <div class="brand-title" id="brand-title">AI Dictionary</div>
+      <a href="https://dbrains.academy" target="_blank" rel="noopener" class="brand-link brand-by" aria-label="dbrains academy">
+        <span id="brand-by">provided by</span>
+        <img class="by-logo logo-light" src="./dbrains-light.svg" alt="dbrains academy" width="873" height="228" />
+        <img class="by-logo logo-dark" src="./dbrains-dark.svg" alt="" width="873" height="228" aria-hidden="true" />
+      </a>
+    </div>
+
+    <nav class="legend" id="legend" aria-label="Chapters"></nav>
+
+    <div class="hint" id="hint">Drag to rotate · Scroll to zoom · Click a term</div>
+
+    <aside id="panel" class="panel" hidden aria-live="polite">
+      <div class="panel-head">
+        <div class="panel-chapter"><span id="p-chapter"></span><span class="panel-count"><strong id="p-index"></strong> / <span id="p-total"></span></span></div>
+        <button id="btn-close" class="iconbtn small" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      </div>
+      <div class="panel-body">
+        <p class="p-pack" id="p-pack" hidden></p>
+        <h1 id="p-title"></h1>
+        <p class="p-english" id="p-english"></p>
+        <p class="p-desc" id="p-desc"></p>
+        <section>
+          <h2 class="eyebrow" id="l-explain">Explanation</h2>
+          <div class="prose" id="p-html"></div>
+        </section>
+        <section id="p-misc-wrap">
+          <h2 class="eyebrow" id="l-misc">Common misconception</h2>
+          <p class="prose" id="p-misc"></p>
+        </section>
+        <section id="p-dialog-wrap">
+          <h2 class="eyebrow" id="l-dialog">In practice</h2>
+          <div class="dialog" id="p-dialog"></div>
+        </section>
+        <section id="p-links-wrap">
+          <h2 class="eyebrow" id="l-links">Connected with</h2>
+          <div class="chips" id="p-links"></div>
+        </section>
+        <section id="p-packlinks-wrap" hidden>
+          <h2 class="eyebrow" id="l-packlinks"></h2>
+          <div class="chips" id="p-packlinks"></div>
+          <button class="btn ghost" id="p-packlinks-enable" hidden></button>
+        </section>
+        <div class="actions">
+          <a id="p-read" class="btn primary" target="_blank" rel="noopener">Read in the dictionary</a>
+          <button id="p-share" class="btn">Copy link</button>
+          <button id="p-copy" class="btn">Copy Markdown</button>
+        </div>
+        <div class="pager">
+          <button id="p-prev" class="btn ghost"></button>
+          <button id="p-next" class="btn ghost"></button>
+        </div>
+      </div>
+    </aside>
+
+    <div id="info" class="modal" hidden>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="info-title">
+        <button id="btn-info-close" class="iconbtn small modal-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="eyebrow" id="info-eyebrow">About</p>
+        <h2 id="info-title">AI Dictionary</h2>
+        <div id="info-body"></div>
+        <div class="chips">
+          <a class="chip" href="https://www.tuv.at" target="_blank" rel="noopener">tuv.at ↗</a>
+          <a class="chip" href="https://dbrains.academy" target="_blank" rel="noopener">dbrains.academy ↗</a>
+          <a class="chip" id="info-repo" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+        <p class="eyebrow" style="margin-top:1.5rem" id="info-license-label">License</p>
+        <p class="muted" id="info-license"></p>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" hidden></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

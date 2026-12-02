@@ -1,0 +1,16 @@
+name: Check entries
+
+on:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm run validate -- --require-en
+      - run: npm run generate && git diff --exit-code README.md README.de.md README-copilot.md README-copilot.de.md README-agentic.md README-agentic.de.md || (echo "README files are out of date. Run 'npm run generate'." && exit 1)
