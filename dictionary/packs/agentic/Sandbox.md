@@ -1,22 +1,23 @@
 ---
 description: Abgeschirmte Umgebung mit Testdaten und eingeschränkten Rechten, in der ein Agent arbeitet, ohne Produktivsysteme zu erreichen
-aliases: [Testumgebung]
+english: Sandbox
+aliases: [Testumgebung, Sandbox-Umgebung]
 ---
 
-Eine Sandbox (Testumgebung) ist ein abgeschirmter Bereich, in dem ein [Agent](./Agent.md) arbeiten kann, ohne echte Systeme zu erreichen. Er bekommt Testdaten statt Kundendaten, eingeschränkte Rechte statt deiner Rechte und keinen Zugang zu Produktivsystemen wie dem echten SharePoint, dem CRM oder dem Mailserver.
+Eine Sandbox ist ein abgeschirmter Bereich, in dem ein [Agent](./Agent.md) arbeiten kann, ohne echte Systeme zu erreichen. Er bekommt dort Testdaten statt Kundendaten, eingeschränkte Rechte statt deiner Rechte und keinen Zugang zu Produktivsystemen wie dem echten SharePoint, dem CRM oder dem Mailserver.
 
-Der Name kommt vom Sandkasten: Was darin passiert, bleibt darin. Macht der Agent einen Fehler, löscht er den falschen Ordner oder schickt eine Mail an alle, dann trifft das Kopien, Testadressen oder ein leeres Konto. Nichts davon hat Folgen für Kunden, Kollegen oder die Buchhaltung. Das begrenzt den Schaden auf den Bereich, in dem ein Fehler nichts kostet, und genau dort probierst du Neues aus.
+Der Name kommt vom Sandkasten: Was darin passiert, bleibt darin. Wenn der Agent einen Fehler macht, einen falschen Ordner löscht oder eine Mail an alle schickt, trifft das Kopien, Testadressen oder ein leeres Konto. Genau dort probierst du Neues aus.
 
-Ein Beispiel: Die Personalabteilung will einen Agenten, der Bewerbungen aus dem Postfach sortiert und im Bewerberordner ablegt. Statt ihn gleich im echten SharePoint laufen zu lassen, richtet die IT einen Test-Tenant ein, also eine zweite, getrennte Microsoft-365-Umgebung mit zwanzig erfundenen Bewerbungen und einem Testpostfach. Dort läuft der Agent zwei Wochen. Legt er Dateien falsch ab oder verwechselt Namen, sieht man es, ohne dass echte Bewerberdaten betroffen sind. Erst danach bekommt er Zugriff auf das echte System, zunächst nur mit Leserechten.
+Ein Beispiel: Die Zertifizierungsstelle möchte einen Agenten, der eingehende Anträge aus dem Postfach sortiert und im richtigen Kundenordner ablegt. Statt ihn gleich auf die echten Daten loszulassen, stellt die IT eine eigene Umgebung in Copilot Studio bereit, dazu eine Test-Site in SharePoint mit zwanzig erfundenen Anträgen und ein Testpostfach. Dort läuft der Agent zwei Wochen. Legt er Dokumente falsch ab oder verwechselt er Namen, siehst du das, ohne dass ein echter Kunde betroffen ist. Erst danach bekommt er Zugriff auf das echte System, zunächst nur mit Leserechten.
 
-Technisch gibt es Sandboxes auf mehreren Ebenen. Coding-Agenten wie Claude Code oder GitHub Copilot führen Programme in einem abgeschotteten Container aus, der nach dem Lauf verschwindet. [Computer Use](./Computer Use.md) läuft idealerweise in einem eigenen Browser mit eigenem Konto. Copilot Studio und Microsoft 365 bieten Testumgebungen für Agenten, bevor sie für die Firma veröffentlicht werden. Immer gilt dasselbe Prinzip: getrennte Daten, getrennte Rechte, getrennte Wirkung.
+In der Microsoft-Welt gibt es Sandboxes auf mehreren Ebenen. Power Platform kennt einen Umgebungstyp, der tatsächlich Sandbox heißt: eine Nicht-Produktionsumgebung für Entwicklung und Test, die sich kopieren und zurücksetzen lässt. Agenten aus Copilot Studio werden am besten dort gebaut und erst dann in die Produktion übernommen (siehe [Environments und Solutions](./Environments und Solutions.md)). Der Microsoft Copilot Harness führt jede Aufgabe in einer eigenen Sandbox aus, einem abgeschotteten Container, in dem der Agent Dateien bearbeitet und Code ausführt (Stand Dezember 2026). Und [Computer Use](./Computer Use.md) läuft auf einem eigens eingerichteten Rechner, nicht auf deinem PC. Das Prinzip ist immer gleich: getrennte Daten, getrennte Rechte, getrennte Wirkung.
 
-Die Sandbox ist der natürliche erste Schritt, bevor der [Autonomiegrad](./Autonomiegrad.md) steigt. Was in der Sandbox zuverlässig funktioniert, darf nach und nach an echte Daten, am besten zuerst nur lesend und mit [Freigabe](./Freigabe.md) für alles, was schreibt. Eine Sandbox gehört deshalb zu den wichtigsten [Guardrails](./Guardrails.md).
+Die Sandbox ist der natürliche erste Schritt, bevor der [Autonomiegrad](./Autonomiegrad.md) steigt. Was in der Sandbox zuverlässig funktioniert, darf schrittweise an echte Daten, am besten zuerst lesend und mit [Freigabe](./Freigabe.md) für alles, was schreibt. Damit gehört die Sandbox zu den grundlegenden [Guardrails](./Guardrails.md).
 
-_Typischer Irrtum:_ Eine Kopie der echten Kundendatenbank ist keine Sandbox. Die Rechte sind zwar eingeschränkt, aber die [personenbezogenen Daten](./Personenbezogene Daten.md) sind echt, und ein [Datenabfluss](./Datenabfluss.md) wäre genauso schlimm wie im Produktivsystem.
+_Typischer Irrtum:_ Das Test Panel in Copilot Studio ist keine Sandbox. Ein Tool, das der Agent im Test aufruft, läuft wirklich, eine Testmail wird also wirklich verschickt und ein Testeintrag wirklich geschrieben. Erst eine eigene Umgebung mit Testdaten und Testverbindungen schirmt den Agenten ab.
 
 _Im Alltag:_
 
-> „Können wir den Rechnungsagenten nicht einfach im echten SharePoint testen? Dann sehen wir gleich, ob er funktioniert.“
+> „Können wir den Rechnungsagenten nicht einfach in der echten SharePoint-Bibliothek testen? Dann sehen wir gleich, ob es klappt.“
 >
-> „Lieber im Test-Tenant mit Kopien von zehn alten Rechnungen. Wenn er dort etwas falsch ablegt, kostet das nichts. Im echten System suchen wir danach wochenlang.“
+> „Lieber in der Testumgebung, auf einer Test-Site mit Kopien von zehn alten Rechnungen. Wenn er dort etwas falsch ablegt, kostet es nichts. In der echten Bibliothek suchen wir danach wochenlang.“

@@ -3,17 +3,15 @@ description: Antworten auf konkrete Dokumente oder Links stützen, sichtbar an Q
 aliases: [Quellenangabe, Zitate, Verweise]
 ---
 
-Grounding heißt, dass eine KI-Antwort auf konkrete Quellen gestützt ist (auf Deutsch etwa: Verankerung in Quellen): auf ein Dokument, eine Mail oder eine Webseite, die das Modell beim Antworten tatsächlich vor sich hatte. Sichtbar wird das an Quellenangaben, also Fußnoten, Links oder Dateinamen in der Antwort. Sie machen es möglich, die Aussage zu prüfen, statt sie glauben zu müssen.
+Grounding heißt, dass eine KI-Antwort auf konkrete Quellen gestützt ist (auf Deutsch etwa: Verankerung in Quellen): auf ein Dokument, eine Mail oder eine Webseite, die das Modell beim Antworten tatsächlich vor sich hatte. Sichtbar wird das an Quellenangaben, also nummerierten Verweisen, Links oder Dateinamen in der Antwort.
 
-Grounding entsteht, wenn das Modell mit Material arbeitet, das in den Chat geholt wurde. Bei der [Websuche](./Websuche.md) sind das gefundene Seiten, bei [RAG](./RAG.md) die herausgesuchten Dokumentabschnitte, beim Upload die angehängte Datei. Microsoft 365 Copilot ist nach eigener Beschreibung „grounded in Microsoft Graph“: Bevor er antwortet, holt er passende Mails, Dateien und Teams-Nachrichten aus eurer Microsoft-Umgebung und zeigt unter vielen Antworten nummerierte Verweise auf die verwendeten Quellen. ChatGPT, Gemini und Claude blenden bei Websuche Links ein.
+Grounding entsteht, wenn das Modell mit Material arbeitet, das in die Unterhaltung geholt wurde. Bei der [Websuche](./Websuche.md) sind das gefundene Seiten, bei [RAG](./RAG.md) die herausgesuchten Abschnitte, bei einem Anhang die Datei selbst. Microsoft Copilot kennt drei solche Quellen: Inhalte, die du anhängst oder nennst, das Web (Web-Grounding) und deine Arbeitsdaten (Work-Grounding), also deine Mails, Dateien, Chats und Besprechungen. Für Arbeitsdaten brauchst du eine Lizenz Microsoft 365 Copilot (Premium). Stand Dezember 2026 schaltest du sie über die Schaltfläche Work IQ oben im Chat ein und aus, sie hat die früheren Reiter „Work“ und „Web“ ersetzt. Die Websuche hat einen eigenen Schalter in den Chat-Einstellungen.
 
-Der Nutzen liegt auf der Hand. Ohne Quelle kannst du nur raten, ob eine Zahl aus dem aktuellen Vertrag oder aus dem [Trainingswissen](./Trainingswissen.md) des Modells stammt. Mit Quelle öffnest du das Dokument, suchst die Stelle und siehst in einer Minute, ob die Aussage stimmt. Das ist der Kern von [Human-in-the-Loop](./Human-in-the-Loop.md): nicht alles nachrechnen, aber die Herkunft kontrollieren, bevor etwas nach außen geht.
+Ohne Quelle kannst du nur raten, ob eine Zahl aus dem aktuellen Vertrag oder aus dem [Trainingswissen](./Trainingswissen.md) des Modells stammt. Mit Quelle öffnest du das Dokument, suchst die Stelle und siehst in einer Minute, ob die Aussage stimmt. Das ist [Human-in-the-Loop](./Human-in-the-Loop.md) in der Praxis: die Herkunft kontrollieren, bevor etwas nach außen geht.
 
-Vorsicht trotzdem: Auch Quellen können erfunden sein. Ein Modell ohne Websuche oder RAG hat kein Grounding und kann aus seinem Trainingswissen heraus überzeugend klingende Titel, Autoren und Links produzieren, die es nicht gibt. Das ist eine Form der [Halluzination](./Halluzination.md). Du erkennst es daran, dass der Link ins Leere führt, das Dokument nicht existiert oder die zitierte Stelle etwas anderes sagt. Deshalb die Regel: Link öffnen, Stelle lesen. Eine Quelle, die du nicht aufgerufen hast, ist keine Prüfung.
+Vorsicht trotzdem: Auch Quellen können erfunden sein. Ein Modell, das ohne Websuche, Arbeitsdaten oder angehängte Datei antwortet, hat kein Grounding und kann überzeugend klingende Titel, Autoren und Links produzieren, die es nicht gibt. Das ist eine Form der [Halluzination](./Halluzination.md). Deshalb die Regel: Link öffnen, Stelle lesen. Eine Quelle, die du nicht aufgerufen hast, ist keine Prüfung. Ein leiserer Fehler: Die Quelle existiert, aber sie ist die falsche, etwa eine alte Ausgabe oder ein Entwurf. Hier hilft ein Blick auf Datum und Dateipfad.
 
-Ein zweiter Fehler ist leiser. Die Quelle existiert, aber sie ist die falsche: eine alte Version, ein Entwurf, ein Dokument zu einem anderen Produkt. Hier hilft ein Blick auf Datum und Dateipfad.
-
-Im Alltag lohnt es sich, Grounding aktiv einzufordern. Ein Zusatz wie „Gib zu jeder Aussage an, aus welchem Dokument sie stammt“ im [Prompt](./Prompt.md) macht die Antwort prüfbar und zeigt, wo das Modell keine Grundlage hatte.
+Es lohnt sich, Grounding aktiv einzufordern. Zusätze im [Prompt](./Prompt.md) wie „Verwende nur diese Datei“ oder „Gib zu jeder Aussage an, aus welchem Dokument und Abschnitt sie stammt“ machen die Antwort prüfbar. Baust du einen Agenten in Copilot Studio, kannst du einen Schritt weiter gehen und die Einstellung „Allow ungrounded responses“ ausschalten. Der Agent antwortet dann nur, wenn er eine seiner Wissensquellen oder ein Tool verwendet hat.
 
 _Typischer Irrtum:_ „Wenn Links dabei sind, ist die Antwort belegt.“ Erst wenn du den Link geöffnet und die Stelle gefunden hast, ist sie belegt.
 
@@ -21,8 +19,4 @@ _Im Alltag:_
 
 > „Copilot sagt, die Lieferfrist wurde auf 14 Tage verkürzt, mit Quelle.“
 >
-> „Welche Datei zitiert er? Mach sie auf und schau, ob das die unterschriebene Version ist oder der Entwurf vom Einkauf.“
->
-> „Der Entwurf.“
->
-> „Dann ist die Antwort im Entwurf verankert, nicht im Vertrag. Frag nochmal nach der unterschriebenen Fassung.“
+> „Welche Datei zitiert er? Mach sie auf und schau, ob das der unterschriebene Vertrag ist oder der Entwurf vom Einkauf. Wenn es der Entwurf ist, nenn die unterschriebene Fassung mit dem Schrägstrich und frag nochmal.“

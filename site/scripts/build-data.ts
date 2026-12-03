@@ -4,7 +4,8 @@ import { marked } from "marked";
 import { LANGS, MARKERS, type Lang, parseCurriculum, loadEntry, slugify, dictDir, listPacks, entryExists, sectionTitle } from "../../internal/lib.ts";
 
 type Node = {
-  id: string; // slug of the German key, identical in every language
+  id: string; // slug of the English name, identical in every language
+  anchor: string; // heading anchor in the generated READMEs (slug of the German key)
   key: string; // German file name
   name: string; // display name in this language
   english?: string;
@@ -25,7 +26,7 @@ marked.use({
     link({ href, text }) {
       const m = href.match(/^\.\/(.+?)\.md$/);
       if (m) {
-        const slug = slugify(decodeURIComponent(m[1]));
+        const slug = idOf(decodeURIComponent(m[1]));
         return `<a href="?term=${slug}" data-term="${slug}">${text}</a>`;
       }
       return `<a href="${href}" target="_blank" rel="noopener">${text}</a>`;
@@ -34,6 +35,21 @@ marked.use({
 });
 
 const packs = listPacks();
+
+// Ids come from the English display name, so URLs read in English. Keys (file names) stay German.
+const ids = new Map<string, string>();
+for (const pack of [null, ...packs.map((p) => p.id)]) {
+  for (const term of parseCurriculum(pack).flatMap((s) => s.terms)) {
+    const name = entryExists(term, "en", pack) ? loadEntry(term, "en", pack).title : term;
+    const id = slugify(name);
+    const clash = [...ids.entries()].find(([, v]) => v === id);
+    if (clash) throw new Error(`Same id "${id}" for "${clash[0]}" and "${term}"`);
+    ids.set(term, id);
+  }
+}
+function idOf(key: string): string {
+  return ids.get(key) ?? slugify(key);
+}
 
 function buildLang(lang: Lang) {
   const markers = MARKERS[lang];
@@ -78,7 +94,8 @@ function buildLang(lang: Lang) {
         const encoded = md.trim().replace(/\]\(\.\/([^)]+?)\.md\)/g, (_x, f) => `](./${encodeURIComponent(f)}.md)`);
         const html = (marked.parse(encoded) as string).trim();
         nodes.push({
-          id: e.slug,
+          id: idOf(term),
+          anchor: e.slug,
           key: term,
           name: e.title,
           english: e.english,
@@ -90,19 +107,19 @@ function buildLang(lang: Lang) {
           html,
           misconception,
           dialogue,
-          links: e.links.map(slugify),
+          links: e.links.map(idOf),
           markdown: readFileSync(join(dictDir(useLang, pack), `${term}.md`), "utf8"),
         });
       }
     }
   }
 
-  const ids = new Set(nodes.map((n) => n.id));
+  const nodeIds = new Set(nodes.map((n) => n.id));
   const seen = new Set<string>();
   const links: { source: string; target: string }[] = [];
   for (const n of nodes) {
     for (const t of n.links) {
-      if (!ids.has(t) || t === n.id) continue;
+      if (!nodeIds.has(t) || t === n.id) continue;
       const key = [n.id, t].sort().join("|");
       if (seen.has(key)) continue;
       seen.add(key);

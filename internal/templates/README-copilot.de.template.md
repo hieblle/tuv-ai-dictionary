@@ -4,9 +4,9 @@
 
 Diese Erweiterung richtet sich an Menschen, die aktiv mit Microsoft Copilot arbeiten, eigene Agenten in Copilot Studio bauen oder Copilot im Unternehmen einführen und verwalten. Sie setzt die allgemeinen Begriffe aus dem Hauptwörterbuch voraus und verlinkt dorthin.
 
-Microsoft benennt Produkte und Funktionen oft um. Stand dieser Erweiterung: **November 2026**. Wenn dir eine veraltete Bezeichnung auffällt, freuen wir uns über einen Hinweis als Issue oder Pull Request.
+Microsoft benennt Produkte und Funktionen oft um. Stand dieser Erweiterung: **Dezember 2026**. Wenn dir eine veraltete Bezeichnung auffällt, freuen wir uns über einen Hinweis als Issue oder Pull Request.
 
-In der [Graph-Ansicht](https://hieblle.github.io/tuv-ai-dictionary/?lang=de&ext=copilot) lassen sich die Kapitel der Erweiterung über die Kapitelliste rechts unten einblenden. Die Copilot-Begriffe docken dann an das allgemeine Netz an.
+In der [Graph-Ansicht](https://hieblle.github.io/tuv-ai-dictionary/?lang=de&ext=copilot) ist dieses Add-on standardmäßig eingeblendet; die Kapitel lassen sich über die Kapitelliste rechts unten aus- und einblenden. Die Copilot-Begriffe docken dann an das allgemeine Netz an.
 
 ## Inhalt
 

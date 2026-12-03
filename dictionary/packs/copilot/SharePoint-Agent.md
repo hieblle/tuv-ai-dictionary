@@ -1,27 +1,27 @@
 ---
-description: Agent direkt auf einer SharePoint-Site oder Bibliothek, der Fragen zu deren Inhalten beantwortet und in Minuten erstellt ist
+description: Agent, der aus einer SharePoint-Site oder Bibliothek antwortet; neu im Agent Builder gebaut, alte .agent-Dateien enden im März 2027
 english: SharePoint Agent
-aliases: [Agents in SharePoint, SharePoint Agents, Agent in SharePoint, .agent-Datei]
+aliases: [Agents in SharePoint, SharePoint Agents, Agent in SharePoint, .agent-Datei, Copilot in SharePoint]
 ---
 
-Ein SharePoint-Agent ist ein [Agent](./Agent.md), der direkt auf einer SharePoint-Site, einer Seite oder einer Dokumentbibliothek sitzt und Fragen zu genau diesen Inhalten beantwortet. Du brauchst dafür weder Copilot Studio noch die IT. Auf jeder Site, für die du berechtigt bist, gibt es bereits einen vorgefertigten Agenten, der die ganze Site kennt. Eigene Agenten erstellst du mit wenigen Klicks.
+Ein SharePoint-Agent ist ein [Agent](./Agent.md), der Fragen zu den Inhalten einer SharePoint-Site, einer Seite oder einer Dokumentbibliothek beantwortet. Microsoft spricht von „agents in SharePoint“. Der Agent antwortet nur aus den Quellen, die du ihm gegeben hast, mit Verweisen auf die Dateien. Das ist [Grounding](./Grounding.md) auf eine klar umrissene Quelle.
 
-So geht es: Du öffnest eine Bibliothek, wählst „Agent erstellen“, gibst ihm einen Namen, legst fest, welche Ordner oder Dateien er kennen soll, und schreibst ein paar Sätze Anweisung, etwa „Beantworte Fragen zur Reisekostenrichtlinie und verweise bei Zweifeln an das Reisebüro.“ Fertig ist eine `.agent`-Datei in der Bibliothek. Kolleginnen und Kollegen öffnen sie und stellen Fragen, die Antworten kommen mit Verweisen auf die Quelldokumente. Den Agenten kannst du auch in einen Teams-Chat teilen und dort gemeinsam befragen.
+Wie diese Agenten gebaut werden, ändert sich gerade, Stand Dezember 2026. Bis Herbst 2026 entstand beim Erstellen eine `.agent`-Datei in der Bibliothek, und jede Site hatte einen vorgefertigten Agenten. Beides wird abgelöst.
 
-Der große Vorteil ist die Nähe zu den Daten. Der Agent antwortet nur aus den Inhalten, die du ihm zugewiesen hast, und nur Personen, die diese Inhalte ohnehin sehen dürfen. Das ist [Grounding](./Grounding.md) auf eine klar umrissene Quelle. Eine Projektsite bekommt so ihren Projekt-Agenten, die HR-Bibliothek ihren Richtlinien-Agenten, der Vertriebsordner seinen Agenten für Produktblätter.
+Der vorgefertigte Site-Agent heißt jetzt Copilot in SharePoint. Mit einer Microsoft 365 Copilot-Lizenz öffnest du ihn auf einer Site und fragst nach den Inhalten dort. Für einfache Fragen zu einer Site brauchst du oft keinen eigenen Agenten.
 
-Dafür ist der Funktionsumfang bewusst klein. Ein SharePoint-Agent beantwortet Fragen. Er legt keine Tickets an, schickt keine Mails und kennt keine Systeme außerhalb von SharePoint. Wer mehr will, nimmt den [Agent Builder in Copilot](./Agent Builder in Copilot.md) oder [Copilot Studio](./Copilot Studio.md). Copilot Studio hat umgekehrt einen eigenen Kanal „SharePoint“, über den du einen vollwertigen Agenten auf einer Site veröffentlichst.
+Eigene Agenten entstehen jetzt im [Agent Builder in Copilot](./Agent Builder in Copilot.md). Du startest weiterhin in SharePoint: Bibliothek öffnen, „Copilot“ und dann „Create an agent“ wählen, oder vorher Dateien markieren. Der Agent Builder öffnet sich mit diesen Inhalten als [Knowledge](./Knowledge.md), und du ergänzt einen Namen und [Instructions](./Instructions.md). Laut Microsoft wird seit Mitte November 2026 keine `.agent`-Datei mehr gespeichert. Das Ergebnis ist ein [deklarativer Agent](./Deklarativer Agent.md), den du in der Copilot-App findest, bearbeitest und teilst.
 
-Zur Nutzung brauchst du eine Microsoft 365 Copilot-Lizenz, oder dein Unternehmen hat Pay-as-you-go für SharePoint-Agenten eingerichtet. Erstellen darf, wer eine Lizenz und Schreibrechte auf der Site hat. Site-Besitzer können Agenten für die ganze Site freigeben oder entfernen.
+Bestehende `.agent`-Dateien funktionieren bis Ende März 2027. Danach antworten sie nicht mehr. Microsoft stellt sie nicht automatisch um. Der Besitzer entscheidet für jede einzelne: stattdessen Copilot in SharePoint nutzen, den Agenten über die Schaltfläche „Upgrade to Microsoft 365 agent“ umstellen oder ihn in einen [Skill](./Skill.md) umwandeln, wenn er eine wiederkehrende Aufgabe erledigt, statt Fragen zu beantworten. Zwei Dinge ändern sich mit der Umstellung. Das Teilen folgt nicht mehr den Berechtigungen der Site. Du teilst den Agenten selbst, und die Nutzer brauchen weiterhin Zugriff auf die Dokumente dahinter. Und ein umgestellter Agent sitzt nicht mehr im Chatbereich der Site. Microsoft hat einen Webpart angekündigt, der Agenten auf einer Seite platziert.
 
-Stand Oktober 2026 stellt Microsoft die `.agent`-Dateien auf das allgemeine Agentenmodell von Copilot um. Ziel ist, dass SharePoint-Agenten auch in der Copilot-App auftauchen und zentral verwaltet werden. Bestehende Agenten funktionieren vorerst weiter, achte aber auf Hinweise im Admin Center und im Message Center.
+Der Umfang bleibt gleich. Ein solcher Agent beantwortet Fragen. Soll er Tickets anlegen, E-Mails schicken oder von selbst starten, nimm [Copilot Studio](./Copilot Studio.md).
 
-Ein Fehler, den du vermeiden solltest: ein Agent auf einer Bibliothek, in der alte und neue Fassungen eines Dokuments nebeneinander liegen. Der Agent mischt dann Versionen. Räum die Quelle auf oder schränke ihn auf den Ordner mit den gültigen Dokumenten ein.
+Ein Fehler, den du vermeiden solltest: ein Agent auf einer Bibliothek, in der alte und neue Fassungen eines Dokuments nebeneinander liegen. Schränke ihn auf den Ordner mit den gültigen Dokumenten ein.
 
-_Typischer Irrtum:_ Ein SharePoint-Agent macht keine Inhalte sichtbar, die vorher geschützt waren. Er macht aber schlecht gepflegte Berechtigungen schneller auffindbar, siehe Oversharing.
+_Typischer Irrtum:_ Ein SharePoint-Agent macht keine Inhalte sichtbar, die vorher geschützt waren. Er macht aber schlecht gepflegte Berechtigungen leichter auffindbar, siehe [Oversharing](./Oversharing.md).
 
 _Im Alltag:_
 
-> „Das Projektteam fragt mich dauernd dasselbe zu den Unterlagen auf unserer Site. Lohnt sich dafür ein Agent?“
+> „Ich habe im Frühjahr einen Agenten auf unsere Projektbibliothek gebaut. Muss ich etwas tun?“
 >
-> „Mach einen SharePoint-Agenten auf die Bibliothek mit den freigegebenen Dokumenten. Das dauert fünf Minuten, und das Team fragt den Agenten statt dich.“
+> „Ja, bis Ende März 2027. Öffne die .agent-Datei und stell sie um, oder prüf, ob Copilot in SharePoint die Fragen des Teams schon beantwortet. Danach teilst du den umgestellten Agenten wieder mit dem Team.“

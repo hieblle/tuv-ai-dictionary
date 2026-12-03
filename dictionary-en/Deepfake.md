@@ -18,6 +18,6 @@ _Common misconception:_ “I know my boss by her voice.” That is exactly what 
 
 _In practice:_
 
-> “The managing director just called me. We're supposed to transfer 80,000 euros to a new supplier today, he's about to board a flight.”
+> “The managing director just called me. We're supposed to transfer a large sum to a new supplier today, he's about to board a flight.”
 >
 > “That could be a deepfake, this is exactly how CEO fraud works. Call him back on his usual mobile number, and nothing goes out without a second approval anyway.”

@@ -1,22 +1,25 @@
 ---
 description: Chatbot, der zusätzlich auf deine Dateien, Mails und Kalender zugreifen kann und dort für dich arbeitet
 english: AI assistant
+aliases: [Digitaler Assistent, Arbeitsassistent]
 ---
 
-Ein KI-Assistent ist ein [Chatbot](./Chatbot.md), der Zugriff auf deine Arbeitsumgebung hat: auf Dateien, E-Mails, Kalender, Chats und oft auch auf Firmensysteme. Du stellst eine Frage, und er holt sich die nötigen Informationen selbst, statt dass du sie hineinkopierst.
+Ein KI-Assistent ist ein [Chatbot](./Chatbot.md) mit Zugriff auf deine Arbeitsumgebung: Dateien, Mails, Kalender, Chats und oft auch Firmensysteme. Du stellst eine Frage, und er holt sich die nötigen Informationen selbst, statt dass du sie hineinkopierst.
 
-Der Unterschied zum reinen Chat liegt im Zugriff. Bei ChatGPT in der Grundversion musst du alles, was die KI wissen soll, in das Fenster einfügen oder hochladen. Ein KI-Assistent wie Microsoft 365 Copilot sieht dagegen deine Mails in Outlook, deine Dateien in OneDrive und SharePoint und deine Teams-Chats. Du kannst fragen: „Was hat Frau Berger letzte Woche zum Angebot geschrieben?“ und bekommst eine Antwort mit Verweis auf die Mail. Ähnlich arbeiten Gemini in Google Workspace oder Claude mit angebundenen Diensten.
+Der Unterschied zum reinen Chat ist der Zugriff. Im reinen Chat musst du alles, was die KI wissen soll, ins Fenster kopieren oder hochladen. Ein KI-Assistent wie Microsoft Copilot sieht deine Mails in Outlook, deine Dateien in OneDrive und SharePoint, deinen Kalender und deine Teams-Chats. Du kannst fragen: „Was hat Frau Berger letzte Woche zum Audittermin geschrieben?“ und bekommst eine Antwort, die auf die Mail verweist.
 
-Was der Assistent sieht, hängt von deinen Berechtigungen ab. Er kann nur Dateien lesen, die du auch selbst öffnen dürftest. Das klingt beruhigend, hat aber eine Kehrseite: Liegt im SharePoint ein Ordner, der versehentlich für alle freigegeben ist, findet der Assistent ihn auch. Viele Unternehmen räumen deshalb vor der Einführung ihre Freigaben auf. Mehr dazu unter [Connector](./Connector.md).
+Bei Microsoft Copilot hängt dieser Zugriff von der Lizenz ab (Stand Dezember 2026). Mit der bezahlten Zusatzlizenz, in den Apps als „Microsoft 365 Copilot (Premium)“ angezeigt, zieht Copilot deine Arbeitsdaten automatisch heran. Ohne sie hast du Microsoft Copilot Chat: einen KI-Chat mit Websuche, der mit dem arbeitet, was du hochlädst oder in Outlook oder Teams gerade geöffnet hast, aber nicht von sich aus dein Postfach durchsucht. Mehr dazu unter [Copilot](./Copilot.md).
 
-Typische Aufgaben im Büro: eine Woche E-Mails zusammenfassen, aus einem Teams-Meeting die offenen Punkte ziehen, aus drei Dokumenten einen Entwurf bauen, einen Kalendertermin vorschlagen. Der Assistent liefert Entwürfe und Zusammenfassungen, er handelt noch nicht selbstständig. Sobald er eigenständig mehrere Schritte ausführt, etwa Mails verschickt oder Tickets anlegt, sprechen wir von einem [Agent](./Agent.md).
+Was der Assistent sieht, hängt von deinen Berechtigungen ab. Er kann nur Dateien lesen, die du selbst öffnen dürftest. Das klingt beruhigend, hat aber eine Kehrseite: Wurde ein Ordner in SharePoint versehentlich für alle freigegeben, findet der Assistent ihn auch. Viele Organisationen räumen deshalb ihre Freigaben auf, bevor sie einen Assistenten einführen. Systeme außerhalb von Microsoft 365 werden erst über einen [Connector](./Connector.md) sichtbar.
 
-Du merkst, dass ein Assistent an seine Grenzen kommt, wenn er Dinge „nicht findet“, die es gibt. Dann fehlt meist die Berechtigung, oder die Datei liegt an einem Ort, den er nicht durchsucht, etwa auf deinem lokalen Laufwerk.
+Typische Aufgaben im Büro: die Mails einer Woche zusammenfassen, die offenen Punkte aus einem Teams-Meeting heraussuchen, aus drei Dokumenten einen Entwurf bauen, dich mit den letzten Unterlagen zum Kunden auf ein Audit vorbereiten. Der Assistent liefert Entwürfe und Zusammenfassungen. Sobald er mehrere Schritte selbstständig ausführt, etwa Mails verschickt oder Tickets anlegt, spricht man von einem [Agenten](./Agent.md).
 
-_Typischer Irrtum:_ „Der Assistent weiß alles über unsere Firma.“ Er weiß nur, was in den angebundenen Systemen liegt und was du sehen darfst. Papierakten, Netzlaufwerke ohne Anbindung und Wissen in den Köpfen der Kollegen bleiben ihm verborgen.
+Du merkst, dass ein Assistent an seine Grenzen kommt, wenn er Dinge „nicht findet“, die es gibt. Meist fehlt dann eine Berechtigung, oder die Datei liegt an einem Ort, den er nicht durchsucht, etwa auf deinem lokalen Laufwerk oder einem Netzlaufwerk.
+
+_Typischer Irrtum:_ „Der Assistent weiß alles über unsere Organisation.“ Er kennt nur, was in den angebundenen Systemen liegt und was du sehen darfst. Papierakten, nicht angebundene Netzlaufwerke und das Wissen in den Köpfen der Kolleginnen und Kollegen bleiben ihm verborgen.
 
 _Im Alltag:_
 
-> „Ich hab dem Copilot die Projektfrage gestellt, er sagt, er findet nichts dazu.“
+> „Ich habe Copilot nach dem Projekt gefragt, er sagt, er findet nichts dazu.“
 >
-> „Liegt das Protokoll noch auf deinem Laufwerk? Der KI-Assistent sieht nur, was in SharePoint oder OneDrive liegt. Schieb es rüber, dann klappt es.“
+> „Liegt das Protokoll noch auf deinem lokalen Laufwerk? Der KI-Assistent sieht nur, was in SharePoint oder OneDrive liegt. Schieb es rüber, dann klappt es.“

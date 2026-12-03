@@ -1,21 +1,23 @@
 ---
-description: Umgebungen trennen Entwicklung, Test und Betrieb; Solutions transportieren Agenten mit allen Teilen dazwischen
+description: Umgebungen trennen Entwicklung, Test und Produktion, Solutions transportieren Agenten samt Zubehör dazwischen
 english: Environments and solutions
-aliases: [Umgebungen, Lösungen, ALM, Application Lifecycle Management, Power Platform Pipelines, Component Collections]
+aliases: [Umgebungen, Lösungen, Environment switcher, ALM, Application Lifecycle Management, Power Platform Pipelines, Component Collections]
 ---
 
-Environments (Umgebungen) und Solutions (Lösungen) sind die Bausteine, mit denen du Agenten in [Copilot Studio](./Copilot Studio.md) geordnet entwickeln, testen und in Betrieb nehmen kannst. Eine Umgebung ist ein abgeschlossener Bereich der Power Platform mit eigener Datenbank, eigenen Berechtigungen und eigenen Verbindungen. Jeder Agent lebt in genau einer Umgebung. Eine Solution ist ein Container, der einen Agenten mit allen Teilen verpackt, damit du ihn von einer Umgebung in die nächste bringen kannst.
+Environments und Solutions sind die Bausteine, mit denen du Agenten in [Copilot Studio](./Copilot Studio.md) geordnet entwickelst, testest und betreibst. Ein Environment (Umgebung) ist ein abgeschlossener Bereich der Power Platform mit eigenen Daten, eigenen Berechtigungen und eigenen Verbindungen. Jeder Agent lebt in genau einer Umgebung. Eine Solution (Lösung) ist ein Behälter, der einen Agenten mit seinen Bestandteilen verpackt, damit du ihn von einer Umgebung in die nächste tragen kannst.
 
-Microsoft empfiehlt mindestens drei Umgebungen: eine zum Entwickeln, eine zum Testen und eine für den Betrieb. Die Betriebsumgebung bekommt den Typ „Production“, die anderen „Sandbox“. Wer in welche Umgebung darf, regelst du über Sicherheitsgruppen in Microsoft Entra. Neue Ersteller lenkt das Umgebungsrouting automatisch in eine eigene Entwicklerumgebung, damit nicht alle in der Standardumgebung bauen. Genau das ist die häufigste Stolperfalle: Agenten, die in der Standardumgebung entstanden sind, lassen sich schwer sauber transportieren und sind für alle Ersteller des Tenants sichtbar.
+Die aktuelle Umgebung siehst du im Umgebungsumschalter rechts oben in Copilot Studio. Prüfe sie, bevor du einen Agenten anlegst: Ein Agent lässt sich später nicht einfach in eine andere Umgebung verschieben. Findest du deinen Agenten nicht, bist du oft nur in der falschen Umgebung.
 
-Der Transport läuft so: In der Entwicklungsumgebung arbeitest du in einer Solution mit eigenem Herausgeber und Präfix. Diese Solution exportierst du als „managed“, also schreibgeschützt, und importierst sie in Test und Betrieb. Dort bearbeitet niemand den Agenten direkt, Änderungen kommen immer über den nächsten Import. Was sich je Umgebung unterscheidet, etwa die SharePoint-Adresse oder der Name eines Dienstkontos, legst du in Umgebungsvariablen und Verbindungsreferenzen ab, nicht fest im Agenten. Mehr dazu unter [Entities und Variables](./Entities und Variables.md). Den Ablauf automatisieren Power Platform Pipelines, Azure DevOps oder GitHub Actions. Für Entwickler gibt es eine Copilot Studio Extension für Visual Studio Code. Diese ganze Disziplin heißt ALM, Application Lifecycle Management.
+Für alles, was in den Betrieb geht, sind getrennte Umgebungen üblich, mindestens eine für die Entwicklung und eine für die Produktion, oft mit einer Testumgebung dazwischen. Die Produktion sollte nicht die Standardumgebung sein, in der jeder Maker im Unternehmen bauen kann. Wer in welche Umgebung darf, regeln Sicherheitsrollen und Gruppen. Admins teilen außerdem pro Umgebung [Copilot Credits](./Copilot Credits.md) zu und legen Datenrichtlinien fest. Die Umgebung entscheidet also mit, welche Connectors und Kanäle du nutzen darfst.
 
-Nicht alles wandert mit. Verbundene [Channels](./Channels.md), das [Sharing](./Sharing.md), eine manuelle [Authentication](./Authentication.md) und Analyse-Anbindungen richtest du in der Zielumgebung neu ein. Für wiederverwendbare Bausteine wie Topics, Wissen, Tools, Child Agents oder MCP-Anbindungen gibt es Component Collections, die du zwischen Agenten exportieren und importieren kannst. Agenten aus dem [Agent Builder in Copilot](./Agent Builder in Copilot.md) laufen außerhalb dieses Modells und belegen keinen Speicher in der Umgebung.
+Der Transport läuft so: In der Entwicklungsumgebung legst du den Agenten in eine eigene Solution. Du exportierst sie als „managed“, also schreibgeschützt, und importierst sie in Test und Produktion. Dort bearbeitet niemand den Agenten direkt, Änderungen kommen immer mit dem nächsten Import. Alles, was sich je Umgebung unterscheidet, etwa die SharePoint-Adresse, gehört in Umgebungsvariablen und Verbindungsreferenzen statt fest in den Agenten. Mehr dazu unter [Entities und Variables](./Entities und Variables.md). Power Platform Pipelines automatisieren den Ablauf. Dieses ganze Vorgehen heißt ALM, Application Lifecycle Management, und in der Regel betreibt es die IT gemeinsam mit dir.
 
-_Typischer Irrtum:_ Eine Solution ist keine Sicherung. Sie transportiert einen Stand, aber die Versionsgeschichte und das Zurückrollen musst du selbst organisieren, etwa über Pipelines mit Git-Anbindung.
+Nicht alles reist mit. Verbundene [Channels](./Channels.md), das [Sharing](./Sharing.md), eine manuelle [Authentication](./Authentication.md) und das Symbol des Agenten richtest du in der Zielumgebung neu ein. Für wiederverwendbare Bausteine wie Topics, Wissen, Tools, Child Agents oder MCP-Verbindungen gibt es Component Collections, die du zwischen Agenten exportieren und importieren kannst.
+
+_Typischer Irrtum:_ Eine Solution ist kein Backup. Sie transportiert einen Stand, aber Versionsverlauf und Rückweg müsst ihr selbst organisieren, du und die IT, zum Beispiel über Pipelines.
 
 _Im Alltag:_
 
-> „Der Agent läuft in meiner Umgebung super. Kann ich ihn einfach an die Produktion freigeben?“
+> „Der Agent läuft in meiner Umgebung gut. Kann ich ihn einfach mit der ganzen Abteilung teilen?“
 >
-> „Nein, so bleibt er in deiner Umgebung. Pack ihn in eine Solution, exportier sie als managed und importier sie in die Produktionsumgebung. Die SharePoint-Adresse kommt in eine Umgebungsvariable.“
+> „Für einen Piloten ja. Für den Regelbetrieb legst du ihn in eine Solution, exportierst sie als managed und lässt sie von der IT in die Produktionsumgebung importieren. Die SharePoint-Adresse kommt in eine Umgebungsvariable.“

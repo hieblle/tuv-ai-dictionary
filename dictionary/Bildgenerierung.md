@@ -1,22 +1,25 @@
 ---
-description: KI erzeugt aus einer Textbeschreibung ein neues Bild, etwa in ChatGPT, Copilot Designer oder Gemini
+description: KI erzeugt aus einer Textbeschreibung ein neues Bild, in Microsoft Copilot direkt im Chat oder im Bereich Create
 english: Image generation
+aliases: [KI-Bilder, Text-zu-Bild, Bildgenerator, Create]
 ---
 
-Bildgenerierung bedeutet, dass eine KI aus einer Textbeschreibung ein Bild erzeugt. Du schreibst „ein Lagerregal mit beschrifteten Kartons, hell, sachlich, als Illustration für eine Schulung“, und ein paar Sekunden später hast du ein Bild, das es vorher nicht gab. Im Büro findest du die Funktion in ChatGPT, in Gemini, in Microsoft 365 Copilot und im Copilot Designer.
+Bildgenerierung heißt, dass eine KI aus einer Textbeschreibung ein Bild erzeugt. Du schreibst „ein Lagerregal mit beschrifteten Kartons, hell, als Illustration für eine Schulung“, und Sekunden später hast du ein Bild, das es vorher nicht gab.
 
-Die Technik ist eine Form von [generativer KI](./Generative KI.md). Das Modell hat aus Millionen Bildern mit Bildunterschriften gelernt, wie Beschreibungen und Bilder zusammenhängen, und baut daraus etwas Neues zusammen. Du kannst das Ergebnis mit Text weiter verändern: „mach den Hintergrund heller“, „ohne Personen“, „als Strichzeichnung“.
+In Microsoft Copilot gibt es dafür zwei Wege (Stand Dezember 2026). Du kannst direkt in Copilot Chat um ein Bild bitten. Oder du öffnest in der Copilot-App den Bereich Create (in der deutschen Oberfläche „Erstellen“). Dort entstehen Bilder, Poster, Banner und Infografiken aus einer Beschreibung oder einer Vorlage, und du legst Stil und Format fest. Hat deine Organisation ein Brand Kit eingerichtet, übernimmt Create deren Farben. Ohne bezahlte Copilot-Lizenz ist die Funktion trotzdem verfügbar, laut Microsoft schwanken Qualität und Geschwindigkeit dann aber mit der Auslastung des Dienstes. Admins können die Bildgenerierung abschalten.
 
-Nützlich ist das für Dinge, bei denen früher Stockfotos oder ein Grafiker nötig waren. Ein Symbolbild für die Intranet-Meldung, eine Illustration für die Präsentation im Vertrieb, ein Platzhalter für die Produktseite, bis das echte Foto da ist, Piktogramme für eine Arbeitsanweisung in der Produktion.
+Die Technik ist eine Form von [generativer KI](./Generative KI.md). Das Modell hat an Millionen Bildern mit Bildunterschriften gelernt, wie Beschreibungen und Bilder zusammenhängen, und setzt daraus etwas Neues zusammen. Du kannst das Ergebnis per Text weiter verändern: „Mach den Hintergrund heller“, „ohne Personen“, „als Strichzeichnung“.
 
-Die Grenzen zeigen sich schnell. Text im Bild wird oft fehlerhaft, Buchstaben verrutschen oder sind erfunden. Logos und Markenzeichen soll die KI nicht nachbauen, und die Anbieter sperren das meist auch. Personen wirken manchmal fast echt, haben aber falsche Hände oder seltsame Details; echte Kolleginnen oder Kunden darfst du ohne Einwilligung ohnehin nicht nachbilden lassen. Und der Stil kann austauschbar wirken, man erkennt KI-Bilder nach einer Weile.
+Nützlich ist das dort, wo du früher Stockfotos oder eine Grafikerin gebraucht hast: ein Symbolbild für einen Intranet-Beitrag, eine Illustration für eine Schulungsfolie, ein Plakat für den Sicherheitstag.
 
-Rechtlich ist einiges noch in Bewegung. Ob du an einem KI-Bild Rechte hast und ob die Trainingsdaten sauber waren, ist nicht in jedem Fall geklärt. Für Bilder, die nach außen gehen, etwa Werbung oder Kundenunterlagen, solltest du die Nutzungsbedingungen des Anbieters kennen und im Zweifel nachfragen lassen. Mehr dazu unter [Urheberrecht](./Urheberrecht.md). Bei Bildern, die echt wirken könnten, kommt die [Kennzeichnungspflicht](./Kennzeichnungspflicht.md) ins Spiel.
+Die Grenzen zeigen sich schnell. Text im Bild kann falsch herauskommen, und Details wie Hände oder technische Anlagen sehen manchmal fast richtig aus, aber eben nur fast. Ein KI-Bild von einem Druckbehälter oder einem Aufzug ist eine Illustration, nie ein Beleg: Fotos in einem Prüfbericht müssen echt sein. Echte Kolleginnen, Kollegen oder Kunden darfst du nicht ohne deren Einwilligung nachbilden lassen. Und der Stil wirkt oft austauschbar.
 
-_Typischer Irrtum:_ „Die KI hat das Bild gemacht, also gehört es mir.“ So einfach ist es nicht. Das hängt vom Anbieter, vom Einsatzzweck und vom Land ab, und die Rechtslage entwickelt sich noch.
+Rechtlich ist vieles noch in Bewegung. Ob du Rechte an einem KI-Bild hast, ist nicht in jedem Fall geklärt. Bei Bildern, die nach außen gehen, etwa in Kundenunterlagen, solltest du die Nutzungsbedingungen kennen und im Zweifel prüfen lassen. Mehr unter [Urheberrecht](./Urheberrecht.md). Bei Bildern, die für echt gehalten werden könnten, greift die [Kennzeichnungspflicht](./Kennzeichnungspflicht.md). Copilot versieht erzeugte Bilder mit Herkunftsangaben, den Content Credentials. Das hilft anderen, sie als KI-Bild zu erkennen.
+
+_Typischer Irrtum:_ „Das Bild hat die KI gemacht, also gehört es mir.“ So einfach ist es nicht. Es hängt von den Nutzungsbedingungen, vom Zweck und vom Land ab, und die Rechtslage entwickelt sich noch.
 
 _Im Alltag:_
 
-> „Ich brauch für die Intranet-Meldung ein Bild vom neuen Pausenraum, die Fotos sind alle dunkel.“
+> „Ich brauche ein Bild für den Intranet-Beitrag über das neue Labor, die Fotos sind alle zu dunkel.“
 >
-> „Lass dir eins per Bildgenerierung im Copilot bauen, als Illustration. Für das Intranet reicht das. Fürs Kundenmagazin würde ich aber ein echtes Foto nehmen.“
+> „Lass Copilot eine Illustration machen, unter Create kannst du sogar unsere Markenfarben nehmen. Fürs Intranet passt das. Fürs Kundenmagazin würde ich aber ein echtes Foto nehmen.“

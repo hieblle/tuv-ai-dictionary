@@ -4,20 +4,20 @@ description: Protecting trade secrets, customer data and contracts, including wh
 aliases: [Vertraulichkeit, Trade secret, Business secret]
 ---
 
-Confidentiality means that information is accessible only to the people who need it for their work. In a company this covers trade secrets, customer data, contracts, costings, personnel files and plans that are not yet public. AI tools are a new exit route for this information, and many people do not see them as one.
+Confidentiality means that information is accessible only to the people who need it for their work. In an organisation this covers trade secrets, customer data, contracts, costings, personnel files and plans that are not yet public. AI tools are a new exit route for this information, and many people do not see them as one.
 
-The mechanism is simple. What you enter in ChatGPT, Gemini or Claude leaves your company and ends up on the provider’s servers. What happens with it there depends on the contract. With free accounts, inputs can be used for [training](./Training.md) and reviewed by the provider’s staff. With a [business license](./Business-Lizenz.md), both are usually excluded, and there are contractual commitments on storage location and deletion. Microsoft 365 Copilot in a company account stays within the permissions your company has already granted anyway.
+What you type into a public AI service leaves your organisation and ends up on the provider’s servers. What happens with it there depends on the contract. With private accounts, inputs can be used for [training](./Training.md) and reviewed by the provider’s staff. This is why your organisation allows only the Microsoft tools. When you use Microsoft Copilot with your work account, your prompts fall under the contract between your organisation and Microsoft, they are not used to train the models, and Copilot only reaches content you already have permission to open.
 
-One rule of thumb helps with almost every decision: what you would not be allowed to send to an external service provider without a contract must not go into a free tool either. You would not email the price proposal for an ongoing tender to an unknown translator, so it does not belong in a private ChatGPT account either. The same logic applies to source code, recipes, customer lists and draft contracts. A breach is almost impossible to repair afterwards, because the data does not come back. More on this under [data leakage](./Datenabfluss.md).
+Inside Copilot, watch two things. First, Copilot finds everything you are allowed to open, including files that someone shared too widely by mistake. If an answer shows you something that was clearly not meant for you, report it and do not pass it on. Second, an agent is a way of sharing. Files you upload as knowledge in [Agent Builder](./Agent Builder.md) can surface in answers for everyone who may use the agent, whatever the permissions on the original file. So check what you upload and with whom you share the agent.
 
-Trade secrets have a particular feature. They are legally protected only if the company takes reasonable steps to keep them secret. Anyone who feeds confidential documents unprotected into external tools may lose that protection. With contracts there is the added point that they often contain confidentiality clauses prohibiting disclosure to third parties, and an AI provider is a third party.
+Trade secrets are legally protected only if the organisation takes reasonable steps to keep them secret. Anyone who feeds confidential documents into unapproved tools may put that protection at risk. Contracts often contain confidentiality clauses prohibiting disclosure to third parties. In testing, inspection and certification, confidentiality is part of the job: test reports and audit findings are covered by contracts and, as a rule, by accreditation rules.
 
-In practice this means: use the approved tool with your company account. Enter only what the task needs, and trim documents to the relevant part. Remove [personal data](./Personenbezogene Daten.md) where it is not necessary. For contracts from customers or partners, ask first whether passing them to an AI tool is permitted. Which data is allowed in which tool should be set out in the [AI policy](./KI-Richtlinie.md). If there is none, ask legal when in doubt.
+In practice: use Copilot with your work account, and nothing else. Enter only what the task needs. Remove [personal data](./Personenbezogene Daten.md) you do not need. For documents from customers or partners, check first whether the contract permits passing them to an AI tool. The [AI policy](./KI-Richtlinie.md) sets out which data is allowed where. A [data leak](./Datenabfluss.md) can hardly be repaired, because the data does not come back.
 
-_Common misconception:_ Many people think the chat is private because only they can see it. Depending on the contract, the provider can see it too, and with free accounts the content can flow into future models.
+_Common misconception:_ Many people think a chat with a private assistant is private because only they can see it. Depending on the contract, the provider can see it too, and the content can flow into future models.
 
 _In practice:_
 
-> “I’ll quickly have the AI tool compare the draft contracts from the supplier.”
+> “I’ll quickly have the AI compare the supplier’s draft contracts.”
 >
-> “With which account? The contracts have a confidentiality clause. Through our Copilot in the company account that works, in a private chat it doesn’t.”
+> “In Copilot with your work account, I hope? The contracts have a confidentiality clause, so check with legal whether it allows that. In a private assistant it is out of the question.”

@@ -1,23 +1,23 @@
 ---
-description: Modus in Copilot Studio, in dem der Agent pro Anfrage selbst wählt, welche Topics, Tools und Wissensquellen er einsetzt
+description: Modus in Copilot Studio, in dem der Agent pro Anfrage selbst wählt, welche Topics, Tools, Wissensquellen und Agenten er einsetzt
 english: Generative orchestration
-aliases: [Generative Orchestrierung, Classic Orchestration, Klassische Orchestrierung, Generative Actions, Dynamic Chaining]
+aliases: [Generative Orchestrierung, Classic Orchestration, Klassische Orchestrierung, Orchestrator, Planner, Generative Mode]
 ---
 
-Generative Orchestration ist der Modus in [Copilot Studio](./Copilot Studio.md), in dem der Agent selbst entscheidet, wie er eine Anfrage beantwortet. Ein Sprachmodell liest die Nachricht, schaut sich die Beschreibungen aller [Topics](./Topics.md), [Tools](./Tools.md), Wissensquellen und verbundenen Agenten an und stellt daraus einen Plan zusammen. Fehlen Angaben, fragt der Agent nach. Am Ende formuliert er die Antwort aus den Ergebnissen. Beide Orchestrierungsarten gehören zum Standard [Harness](./Harness.md) von Copilot Studio.
+Generative Orchestration ist der Modus in [Copilot Studio](./Copilot Studio.md), in dem der Agent selbst herausfindet, wie er eine Anfrage bearbeitet. Ein Sprachmodell, oft Orchestrator genannt, liest die Nachricht und schaut sich Namen und Beschreibungen aller [Topics](./Topics.md), [Tools](./Tools.md), Wissensquellen und weiteren Agenten an. Es wählt eines oder mehrere aus, ruft sie nacheinander auf, fragt nach fehlenden Angaben und formuliert aus den Ergebnissen die Antwort. Stand Dezember 2026 verwendet Microsoft beide Namen, generative und klassische Orchestrierung. Beide gehören zum Standard-[Harness](./Harness in Copilot Studio.md). Der neuere Microsoft Copilot Harness nutzt immer seine eigene Orchestrierung und lässt keine Wahl.
 
-Das Gegenstück heißt Classic Orchestration (klassische Orchestrierung). Dort vergleicht Copilot Studio deine Nachricht mit den Trigger Phrases der Topics und startet genau das eine Topic, das am besten passt. Tools laufen nur, wenn ein Topic sie ausdrücklich aufruft. Wissen kommt erst zum Zug, wenn kein Topic greift. Dieser Modus ist vorhersehbar, aber starr: Was kein Topic abdeckt, kann der Agent nicht.
+Das Gegenstück ist die klassische Orchestrierung (classic orchestration). Dort startet der Agent das eine Topic, dessen Trigger Phrases am besten zur Nachricht passen. Tools laufen nur, wenn ein Topic sie aufruft. [Knowledge](./Knowledge.md) kommt nur als Rückfallebene zum Zug, wenn kein Topic passt. Das ist vorhersehbar, aber starr: Was kein Topic abdeckt, kann der Agent nicht.
 
-Mit generativer Orchestration ändert sich die Arbeit beim Bauen. Statt Trigger Phrases zu sammeln, schreibst du gute Beschreibungen: Wofür ist dieses Topic da, was kann dieses Tool, was steht in dieser Wissensquelle. Danach richtet sich der Planer. Dazu kommen die [Instructions](./Instructions.md), die Ton, Grenzen und Vorgehen vorgeben. Eine schwammige Beschreibung führt dazu, dass der Agent ein Tool zur falschen Zeit oder gar nicht nutzt. Beim Umschalten von klassisch auf generativ erzeugt Copilot Studio erste Beschreibungen aus den vorhandenen Trigger Phrases, die du dann nachschärfst.
+Statt Trigger Phrases zu sammeln, schreibst du gute Namen und Beschreibungen: Wofür ist dieses Topic da, was tut dieses Tool, was steht in dieser Quelle. Danach wählt der Agent aus, nicht nach deinen [Instructions](./Instructions.md), die Rolle, Ton, Grenzen und Vorgehen vorgeben. Ignoriert der Agent ein Tool, verbessere deshalb zuerst Name und Beschreibung. „Create IT ticket: verwenden, wenn jemand ein technisches Problem meldet“ wird gewählt, „Flow1“ nicht. Die [Activity Map](./Test Panel und Activity Map.md) zeigt bei jedem Test, welche Bausteine der Agent gewählt hat.
 
-Für neue Agenten ist generative Orchestration die Voreinstellung. Viele neuere Funktionen setzen sie voraus, zum Beispiel [Event Trigger](./Event Trigger.md), [MCP in Copilot Studio](./MCP in Copilot Studio.md), Computer Use, Websuche, Deep Reasoning und verbundene Agenten. Administratoren können den Modus pro Umgebung abschalten. Wer einen älteren Agenten mit vielen Topics betreibt, sollte vor dem Umschalten testen, weil sich das Verhalten spürbar ändert.
+Neue Agenten nutzen standardmäßig generative Orchestrierung. Umschalten kannst du unter Settings, Generative AI, Orchestration. Admins können den Modus für eine Umgebung abschalten. Viele Funktionen setzen ihn voraus: [Event Trigger](./Event Trigger.md), die Websuche, die Einstellung „Allow ungrounded responses“ und weitere Agenten als Helfer. Stellst du einen älteren Agenten mit vielen Topics um, entwirft Copilot Studio Beschreibungen aus den Trigger Phrases. Teste, bevor du veröffentlichst.
 
-Einige Grenzen gibt es, Stand Oktober 2026: Eigene Entities funktionieren nicht als Eingaben für Tools und Topics, mehrdeutige Anfragen werden nicht automatisch nachgefragt, und der Agent berücksichtigt nur einen begrenzten Teil des Gesprächsverlaufs. In der Abrechnung zählt ein Werkzeugaufruf aus dem Planer als Agent Action und kostet mehr Copilot Credits als eine klassische Antwort.
+Bekannte Grenzen, Stand Dezember 2026: Eigene Entities funktionieren nicht als Eingaben für Tools und Topics. Passen zwei Topics, fragt der Agent nicht nach, welches gemeint ist, sondern wählt eines. Und er sieht nur einen begrenzten Teil des Gesprächsverlaufs. In der Abrechnung zählen Schritte auf der Activity Map wie Tool-Aufrufe und Topic-Wechsel als Agent Actions und kosten mehr Copilot Credits als eine klassische Antwort.
 
-_Typischer Irrtum:_ Generative Orchestration macht Topics nicht überflüssig. Für feste Abläufe wie eine Schadensmeldung mit Pflichtfeldern bleibt ein Topic das richtige Mittel, der Planer entscheidet nur, wann es startet.
+_Typischer Irrtum:_ Generative Orchestrierung macht Topics nicht überflüssig. Für feste Abläufe mit Pflichtfragen bleibt ein Topic das richtige Mittel. Der Agent entscheidet nur, wann es startet.
 
 _Im Alltag:_
 
-> „Unser Agent hat auf die Frage nach dem Urlaubsantrag plötzlich das Reisekosten-Topic gestartet. Woran liegt das?“
+> „Unser Agent hat auf die Frage nach dem Urlaubsantrag das Reisekosten-Topic gestartet. Woran liegt das?“
 >
-> „Schau dir die Beschreibungen der beiden Topics an. Bei generativer Orchestration wählt der Agent danach aus, nicht mehr nach Trigger Phrases. Wenn beide nur ‚Anträge‘ erwähnen, verwechselt er sie.“
+> „Schau dir die Beschreibungen der beiden Topics an. Bei generativer Orchestrierung wählt der Agent nach der Beschreibung, nicht nach Trigger Phrases. Wenn beide nur ‚Anträge‘ erwähnen, verwechselt er sie.“

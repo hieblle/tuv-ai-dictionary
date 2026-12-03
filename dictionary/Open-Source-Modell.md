@@ -1,22 +1,25 @@
 ---
 description: Frei veröffentlichtes KI-Modell, das jeder herunterladen und im eigenen Rechenzentrum oder auf dem eigenen Rechner betreiben darf
-aliases: [Lokale KI, Open Source, On-Premises, Llama, Mistral]
+english: Open-source model
+aliases: [Offenes Modell, Open-Weight-Modell, Lokale KI, Open Source, On-Premises, Llama, Mistral, Phi]
 ---
 
-Ein Open-Source-Modell ist ein [Sprachmodell](./Sprachmodell.md), das der Hersteller frei veröffentlicht (ein offen verfügbares Modell): Jeder darf es herunterladen und auf eigenen Rechnern betreiben. Damit läuft die KI nicht beim Anbieter in der Cloud, sondern auf einem Rechner, den das Unternehmen selbst kontrolliert: im eigenen Rechenzentrum, auf einem Server beim IT-Dienstleister oder auf deinem Laptop. Man spricht dann von lokaler KI oder On-Premises (im eigenen Haus). Deine Eingaben verlassen das Haus nicht.
+Ein Open-Source-Modell ist ein [Sprachmodell](./Sprachmodell.md), das sein Hersteller frei veröffentlicht: Jeder darf es herunterladen und auf eigenen Rechnern betreiben. Die KI kann dann auf einem Computer laufen, den die Organisation selbst kontrolliert: im eigenen Rechenzentrum oder auf einem Laptop. Das nennt man lokale KI oder On-Premises, und die Eingaben verlassen diese Umgebung nicht.
 
-Bekannte Open-Source-Modelle kommen von Meta mit Llama, von Mistral aus Frankreich oder von Alibaba mit Qwen. Dazu kommen Werkzeuge wie Ollama oder LM Studio, mit denen auch ein normaler Rechner ein kleines Modell ausführen kann. Große Modelle brauchen allerdings teure Grafikkarten, und das lohnt sich erst ab einer gewissen Nutzung.
+Bekannte offene Modelle kommen von Meta mit Llama, von Mistral aus Frankreich und von Alibaba mit Qwen. Microsoft veröffentlicht unter dem Namen Phi eigene offene Modelle. Kleine Modelle laufen auf einem gewöhnlichen Computer, große brauchen teure Grafikkarten.
 
-Sinnvoll ist ein Open-Source-Modell im eigenen Haus, wenn Daten das Unternehmen nicht verlassen dürfen oder sollen. Beispiele: Patientendaten, Konstruktionspläne, Verträge mit strengen Geheimhaltungsklauseln, Personalakten. Auch Behörden und Banken setzen aus diesem Grund darauf. Ein weiterer Grund ist Unabhängigkeit: Das Modell ändert sich nicht über Nacht, weil der Anbieter eine neue Version ausrollt, und die Kosten hängen nicht von dessen Preisliste ab.
+Das Gegenteil ist ein geschlossenes Modell: Du kannst es über ein Produkt oder eine Schnittstelle nutzen, bekommst das Modell selbst aber nie. Die Modelle hinter Microsoft Copilot sind von dieser Art.
 
-Die Nachteile sind spürbar. Open-Source-Modelle sind in der Regel weniger leistungsfähig als die großen Cloud-Modelle von OpenAI, Anthropic, Google oder Microsoft, vor allem bei schwierigen Aufgaben, langen Dokumenten und beim Schlussfolgern. Ein fertiger [KI-Assistent](./KI-Assistent.md), der in Word und Outlook sitzt, fehlt; das muss die IT selbst bauen oder zukaufen. Jemand muss das System betreiben, aktualisieren und absichern. Und die Fehler, die alle Sprachmodelle machen, etwa [Halluzination](./Halluzination.md), gibt es lokal genauso.
+Für dich im Arbeitsalltag ist das Hintergrundwissen, kein Werkzeug. In deiner Organisation nutzt du die freigegebenen Microsoft-Werkzeuge, und keines davon verlangt, dass du ein Modell herunterlädst oder installierst. Offene Modelle werden eine Ebene tiefer wichtig, wenn Entwickler etwas Eigenes bauen. Microsoft Foundry, die Entwicklerplattform in Azure, hat einen Katalog mit Tausenden Modellen, offene von Meta, Mistral und anderen neben den geschlossenen. Foundry Local betreibt eine Auswahl davon direkt auf einem Gerät, ohne Verbindung zur Cloud (Stand Dezember 2026). Ein offenes Modell heißt also nicht, die Microsoft-Umgebung zu verlassen.
 
-Für dich im Büro ändert sich wenig an der Bedienung. Ein Open-Source-Modell hat auch ein Chatfenster. Du merkst den Unterschied daran, dass Antworten manchmal kürzer, langsamer oder ungenauer sind, und daran, dass keine Websuche dabei ist, wenn die IT sie nicht angebunden hat.
+Eine Organisation entscheidet sich dafür, wenn Daten eine bestimmte Umgebung nicht verlassen dürfen, wenn sie ein Modell will, das sich nicht über Nacht ändert, oder wenn für eine eng umrissene Aufgabe wie das Sortieren von Dokumenten ein kleines, günstiges Modell reicht.
 
-_Typischer Irrtum:_ „Open Source im eigenen Haus ist automatisch sicher.“ Die Daten bleiben im Haus, aber wer im Haus darauf zugreift und ob das Modell eingebaute Schwächen hat, bleibt Thema. Ein Open-Source-Modell verschiebt die Verantwortung zur eigenen IT, es beseitigt sie nicht.
+Die Nachteile sind spürbar. Offene Modelle sind bei schwierigen Aufgaben, langen Dokumenten und Schlussfolgerungen in der Regel schwächer als die großen geschlossenen. Ein fertiger [KI-Assistent](./KI-Assistent.md), der in Word und Outlook sitzt, fehlt. Jemand muss das System betreiben, aktualisieren und absichern. Und die Fehler, die alle Sprachmodelle machen, etwa die [Halluzination](./Halluzination.md), treten genauso auf.
+
+_Typischer Irrtum:_ „Open Source im eigenen Haus ist automatisch sicher.“ Die Daten bleiben im Haus, aber wer im Haus darauf zugreifen kann und ob das Modell Schwächen hat, bleibt offen. Ein offenes Modell verlagert die Verantwortung zur eigenen IT, es nimmt sie nicht weg.
 
 _Im Alltag:_
 
-> „Dürfen wir die Konstruktionsunterlagen in ChatGPT laden, damit er die Stückliste prüft?“
+> „Ich habe gelesen, dass man ein Open-Source-Modell auf dem eigenen Laptop laufen lassen kann. Kann ich mir eins für die Laborberichte installieren? Dann geht nichts in die Cloud.“
 >
-> „Nein, die bleiben im Haus. Die IT hat dafür ein Open-Source-Modell aufgesetzt, das läuft auf unserem Server. Die ist etwas langsamer, aber die Daten gehen nirgendwohin.“
+> „Nicht auf eigene Faust, das wäre Schatten-KI. Wenn es wirklich Bedarf gibt, kann die IT ein offenes Modell aus dem Foundry-Katalog bereitstellen. Für den Alltag ist Copilot mit deinem Arbeitskonto der freigegebene Weg.“

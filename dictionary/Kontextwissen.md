@@ -1,29 +1,29 @@
 ---
-description: Alles, was du der KI im Chat mitgibst, etwa Text, Dateien oder Suchergebnisse, damit sie damit arbeiten kann
+description: Alles, was die KI für deine Anfrage bekommt, etwa Text, angehängte Dateien, Arbeitsinhalte oder Suchergebnisse
 english: Contextual knowledge
 aliases: [Kontextuelles Wissen]
 ---
 
-Kontextwissen ist alles, was du einem Sprachmodell im Chat mitgibst: ein eingefügter Text, eine angehängte Datei, ein Suchergebnis oder eine Mail, die Copilot aus deinem Postfach holt. Das Modell liest diese Inhalte im Moment der Anfrage und stützt seine Antwort darauf.
+Kontextwissen ist alles, was ein Sprachmodell im Moment deiner Anfrage bekommt: ein eingefügter Text, eine angehängte Datei, ein Suchergebnis oder eine Mail, die Copilot aus deinem Postfach holt. Das Modell liest diese Inhalte beim Antworten und stützt seine Antwort darauf.
 
-Der Unterschied zum [Trainingswissen](./Trainingswissen.md) ist wichtig. Trainingswissen steckt fest im Modell und ist weder aktuell noch firmenspezifisch. Kontextwissen bringst du selbst mit, es ist genau so aktuell wie dein Material. Deshalb ist es in der Regel zuverlässiger: Das Modell muss nicht raten, was in eurem Angebot steht, es hat den Text vor sich.
+Der Unterschied zum [Trainingswissen](./Trainingswissen.md) ist wichtig. Trainingswissen steckt fest im Modell und ist weder aktuell noch auf deine Organisation bezogen. Kontextwissen kommt frisch dazu, es ist genau so aktuell wie das Material. Deshalb ist es in der Regel zuverlässiger: Das Modell muss nicht raten, was in eurem Angebot steht, es hat den Text vor sich.
 
-Der Kontext landet im [Kontextfenster](./Kontextfenster.md), dem Arbeitsspeicher der Unterhaltung. Dort hat alles Platz, was du in diesem Chat geschrieben oder hochgeladen hast. Bei einem neuen Chat ist das Fenster wieder leer. Wenn du also gestern eine Tabelle hochgeladen hast, kennt die KI sie heute nicht mehr.
+Der Kontext landet im [Kontextfenster](./Kontextfenster.md), dem Arbeitsspeicher der Unterhaltung. Bei einem neuen Chat ist das Fenster wieder leer.
 
-Die einfachste Regel lautet: erst Material geben, dann fragen. Statt „Fasse unsere Lieferbedingungen zusammen“ hängst du die Lieferbedingungen an und schreibst dann die Frage. Das gilt für ChatGPT genauso wie für Claude oder Gemini. Microsoft 365 Copilot nimmt dir einen Teil dieser Arbeit ab, weil er passende Dokumente aus SharePoint und Outlook selbst heraussucht, das Prinzip bleibt aber dasselbe.
+In Microsoft Copilot Chat bringst du Kontext auf drei Wegen selbst mit. Du fügst Text in den Prompt ein. Du hängst eine Datei an, über das Plus im Eingabefeld oder indem du sie hineinziehst. Oder du tippst einen Schrägstrich (/) und wählst eine Datei aus, auf die du Zugriff hast, ohne sie noch einmal hochzuladen. In Apps wie Outlook, Teams oder Word kann Copilot außerdem mit dem Inhalt arbeiten, den du gerade geöffnet hast. Die einfachste Regel lautet: erst Material geben, dann fragen. Statt „Fasse unser Prüfverfahren zusammen“ hängst du die Verfahrensanweisung an und schreibst dann die Frage.
 
-Woran du merkst, dass Kontext fehlt: Die Antwort bleibt vage, nennt erfundene Details oder widerspricht dem, was du weißt. Dann prüfst du, ob das Material wirklich im Chat ist, und reichst es nach.
+Mit einer Lizenz Microsoft 365 Copilot (Premium) nimmt dir Copilot einen Teil dieser Arbeit ab. Ist die Schaltfläche Work IQ im Chat eingeschaltet, durchsucht er Mails, Dateien, Chats und Besprechungen, auf die du Zugriff hast, und über den Schrägstrich kannst du auch auf eine Person oder eine Besprechung verweisen. Dieser automatische Weg ist eine Form von [RAG](./RAG.md). Eine weitere Quelle ist die [Websuche](./Websuche.md) für öffentliche, aktuelle Informationen. Brauchst du dieselben Dateien immer wieder, hält ein Copilot-Notebook sie als Referenzen zusammen.
 
-Drei Wege bringen Kontext in den Chat: Dokumente hochladen, die [Websuche](./Websuche.md) und [RAG](./RAG.md), bei dem ein System die passenden Firmendokumente automatisch heraussucht.
+Dass Kontext fehlt, merkst du daran, dass die Antwort vage bleibt, Details erfindet oder dem widerspricht, was du weißt. Dann prüfst du, ob das Material wirklich im Chat ist.
 
-_Typischer Irrtum:_ „Die KI hat doch Zugriff auf alles in der Firma.“ Nein, sie sieht nur, was im aktuellen Chat ist oder was ein Werkzeug wie Copilot für diese eine Anfrage geholt hat.
+_Typischer Irrtum:_ „Copilot hat doch Zugriff auf alles in der Organisation.“ Nein, er sieht nur, was du angehängt oder genannt hast, und was er mit deinen Berechtigungen und deiner Lizenz für diese eine Anfrage holen darf.
 
 _Im Alltag:_
 
-> „Kann ich ChatGPT einfach fragen, was in unserem neuen Rahmenvertrag steht?“
+> „Kann ich Copilot einfach fragen, was in unserem neuen Rahmenvertrag steht?“
 >
-> „Nur wenn du ihn vorher reinkopierst. Ohne Kontextwissen kennt das Modell den Vertrag nicht und fängt an zu raten.“
+> „Häng ihn an oder tipp einen Schrägstrich und wähl die Datei aus. Ohne Kontextwissen kennt das Modell den Vertrag nicht und fängt an zu raten.“
 >
-> „Und beim Copilot?“
+> „Meine Kollegin hängt nie etwas an.“
 >
-> „Der sucht ihn in SharePoint, wenn du drauf Zugriff hast. Kontrollier aber, ob er wirklich den richtigen Vertrag gefunden hat.“
+> „Sie hat die Premium-Lizenz und Work IQ eingeschaltet, da findet Copilot die Datei in SharePoint selbst. Kontrollier in beiden Fällen, ob er die richtige Version erwischt hat.“

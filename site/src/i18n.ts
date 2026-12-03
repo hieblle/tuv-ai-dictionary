@@ -52,7 +52,7 @@ export const UI: Record<Lang, Strings> = {
     infoBody: (count, packs) =>
       `<p>Prompt, Kontextfenster, Grounding, Agent, Harness: Die Begriffe rund um KI fallen in jedem Workshop und bei jeder Copilot-Einführung, und oft weiß niemand genau, was sie bedeuten.</p>
        <p>Dieses Wörterbuch erklärt ${count} Begriffe in einfacher Sprache, mit Beispielen aus dem Arbeitsalltag. Die Begriffe sind als Netz dargestellt, weil sie zusammenhängen: Klick auf einen Begriff und folge den Verbindungen.</p>
-       <p>Über die Kapitelliste rechts unten blendest du Kapitel ein und aus.${packs.length ? ` Dort findest du auch ${packs.length === 1 ? "die Erweiterung" : "die Erweiterungen"} ${packs.join(" und ")} mit vertiefenden Begriffen, standardmäßig ausgeblendet.` : ""}</p>
+       <p>Über die Kapitelliste rechts unten blendest du Kapitel ein und aus.${packs.length ? ` Dort findest du auch ${packs.length === 1 ? "das Add-on" : "die Add-ons"} ${packs.join(" und ")} mit vertiefenden Begriffen.` : ""}</p>
        <p>Für AI Ambassadors und Mitarbeitende von TÜV AUSTRIA. Bereitgestellt von <a href="https://dbrains.academy" target="_blank" rel="noopener">dbrains academy</a>.</p>`,
     searchPlaceholder: "Begriff suchen …",
     noResults: "Kein Begriff gefunden",
@@ -95,7 +95,7 @@ export const UI: Record<Lang, Strings> = {
     infoBody: (count, packs) =>
       `<p>Prompt, context window, grounding, agent, harness: AI vocabulary comes up in every workshop and every Copilot rollout, and often nobody knows exactly what it means.</p>
        <p>This dictionary explains ${count} terms in plain language, with examples from everyday work. The terms form a network because they are connected: click a term and follow the threads.</p>
-       <p>Use the chapter list in the bottom right to show and hide chapters.${packs.length ? ` That is also where you find the ${packs.join(" and ")} ${packs.length === 1 ? "add-on" : "add-ons"} with deeper terms, hidden by default.` : ""}</p>
+       <p>Use the chapter list in the bottom right to show and hide chapters.${packs.length ? ` That is also where you find the ${packs.join(" and ")} ${packs.length === 1 ? "add-on" : "add-ons"} with deeper terms.` : ""}</p>
        <p>For AI ambassadors and employees of TÜV AUSTRIA. Provided by <a href="https://dbrains.academy" target="_blank" rel="noopener">dbrains academy</a>.</p>`,
     searchPlaceholder: "Search a term …",
     noResults: "No term found",

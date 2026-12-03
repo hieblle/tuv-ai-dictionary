@@ -1,24 +1,22 @@
 ---
 description: Fähigkeit eines Copilot-Studio-Agenten, Fragen direkt aus Wissensquellen zu beantworten, ohne dass ein Topic dafür existiert
-aliases: [Generative Antworten, Conversational Boosting, Boost Conversations, Konversationsoptimierung, Generative Answers Node]
+aliases: [Generative Antworten, Generative Answers Node, Create generative answers, Conversational Boosting, Boost Conversations, Konversationsoptimierung]
 ---
 
-Generative Answers (generative Antworten) sind in [Copilot Studio](./Copilot Studio.md) die Fähigkeit eines [Agenten](./Agent.md), eine Frage direkt aus seinen Wissensquellen zu beantworten, auch wenn niemand ein [Topic](./Topics.md) dafür gebaut hat. Der Agent durchsucht die unter [Knowledge](./Knowledge.md) angebundenen Quellen, fasst die Treffer zu einer Antwort zusammen und hängt Quellenangaben an.
+Generative Answers (generative Antworten) sind die Fähigkeit eines [Agenten](./Agent.md) in [Copilot Studio](./Copilot Studio.md), eine Frage direkt aus seinen Wissensquellen zu beantworten, auch wenn niemand ein [Topic](./Topics.md) dafür gebaut hat. Der Agent durchsucht die unter [Knowledge](./Knowledge.md) angebundenen Quellen, fasst die Treffer zu einer Antwort zusammen und hängt Quellenangaben an. Stand Dezember 2026 verwendet Microsoft den Namen für die Fähigkeit, für einen Knoten in Topics und für eine Zeile in der Abrechnung.
 
-Früher hieß die Funktion Boost Conversations, später Conversational Boosting; in der deutschen Doku taucht auch „Konversationsoptimierung“ auf. Der Name steckt noch im System Topic „Conversational boosting“, das jeder Agent mitbringt. Dort sitzt ein Knoten „Create generative answers“, der bei klassischer Orchestrierung automatisch greift, wenn kein Topic passt. Erst wenn auch die Wissenssuche nichts findet, landet die Nutzerin im Fallback-Topic.
+Wie sie ins Spiel kommen, hängt von der Orchestrierung ab. Bei klassischer Orchestrierung sind generative Antworten die Rückfallebene. Jeder Agent hat ein System Topic namens „Conversational boosting“, benannt nach einem früheren Namen der Funktion. Darin sitzt ein Knoten „Create generative answers“, der läuft, wenn kein Topic zur Frage passt. Erst wenn auch die Suche nichts findet, landet die Nutzerin im Fallback-Topic. Bei [Generative Orchestration](./Generative Orchestration.md), der Voreinstellung für neue Agenten, wird dieses System Topic nicht verwendet. Der Agent durchsucht das Wissen selbst, sobald er meint, dass eine Frage es braucht. Änderungen an „Conversational boosting“ wirken dann nicht.
 
-Du kannst den Knoten für generative Antworten auch gezielt in eigene Topics setzen. Dann bestimmst du, welche Quellen er durchsucht („Search only selected sources“), und kannst die Antwort in einer Variablen speichern, zum Beispiel um sie zu prüfen oder in einer Adaptive Card auszugeben. Ein Beispiel: Ein Topic „Produktfrage“ fragt erst die Produktnummer ab, schränkt die Suche dann auf das passende SharePoint-Verzeichnis ein und lässt generative Antworten den Rest erledigen. Neben den normalen Wissensquellen akzeptiert der Knoten auch Bing Custom Search, Azure OpenAI on your data oder eine Variable mit eigenem Text als Quelle.
+Du kannst den Knoten auch in eigene Topics setzen, unter „Advanced“ und dann „Generative answers“. Mit „Search only selected sources“ beschränkst du ihn auf die Quellen, die du anhakst. Ein Topic zu einer bestimmten Norm durchsucht dann zum Beispiel nur die freigegebene SharePoint-Bibliothek dazu. Liefern diese Quellen nichts, greift der Knoten nicht auf die übrigen Quellen des Agenten zurück. Du kannst die Antwort auch in einer Variablen speichern, statt sie zu senden, etwa um sie in einer Adaptive Card zu zeigen.
 
-Bei [Generative Orchestration](./Generative Orchestration.md) spielt das System Topic „Conversational boosting“ keine Rolle. Der Orchestrator durchsucht das Wissen direkt als eingebautes Werkzeug, bevor er antwortet. Das Ergebnis sieht für Nutzer gleich aus: eine Antwort mit Zitaten. Der Unterschied liegt darin, wer entscheidet, wann gesucht wird.
+Die Qualität hängt an denselben Dingen wie beim [Grounding](./Grounding.md): gepflegte Quellen, [Instructions](./Instructions.md), die Quellenangaben verlangen, und die Entscheidung, ob der Agent ohne Quelle antworten darf. In Teams zeigt eine Antwort höchstens 20 Zitate. Gibst du die Antwort über eine eigene Karte aus, musst du die Zitate selbst darstellen. Quellenangaben verringern [Halluzinationen](./Halluzination.md), schließen sie aber nicht aus. Was Folgen hat, prüft deshalb ein Mensch.
 
-Die Qualität hängt an denselben Dingen wie beim [Grounding](./Grounding.md) allgemein: gepflegte Quellen, klare [Instructions](./Instructions.md) zum Zitieren und die Entscheidung, ob der Agent bei fehlenden Treffern aus dem Modellwissen antworten darf. In Teams zeigt der Agent höchstens 20 Zitate pro Antwort. Gibst du die Antwort über eine Adaptive Card aus, musst du die Zitate selbst darstellen.
+In der Abrechnung zählt im Standard-[Harness](./Harness in Copilot Studio.md) eine generative Antwort zwei [Copilot Credits](./Copilot Credits.md), eine klassische, vorformulierte Antwort einen. In der Regel fällt nichts an für Nutzer mit Microsoft-365-Copilot-Lizenz, die den Agenten in Teams oder Copilot verwenden, und für Tests im Testbereich.
 
-Für die Abrechnung zählt jede generative Antwort im Standard [Harness](./Harness.md) mit zwei Copilot Credits. Für Nutzer mit Microsoft-365-Copilot-Lizenz fallen keine Credits an.
-
-_Typischer Irrtum:_ Generative Antworten sind kein freies Chatten mit dem Modell. Sie sind an die Quellen gebunden. Antwortet der Agent trotzdem zu allgemein, ist meist „Allow ungrounded responses“ aktiv.
+_Typischer Irrtum:_ Generative Antworten sind kein freies Chatten mit dem Modell. Sie sind an die Quellen gebunden. Antwortet der Agent trotzdem zu allgemein, ist meist „Allow ungrounded responses“ oder die Websuche aktiv.
 
 _Im Alltag:_
 
-> „Muss ich für jede Frage aus dem Mitarbeiterhandbuch ein eigenes Topic anlegen?“
+> „Muss ich für jede Frage zu unserem Auditverfahren ein eigenes Topic anlegen?“
 >
-> „Nein. Häng das Handbuch als Wissensquelle an, dann beantwortet der Agent die Fragen über generative Antworten. Topics brauchst du nur für feste Abläufe wie den Urlaubsantrag.“
+> „Nein. Füg das Verfahren als Wissensquelle hinzu, dann beantwortet der Agent diese Fragen mit generativen Antworten, samt Quellenangabe. Topics brauchst du nur für feste Abläufe.“

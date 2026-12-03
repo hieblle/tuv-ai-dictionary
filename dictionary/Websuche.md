@@ -1,23 +1,25 @@
 ---
-description: Die KI holt aktuelle Informationen aus dem Internet und verwendet sie als Kontext für die Antwort
+description: Die KI holt aktuelle Informationen aus dem Internet und nutzt sie als Kontext; bei Copilot läuft das über Bing
 english: Web search
-aliases: [Live-Daten, Internetsuche]
+aliases: [Web-Grounding, Live-Daten, Internetsuche]
 ---
 
-Websuche bedeutet, dass die KI vor dem Antworten im Internet nachschlägt und die gefundenen Seiten als Kontext nutzt. ChatGPT hat eine eingebaute Suche, Microsoft 365 Copilot greift auf Bing zu, Gemini auf die Google-Suche, und Claude bringt ebenfalls eine Websuche mit.
+Websuche bedeutet, dass die KI vor dem Antworten im Internet nachschlägt und die gefundenen Seiten als Kontext nutzt. Microsoft Copilot macht das über den Suchdienst Bing. In der Dokumentation von Microsoft heißt das auch Web-Grounding.
 
-Der Grund dafür ist einfach. Das [Trainingswissen](./Trainingswissen.md) eines Modells endet an seinem [Knowledge Cutoff](./Knowledge Cutoff.md). Fragst du nach dem aktuellen Leitzins, einer neuen Verordnung oder den Öffnungszeiten eines Amts, muss das Modell raten oder suchen. Mit Websuche holt es sich die Information frisch und legt sie als [Kontextwissen](./Kontextwissen.md) in den Chat. Du erkennst das daran, dass die Antwort Links oder Fußnoten enthält und oft eine kurze Meldung wie „Suche im Web“ erscheint.
+Das [Trainingswissen](./Trainingswissen.md) eines Modells endet an seinem [Knowledge Cutoff](./Knowledge Cutoff.md). Fragst du nach der aktuellen Ausgabe einer Norm oder nach einer neuen Verordnung, muss das Modell raten oder suchen. Mit Websuche holt es sich die Information frisch und gibt sie als [Kontextwissen](./Kontextwissen.md) in die Unterhaltung. Du erkennst das an den Links in der Antwort. In Copilot Chat zeigt die Schaltfläche für die Quellen (Sources) unter der Antwort die verwendeten Seiten und die genaue Suchanfrage, die an Bing ging.
 
-Die Websuche löst nicht alle Probleme. Die KI findet, was im Netz steht, und das kann veraltet, einseitig oder falsch sein. Ein Blogbeitrag von vor drei Jahren wird genauso verarbeitet wie die aktuelle Seite des Ministeriums. Außerdem fasst das Modell die Fundstellen zusammen und kann dabei Details verdrehen. Deshalb gilt: Links öffnen und prüfen, ob die Quelle das wirklich sagt. Mehr dazu unter [Grounding](./Grounding.md).
+In Copilot ist die Websuche verfügbar, solange die Administration deiner Organisation sie nicht abgeschaltet hat. Deinen eigenen Schalter findest du in Copilot Chat in den Chat-Einstellungen unter Personalisierung, im Bereich Erweitert: den Schalter für die Websuche (Web search). Stand Dezember 2026 gibt es die früheren Reiter „Work“ und „Web“ nicht mehr. Die Schaltfläche Work IQ entscheidet, ob Copilot deine Arbeitsdaten nutzt, die Websuche stellst du getrennt davon ein. Agenten aus Copilot Studio haben eine eigene Einstellung für die Websuche. Sie wird von der Person gesetzt, die den Agenten gebaut hat.
 
-Im Arbeitsalltag ist die Websuche nützlich für Marktrecherchen, Lieferantenprüfung, aktuelle Rechtslage oder Hintergrund zu einem Kunden vor einem Termin. Für Firmeninternes bringt sie nichts, dafür braucht es [RAG](./RAG.md) oder einen Upload. Bei manchen Werkzeugen kannst du die Suche ein- und ausschalten. Wenn die Antwort veraltet wirkt, prüfe zuerst, ob die Suche überhaupt aktiv war.
+Die Websuche löst nicht alle Probleme. Die KI findet, was im Netz steht, und das kann veraltet, einseitig oder falsch sein. Ein Blogbeitrag von vor drei Jahren wird genauso verarbeitet wie die aktuelle Seite der Behörde. Außerdem fasst das Modell die Fundstellen zusammen und kann dabei Details verdrehen. Deshalb gilt: Links öffnen und prüfen, ob die Quelle das wirklich sagt, siehe [Grounding](./Grounding.md).
 
-Bei vertraulichen Themen lohnt ein Blick in die Firmenregeln. Eine Suchanfrage mit Kundennamen oder Projektdetails verlässt das Unternehmen und landet beim Suchanbieter.
+Im Arbeitsalltag ist die Websuche nützlich für Marktrecherchen, veröffentlichte Normen und Vorschriften oder Hintergrund zu einem Kunden vor einem Termin. Für Internes brauchst du eine angehängte Datei oder [RAG](./RAG.md) über deine Arbeitsdaten.
 
-_Typischer Irrtum:_ „Die KI ist doch online, also weiß sie alles Aktuelle.“ Nur wenn die Websuche aktiv ist und für diese Frage auch ausgelöst wurde. Sonst antwortet sie aus dem Trainingswissen.
+Bei vertraulichen Themen solltest du wissen, was deine Organisation verlässt. Copilot schickt nicht deinen ganzen Prompt und keine Dateien an Bing, sondern eine kurze Suchanfrage aus wenigen Wörtern, ohne deine Benutzer- oder Mandantenkennung. Laut Microsoft werden diese Anfragen nicht für Werbung und nicht zum Training von Modellen verwendet. Sie fallen aber nicht unter die Datenschutzbedingungen, die für deine Prompts gelten, und nicht unter die EU Data Boundary. Ein Kundenname aus deiner Frage kann in der Suchanfrage landen.
+
+_Typischer Irrtum:_ „Copilot ist doch online, also weiß er alles Aktuelle.“ Nur wenn die Websuche eingeschaltet ist und für diese Frage auch ausgelöst wurde. Sonst antwortet er aus dem Trainingswissen.
 
 _Im Alltag:_
 
-> „Gemini hat mir gesagt, die Förderung läuft noch, aber das ist seit Sommer vorbei.“
+> „Copilot hat mir gesagt, die Förderung läuft noch, aber das ist seit Sommer vorbei.“
 >
-> „Dann war wahrscheinlich keine Websuche aktiv. Stell die Frage nochmal mit Suche und schau dir die verlinkte Seite an.“
+> „Schau in den Chat-Einstellungen, ob die Websuche eingeschaltet ist. Dann frag nochmal und öffne die Seite, die er bei den Quellen anführt.“

@@ -1,8 +1,8 @@
 ---
 title_de: Agentic AI vertieft
 title_en: Agentic AI in Depth
-stand_de: November 2026
-stand_en: November 2026
+stand_de: Dezember 2026
+stand_en: December 2026
 description_de: Begriffe für alle, die Agenten bauen oder betreiben, von Harness bis Evals
 description_en: Terms for people who build or run agents, from harness to evals
 chapters_en: [Building Blocks, Several Agents, Operation and Quality]

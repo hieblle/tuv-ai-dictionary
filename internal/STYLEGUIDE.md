@@ -1,8 +1,9 @@
 # Schreibregeln für Einträge
 
-Zielgruppe: Mitarbeitende in Unternehmen ohne technisches Vorwissen, die KI-Werkzeuge
-(ChatGPT, Microsoft 365 Copilot, Claude, Gemini) im Arbeitsalltag nutzen wollen.
-Herausgeber: dbrains academy (Linz). Anrede: Du.
+Zielgruppe: AI Ambassadors und Mitarbeitende von TÜV AUSTRIA, die bei der Arbeit ausschließlich
+Microsoft-Werkzeuge nutzen (Microsoft Copilot, Agent Builder, Copilot Studio, Power Automate).
+Bereitgestellt von dbrains academy (Linz). Englisch ist die Hauptsprache, Deutsch die zweite. Anrede im Deutschen: Du.
+Die Regeln für diese Ausgabe stehen am Ende unter „Client rules for this edition“ und gehen den allgemeinen Regeln vor.
 
 ## Dateiformat
 
@@ -45,8 +46,8 @@ _Im Alltag:_
 
 - Einfache Sprache. Keine Fachwörter ohne Erklärung. Ein Gedanke pro Satz.
 - Konkrete Beispiele aus Büro, HR, Vertrieb, Verwaltung, Produktion, Einkauf.
-- Produkte als Beispiele nennen (ChatGPT, Microsoft 365 Copilot, Claude, Gemini), mit
-  leichtem Fokus auf Microsoft 365 Copilot, weil viele Unternehmen damit arbeiten.
+- Beispiele, Anleitungen und Dialoge verwenden Microsoft Copilot und die Microsoft-Werkzeuge.
+  Andere Assistenten (ChatGPT, Claude, Gemini) höchstens einmal neutral zur Einordnung nennen.
   Keine Werbung, keine Preise, keine Versionsnummern.
 - Keine Superlative, keine Dramatisierung, keine Floskeln wie „revolutionär“ oder „spannend“.
 - Keine Gedankenstriche als Satzzeichen (kein „—“ und kein „ – “). Kommas, Punkte, Doppelpunkte.
@@ -83,3 +84,14 @@ Dateinamen (deutscher Begriff als Schlüssel). Beispiel: `dictionary/Kontextfens
 - Anrede „you“, gleicher Ton wie im Deutschen: einfach, konkret, keine Superlative, keine Gedankenstriche.
 - Keine wörtliche Übersetzung, sondern eine Fassung, die ein englischsprachiger Leser natürlich findet.
   Beispiele und Produkte bleiben dieselben.
+
+## Client rules for this edition (TÜV AUSTRIA)
+
+This edition is written for AI ambassadors and employees of TÜV AUSTRIA. English is the primary language, German the second.
+
+- Readers may only use Microsoft tools at work: Microsoft Copilot, Agent Builder, Copilot Studio, Power Automate. Practical examples, how-to sentences and dialogues use these products. Other assistants (ChatGPT, Claude, Gemini) may be named once, neutrally, where it helps understanding, never as something to use at work.
+- Do not name TÜV AUSTRIA in entries. Say "your organisation". Examples may come from testing, inspection, certification, audits, lab reports and training, next to ordinary office examples.
+- Product names follow Microsoft's current documentation: "Microsoft Copilot", "Microsoft Copilot Chat", licences "Copilot Chat (Basic)", "Microsoft 365 Copilot (Basic)", "Microsoft 365 Copilot (Premium)". Former names go into the aliases.
+- Every statement about a Microsoft product is checked against learn.microsoft.com or support.microsoft.com. Where something is new or changing, the text says "as of <month year>".
+- The vocabulary matches the program's workshop material (Copilot Studio quick guide, "From idea to the right tool", cost one-pager).
+- The Microsoft Copilot add-on is shown by default on the website. Main entries still never link to add-on terms; they mention them by name.

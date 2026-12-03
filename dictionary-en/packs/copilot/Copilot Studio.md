@@ -1,25 +1,25 @@
 ---
 title: Copilot Studio
-description: Microsoft's tool for building, testing and publishing agents with knowledge, tools and channels, formerly Power Virtual Agents
+description: Microsoft's low-code tool for building, testing and publishing agents and workflows, formerly called Power Virtual Agents
 aliases: [Microsoft Copilot Studio, Power Virtual Agents, PVA]
 ---
 
-Copilot Studio is Microsoft's tool for building [agents](./Agent.md) that do more than answer questions. You work in a graphical interface, mostly without code, and define what the agent knows, what it is allowed to do, how it behaves and where users reach it. Until 2023 the product was called Power Virtual Agents, and technically it is part of the Power Platform.
+Copilot Studio is Microsoft's tool for building [agents](./Agent.md) that do more than answer questions. You work in a graphical interface at copilotstudio.microsoft.com, mostly without code, and define what the agent knows, what it may do, how it behaves and where people reach it. Until 2023 the product was called Power Virtual Agents.
 
-Four building blocks make up an agent in Copilot Studio. [Knowledge](./Knowledge.md) is the set of sources it answers from: SharePoint, files, websites, databases, connected business systems. [Tools](./Tools.md) are the capabilities it acts with: create a ticket, look up a record, send an email, start a workflow. They used to be called actions, and before that plugins. [Topics](./Topics.md) are scripted conversation flows for cases that should always run the same way, such as a leave request with fixed follow-up questions. And [channels](./Channels.md) are the places where the finished agent runs: Teams, Microsoft Copilot, a website, SharePoint, a messenger or the phone. On top of that come the [instructions](./Instructions.md), which describe the behaviour in plain language.
+An agent is made of a few building blocks. [Instructions](./Instructions.md) describe its job in plain language. [Knowledge](./Knowledge.md) is the set of sources it answers from: SharePoint, files, websites, connected business systems. [Tools](./Tools.md) are what it acts with: look up a record, create a ticket, send an email, start an [agent flow](./Agent Flows.md). A [trigger](./Trigger.md) lets it start on its own, for example when an email arrives. [Topics](./Topics.md) are scripted conversation paths for the few cases that must always run the same way. And [channels](./Channels.md) are the places where the finished agent runs: Teams and Microsoft Copilot, SharePoint, a website.
 
-The day-to-day flow: you create the agent, write the instructions, attach knowledge, add tools, test in the test panel, publish and connect a channel. Afterwards you check the analytics for questions the agent could not answer and improve it.
+The day-to-day flow: create the agent, write the instructions, add knowledge and tools, test in the test panel, publish and connect a channel.
 
-The distinction from the [Agent Builder in Copilot](./Agent Builder in Copilot.md) is a question of reach. The Agent Builder is enough for question-and-answer agents for you and your team. You use Copilot Studio when the agent should act, connect to business systems, serve a department or customers, start on its own on a schedule or on events, or needs a controlled path from test to production.
+As of December 2026, everything you build runs on one of three runtimes, called harnesses ([harness in Copilot Studio](./Harness in Copilot Studio.md)). The standard harness is the established way with topics, triggers and agent flows. The Microsoft Copilot harness is the newer one for long, multi-step tasks with files. Older material also calls it the GitHub Copilot harness. The Customer Conversation harness is meant for customer service by chat and phone. The choice matters for cost: on the Microsoft Copilot harness, building and testing already consume [Copilot Credits](./Copilot Credits.md). To work on the standard harness, switch off “New experience” in the interface.
 
-Since 2026, Microsoft distinguishes several runtimes in Copilot Studio, called harnesses. The classic runtime works with topics and agent flows. A newer one is designed for long, multi-step tasks with files and is billed by consumption, starting while you build.
+The [Agent Builder in Copilot](./Agent Builder in Copilot.md) is enough for question-and-answer agents for you and your team. You use Copilot Studio when the agent should act in other systems, serve a department or customers, start on its own, or needs a controlled path from test to production.
 
-Licensing: for users with a [Microsoft Copilot](./Microsoft Copilot.md) license, agents from Copilot Studio are largely included in Copilot, Teams and SharePoint. For everything else, Microsoft bills in Copilot Credits, prepaid or pay-as-you-go.
+Licensing: with the paid Copilot licence you can build in Copilot Studio. For licensed users, agents on the standard harness are included in Copilot Chat, Teams and SharePoint. Everything else is billed in Copilot Credits. With a trial licence you can build and test, not publish.
 
-_Common misconception:_ “No code” does not mean “no effort”. An agent with tools and business systems needs clear requirements, tests with real cases, permissions and someone responsible for running it, just like any other software.
+_Common misconception:_ “No code” does not mean “no effort”. An agent with tools needs clear requirements, tests with real cases, permissions and someone responsible for running it, like any other software.
 
 _In practice:_
 
-> “IT says our HR agent should be built in Copilot Studio, not in the Agent Builder. Why the extra effort?”
+> “Why should our certificate agent be built in Copilot Studio and not in the Agent Builder?”
 >
-> “Because it's supposed to write leave requests into the HR system. That needs a tool, and tools only exist in Copilot Studio. Plain lookups in the handbook would have worked in the Agent Builder.”
+> “Because it should look up the certificate status in our system and create a task when one expires. That needs tools and a trigger, and those only exist in Copilot Studio.”

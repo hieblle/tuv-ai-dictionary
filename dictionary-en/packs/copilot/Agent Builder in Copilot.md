@@ -1,25 +1,27 @@
 ---
 title: Agent Builder in Copilot
-description: The simple agent editor right inside Copilot Chat, describe the agent, attach knowledge, test and share, without opening Copilot Studio
-aliases: [Microsoft Copilot Agent Builder, Copilot Studio Agent Builder, Copilot Studio lite, Microsoft 365 Copilot Builder]
+description: The simple agent editor inside Copilot Chat, describe the agent, add knowledge, test and share, without opening Copilot Studio
+aliases: [Agent Builder in Microsoft 365 Copilot, Microsoft Copilot Agent Builder, Copilot Studio Agent Builder, Copilot Studio lite, Microsoft 365 Copilot Builder]
 ---
 
-The Agent Builder in Copilot is the simple way to build your own [agent](./Agent.md). You open it directly in Copilot Chat, describe in plain language what the agent should do, attach knowledge and try it out in the same window. The general concept of such tools is explained under [Agent Builder](./Agent Builder.md). This entry is about Microsoft's implementation.
+The Agent Builder in Copilot is the simple way to build your own [agent](./Agent.md). You open it in Copilot Chat with “New agent”, describe in plain language what the agent should do, add knowledge and try it out in the same window. The general concept is explained under [Agent Builder](./Agent Builder.md). Older texts call Microsoft's tool Copilot Studio lite. As of December 2026 the name is Agent Builder.
 
-The builder has two views. On the “Describe” tab you have a conversation: “I need an agent that answers questions about our travel expense policy and refers people to HR when things are unclear.” Copilot turns that into a name, a description and instructions. On the “Configure” tab you see the same fields as a form and adjust them by hand: the [instructions](./Instructions.md), which are the agent's system prompt, the knowledge sources and the conversation starters. Knowledge can come from SharePoint folders and files, from [Copilot Connectors](./Copilot Connectors.md) and from the web.
+The builder has three tabs. On “Describe” you have a conversation: “I need an agent that answers questions about our audit checklist and refers people to the lead auditor when things are unclear.” Copilot turns that into a name, a description and instructions. On “Configure” you see the same fields as a form and adjust them by hand: the [instructions](./Instructions.md) with up to 8,000 characters, the knowledge sources and the starter prompts. On “Try it” you test the agent.
 
-What you get is a declarative agent: it uses Copilot's model and orchestration and only brings its own instructions and knowledge. You can keep it to yourself, share it with individual people or send a link to the team.
+Knowledge can come from public websites, SharePoint files and folders, uploaded files and [Copilot Connectors](./Copilot Connectors.md), with the paid licence also from your emails and Teams chats. The agent can create documents, charts and images. As of December 2026 you can also add skills, packaged instructions for a recurring task.
 
-The limits are deliberately tight. An agent from the builder can answer, but it cannot act: no creating tickets, no sending mail, no starting workflows, no connection to external systems. It does not work in Teams group chats. And it has no lifecycle with test and production environments. If you need any of that, you move to [Copilot Studio](./Copilot Studio.md). There you can copy a builder agent and keep building.
+What you get is a [declarative agent](./Deklarativer Agent.md): it uses Copilot's model and orchestration and brings its own instructions and knowledge. It is private at first. You share it with individual people or groups, or submit it to your organisation's catalogue, which needs an admin's approval.
 
-Licensing: with a [Microsoft Copilot](./Microsoft Copilot.md) license the builder is included. Without a license you can build agents that only work from instructions and the web. As soon as an agent uses company data as knowledge, the company needs usage-based billing. Admins see all builder agents in the Microsoft 365 admin center and can restrict sharing.
+A builder agent cannot act in other systems: no creating tickets, no starting workflows, no connection to a business application. It does not work in Teams group chats. For that you move to [Copilot Studio](./Copilot Studio.md). You can copy a builder agent there and keep building.
 
-As with any agent: keep the knowledge small and current, add an instruction for the case “this is not in my documents”, and test with real questions from daily work before the link goes to the team.
+Licensing: you can build without the paid licence if the agent works only from instructions and the web. As soon as it uses SharePoint, uploaded files or connectors, users need the paid licence or your organisation needs usage-based billing ([Copilot Credits](./Copilot Credits.md)). Ask first which licence your users hold.
 
-_Common misconception:_ The Agent Builder is not a small version of Copilot Studio with fewer buttons. It is a different tool for a different purpose: quick question-and-answer agents for you and your team, with no actions and no operations.
+Keep the knowledge small and current, add an instruction for the case “this is not in my documents”, and test with real questions before you share.
+
+_Common misconception:_ The Agent Builder is not a small Copilot Studio with fewer buttons. It is a tool for a different purpose: quick question-and-answer agents for you and your team, without actions in other systems.
 
 _In practice:_
 
-> “I want an agent that answers our supplier questions and, when needed, creates a purchase order in the procurement system.”
+> “I want an agent that answers questions about our test procedures and, when needed, creates an order in the lab system.”
 >
-> “The first part you can do in the Agent Builder in an hour. For creating the order you need Copilot Studio, because the builder doesn't perform actions. Start with the question part.”
+> “The first part you can build in the Agent Builder in an hour. Creating the order needs Copilot Studio, because the builder cannot act in other systems. Start with the question part.”

@@ -1,20 +1,23 @@
 ---
 description: Agent, der Websites und Programme wie ein Mensch bedient, also klickt, tippt und den Bildschirm liest
-aliases: [Computer-Agent, Browser-Agent, Operator]
+english: Computer use
+aliases: [Computer-Agent, Computer-Using Agent, CUA, Browser-Agent]
 ---
 
-Computer Use (Computer-Agent) bedeutet, dass ein [Agent](./Agent.md) Websites und Programme so bedient, wie ein Mensch es tun würde: Er sieht den Bildschirm, klickt auf Schaltflächen, tippt in Felder und liest, was danach erscheint.
+Computer Use bedeutet, dass ein [Agent](./Agent.md) Websites und Programme so bedient, wie ein Mensch es tun würde: Er sieht den Bildschirm, klickt auf Schaltflächen, tippt in Felder und liest, was danach erscheint.
 
-Die Mechanik läuft in einer Schleife aus Sehen und Handeln. Der Agent macht einen Screenshot oder liest die Struktur der Seite, überlegt, was der nächste sinnvolle Schritt ist, und führt ihn aus, zum Beispiel „klicke auf Anmelden“ oder „tippe die Rechnungsnummer in das Suchfeld“. Dann schaut er wieder hin und prüft, ob das Erwartete passiert ist. Das wiederholt sich, bis die Aufgabe erledigt ist. Technisch ist das eine besondere Form von [Tool Use](./Tool Use.md), bei der Maus, Tastatur und Bildschirm die Werkzeuge sind. Geht es nur um Websites, spricht man auch von einem Browser-Agenten (Browser Use). In ChatGPT hieß die Funktion zuerst Operator und ist heute Teil von ChatGPT Agent.
+Die Mechanik läuft in einer Schleife aus Sehen und Handeln. Der Agent nimmt ein Bildschirmfoto auf, überlegt, welcher Schritt als nächster sinnvoll ist, und führt ihn aus, etwa „Klick auf Anmelden“ oder „Tippe die Zertifikatsnummer ins Suchfeld“. Danach schaut er wieder hin und prüft, ob passiert ist, was er erwartet hat. Technisch ist das eine besondere Form von [Tool Use](./Tool Use.md), bei der Maus, Tastatur und Bildschirm die Werkzeuge sind.
 
-Der große Vorteil liegt bei Systemen ohne Schnittstelle. Viele Unternehmen haben alte Programme, ein Lieferantenportal oder eine Behördenwebsite, die sich nur über die Oberfläche bedienen lassen. Ein Agent mit Computer Use braucht dafür keine technische Anbindung, er nutzt dieselbe Oberfläche wie du. Beispiele: Lieferscheine aus einem Portal herunterladen, Daten aus einem Altsystem in Excel übertragen, Preise auf fünf Händlerseiten vergleichen. ChatGPT Agent, Claude und Copilot bieten solche Funktionen in unterschiedlicher Tiefe an.
+Der große Vorteil liegt bei Systemen ohne technische Schnittstelle. Viele Organisationen haben alte Programme, ein Lieferantenportal oder eine Behördenwebsite, die sich nur über die Oberfläche bedienen lassen. Beispiele: Lieferscheine aus einem Portal herunterladen, Messwerte aus einem alten Laborsystem nach Excel übertragen, ein Webformular mit Daten aus einem Prüfbericht ausfüllen.
 
-Die Risiken sind größer als beim Chat. Der Agent bedient echte Systeme mit deinen Rechten. Klickt er falsch, hat er etwas bestellt, gelöscht oder abgeschickt. Dazu kommt, dass er alles liest, was auf dem Bildschirm steht, auch versteckte Anweisungen auf einer fremden Website. Das macht ihn anfällig für [Prompt Injection](./Prompt Injection.md). Deshalb gilt: Computer Use nur mit eingeschränkten Konten oder in einer [Sandbox](./Sandbox.md) laufen lassen, Passwörter und Zahlungsdaten selbst eingeben und kritische Aktionen über eine [Freigabe](./Freigabe.md) absichern. Beobachte die ersten Durchläufe am Bildschirm, bevor du dem Agenten eine Aufgabe unbeaufsichtigt überlässt. Agenten mit Computer Use sind außerdem langsam und brechen ab, wenn sich eine Website anders verhält als erwartet, etwa durch ein Pop-up oder eine Bot-Abfrage.
+In Copilot Studio ist Computer Use ein Tool, das du einem Agenten hinzufügst. Stand Dezember 2026 ist es auf dem Standard-Harness verfügbar und für den Microsoft Copilot Harness geplant. Du beschreibst die Aufgabe in normaler Sprache, und das Tool führt sie mit virtueller Maus und Tastatur auf einem Windows-Rechner aus, der dafür eingerichtet wurde, nicht in deinem eigenen Browser. Es arbeitet mit Websites und Desktop-Programmen, und seine Schritte werden in [Copilot Credits](./Copilot Credits.md) abgerechnet. Die Einrichtung steht unter [Computer Use in Copilot Studio](./Computer Use in Copilot Studio.md).
 
-_Typischer Irrtum:_ Computer Use ist kein Makro, das immer dieselben Klicks wiederholt. Der Agent entscheidet bei jedem Schritt neu anhand dessen, was er sieht. Das macht ihn flexibler, aber auch weniger vorhersehbar.
+Die Risiken sind größer als beim Chat. Der Agent bedient echte Systeme. Klickt er falsch, hat er etwas bestellt, gelöscht oder abgeschickt. Er liest außerdem alles, was auf dem Bildschirm steht, auch versteckte Anweisungen auf einer fremden Website, und ist damit anfällig für [Prompt Injection](./Prompt Injection.md). Deshalb gilt: Gib ihm einen eigenen Rechner und ein Konto mit möglichst wenigen Rechten, beschränke ihn auf die Websites und Programme, die er braucht, lege Passwörter im Anmeldedatenspeicher des Tools ab und nie in den Anweisungen, und sichere kritische Aktionen über eine [Freigabe](./Freigabe.md) ab. Schau bei den ersten Durchläufen zu, bevor du den Agenten allein lässt. Computer Use ist außerdem langsam und kann abbrechen, wenn sich eine Website anders verhält als erwartet.
+
+_Typischer Irrtum:_ Computer Use ist kein Makro. Ein Desktop Flow in [Power Automate](./Power Automate.md) wiederholt dieselben aufgezeichneten Klicks. Computer Use entscheidet bei jedem Schritt neu anhand dessen, was es sieht.
 
 _Im Alltag:_
 
-> „Unser Lieferantenportal hat keine Schnittstelle. Könnte da ein Agent die Lieferscheine für uns holen?“
+> „Unser Lieferantenportal hat keine technische Schnittstelle. Könnte ein Agent die Lieferscheine für uns holen?“
 >
-> „Ja, mit Computer Use bedient ein Agent das Portal über die Oberfläche wie du. Richte ihm aber ein eigenes Konto nur mit Leserechten ein und schau beim ersten Lauf zu.“
+> „Ja, mit dem Computer-Use-Tool in Copilot Studio. Gib ihm aber einen eigenen Rechner und ein eigenes Konto mit Leserechten, beschränke es auf die Adresse des Portals und schau beim ersten Durchlauf zu.“

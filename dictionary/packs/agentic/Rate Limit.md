@@ -1,23 +1,23 @@
 ---
 description: Obergrenze, wie viel du in einem Zeitraum nutzen darfst, etwa Nachrichten, Token oder Credits; Agenten erreichen sie schneller
 english: Rate limit
-aliases: [Nutzungslimit, Kontingent, Nachrichtenlimit, Quota, Credits]
+aliases: [Nutzungslimit, Kontingent, Nachrichtenlimit, Quota, Kapazität, Fair-Use-Limit]
 ---
 
-Ein Rate Limit (Nutzungslimit) ist eine Obergrenze dafür, wie viel du von einem KI-Dienst in einem bestimmten Zeitraum nutzen darfst: Nachrichten pro Tag, [Token](./Token.md) pro Minute oder Credits pro Monat. Ist die Grenze erreicht, bekommst du eine Meldung wie „Du hast dein Limit erreicht, versuch es in zwei Stunden wieder“, oder der Dienst schaltet auf ein kleineres Modell um.
+Ein Rate Limit ist eine Obergrenze dafür, wie viel du von einem KI-Dienst in einem bestimmten Zeitraum nutzen darfst: Nachrichten pro Tag, [Token](./Token.md) pro Minute oder Credits pro Monat. Erreichst du sie, bekommst du eine Meldung wie „Versuch es später noch einmal“.
 
-Was gezählt wird, unterscheidet sich je nach Produkt. ChatGPT und Claude zählen Nachrichten oder Token in einem Zeitfenster, das sich laufend verschiebt. Microsoft 365 Copilot zeigt im Chat selten Grenzen, rechnet aber Agenten aus Copilot Studio und automatische Aktionen über Credits ab, die das Unternehmen einkauft. Welche Grenzen für dich gelten, hängt von der [Business-Lizenz](./Business-Lizenz.md) ab, die dein Unternehmen hat. Die Limits von Einzelkonten und Firmenkonten unterscheiden sich oft deutlich.
+Was gezählt wird, unterscheidet sich je nach Produkt. In Microsoft Copilot Chat gelten für einige Funktionen Fair-Use-Limits, die von deiner Lizenz abhängen (siehe [Copilot-Lizenzen](./Copilot-Lizenzen.md)). Für Agenten aus Copilot Studio gibt es Stand Dezember 2026 drei Arten von Grenzen. Quotas begrenzen die Anfragen pro Minute und pro Stunde in einer Umgebung. Ist eine erreicht, sieht die Person im Chat eine Fehlermeldung. Kapazität ist die Menge an [Copilot Credits](./Copilot Credits.md), die eure Organisation gekauft hat. Ist sie aufgebraucht und keine Abrechnung nach Verbrauch eingerichtet, werden die Agenten dieser Umgebung gesperrt, und Nutzer lesen: „This agent is currently unavailable. It has reached its usage limit.“ Ein Admin kann außerdem ein Monatslimit für einen einzelnen Agenten setzen. Und Laufzeitgrenzen auf dem Microsoft Copilot Harness beenden einen einzelnen Durchgang nach 90 Minuten oder 200 Werkzeugaufrufen.
 
-Mit Agenten wird das Thema wichtiger. Ein [Agent](./Agent.md) stellt nicht eine Anfrage, sondern viele: Jeder Schritt seiner Schleife ist ein eigener Aufruf des Modells, und jede gelesene Datei zählt als Eingabe. Eine Aufgabe, die dir wie eine Frage vorkommt, kann im Hintergrund aus 30 oder 50 Anfragen bestehen. Ein [Multi-Agent-System](./Multi-Agent-System.md) vervielfacht das noch einmal. Deshalb erreichst du mit Agenten ein Limit, das dir im Chat nie aufgefallen ist, und deshalb dauert ein Agentenlauf Minuten statt Sekunden.
+Ein [Agent](./Agent.md) stellt nicht eine Anfrage, sondern viele: Jeder Schritt seiner Schleife ist ein eigener Aufruf an das Modell, und jede gelesene Datei zählt als Eingabe. Eine Aufgabe, die für dich wie eine einzige Frage aussieht, kann im Hintergrund aus 30 oder 50 Anfragen bestehen. Ein [Multi-Agent-System](./Multi-Agent-System.md) vervielfacht das noch einmal. Deshalb stoßen Agenten an eine Grenze, die du im Chat nie bemerkt hast.
 
-Du merkst ein Rate Limit daran, dass der Agent mitten in der Aufgabe stehen bleibt, eine Fehlermeldung zeigt oder deutlich langsamer wird. Manche Produkte warten automatisch und machen später weiter, andere brechen ab. Prüfe in diesem Fall, was bis dahin erledigt wurde, bevor du den Lauf neu startest, sonst macht der Agent die ersten Schritte doppelt.
+Du merkst eine Grenze daran, dass der Agent mitten in der Aufgabe stehen bleibt, eine Fehlermeldung zeigt oder gar nicht mehr antwortet. Prüfe, was schon erledigt wurde, bevor du den Lauf neu startest, sonst wiederholt der Agent die ersten Schritte.
 
-Was du tun kannst: Fasse mehrere kleine Fragen in einen Auftrag zusammen, statt den Agenten zehnmal einzeln loszuschicken. Gib ihm die passenden Dateien direkt mit, statt ihn danach suchen zu lassen, denn jede Suche kostet Anfragen. Plane große Läufe nicht kurz vor einem Termin ein. Und wenn dein Team regelmäßig an Grenzen stößt, ist das ein Hinweis für Einkauf oder IT, dass die Lizenz nicht mehr zur Nutzung passt.
+Was du tun kannst: Bündle mehrere kleine Fragen zu einem Auftrag, statt den Agenten zehnmal einzeln loszuschicken. Gib ihm die richtigen Dateien direkt mit, statt ihn suchen zu lassen, denn jede Suche kostet Anfragen. Und bevor du einen Agenten veröffentlichst, vereinbare mit eurem Admin ein Credit-Limit. Stößt ein Team regelmäßig an Grenzen, ist das ein Signal, dass Kapazität oder Lizenzen nicht mehr zur Arbeitsweise passen.
 
-_Typischer Irrtum:_ Ein Rate Limit sagt nichts über die Qualität des Modells. Es ist eine Mengenregel des Anbieters, keine Schwäche der KI.
+_Typischer Irrtum:_ Ein Rate Limit sagt nichts über die Qualität des Modells. Es ist eine Mengenregel des Anbieters oder eures eigenen Admins, keine Schwäche der KI.
 
 _Im Alltag:_
 
-> „Der Agent ist bei der Auswertung nach der Hälfte stehen geblieben. Gestern ging das noch.“
+> „Unser Agent in Teams meldet nur, er sei derzeit nicht verfügbar und habe sein Nutzungslimit erreicht. Gestern lief er noch.“
 >
-> „Wahrscheinlich das Rate Limit. Der Lauf besteht aus Dutzenden Anfragen, da ist das Kontingent schneller voll als im Chat. Schau, was schon fertig ist, und lass ihn in einer Stunde den Rest machen.“
+> „Dann sind die Copilot Credits der Umgebung aufgebraucht, oder der Agent hat sein Monatslimit erreicht. Bitte den Admin, im Power Platform Admin Center nach der Kapazität zu sehen.“

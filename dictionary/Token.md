@@ -5,11 +5,11 @@ english: Token
 
 Ein Token ist die kleinste Einheit, in der ein [Sprachmodell](./Sprachmodell.md) Text liest und schreibt. Ein Token ist meist ein Wortteil, manchmal ein ganzes kurzes Wort, manchmal nur ein Satzzeichen.
 
-Ein Beispiel macht das greifbar. Der Satz „Die Rechnung ist überfällig.“ hat vier Wörter. Für das Modell sind es etwa sechs Tokens: „Die“, „Rechnung“, „ist“, „über“, „fällig“ und der Punkt. Häufige deutsche Wörter wie „und“ oder „nicht“ sind ein Token. Seltene oder lange Wörter wie „Lieferantenbewertung“ werden in mehrere Teile zerlegt. Als Faustregel gilt im Deutschen: Ein Wort entspricht etwa anderthalb bis zwei Tokens. Englischer Text braucht weniger Tokens als deutscher, weil die Modelle mit mehr englischem Text trainiert wurden.
+Ein Beispiel macht das greifbar. Der Satz „Die Rechnung ist überfällig.“ hat vier Wörter. Für das Modell sind es etwa sechs Tokens: „Die“, „Rechnung“, „ist“, „über“, „fällig“ und der Punkt. Häufige Wörter wie „und“ oder „the“ sind ein Token. Seltene oder lange Wörter wie „Lieferantenbewertung“ werden in mehrere Teile zerlegt. Als Faustregel gilt: Ein englisches Wort ist etwas mehr als ein Token, ein deutsches etwa anderthalb bis zwei. Deutsch braucht mehr, weil die Wörter länger sind und die Modelle mit mehr englischem Text trainiert wurden.
 
-Tokens bestimmen drei Dinge im Alltag. Erstens die Grenze dessen, was das Modell auf einmal verarbeiten kann. Das [Kontextfenster](./Kontextfenster.md) wird in Tokens gemessen, und ein Vertrag mit 40 Seiten kann an diese Grenze stoßen. Zweitens die Geschwindigkeit, denn das Modell erzeugt Token für Token, und eine lange Antwort dauert entsprechend länger. Drittens die Kosten, weil Anbieter die Nutzung über Schnittstellen nach Tokens abrechnen. Bei einer Lizenz wie Microsoft 365 Copilot siehst du davon nichts, aber die Grenzen gelten trotzdem.
+Tokens bestimmen drei Dinge im Alltag. Erstens die Grenze dessen, was das Modell auf einmal verarbeiten kann. Das [Kontextfenster](./Kontextfenster.md) wird in Tokens gemessen, und ein langer Prüfbericht mit allen Anhängen kann an diese Grenze stoßen. Zweitens die Geschwindigkeit, denn das Modell erzeugt Token für Token, und eine lange Antwort dauert entsprechend länger. Drittens die Kosten. Im Copilot-Chat siehst du keine Tokenzahl. In Copilot Studio werden Tokens sichtbar: Stand Dezember 2026 werden Prompt Tools und Agenten, die mit einem Reasoning-Modell laufen, in Copilot Credits pro 1.000 Tokens abgerechnet. Ein Prompt, der bei jedem Lauf einen Bericht mit fünfzig Seiten liest, kostet spürbar mehr als einer, der nur den relevanten Abschnitt bekommt.
 
-Du merkst Tokens meist erst, wenn etwas nicht mehr passt. Das Modell bricht eine lange Zusammenfassung ab, meldet, dass das Dokument zu groß ist, oder vergisst den Anfang eines langen [Chats](./Chat.md). Dann hilft es, den Text zu kürzen, in Abschnitte zu teilen oder nur die relevanten Seiten mitzugeben.
+Du merkst Tokens meist erst, wenn etwas nicht mehr passt. Copilot erfasst in der Zusammenfassung nur den Anfang eines sehr langen Dokuments, beachtet die Mitte weniger oder vergisst den Anfang eines langen Chats. Dann hilft es, das Dokument zu teilen, nur die relevanten Seiten mitzugeben oder einen neuen Chat mit einer kurzen Zusammenfassung des alten zu beginnen.
 
 Für das Schreiben von Prompts heißt das: Jedes Wort kostet Tokens, aber Knappheit ist kein Ziel an sich. Ein klarer Satz mehr, der ein Missverständnis verhindert, spart mehr, als er kostet.
 
@@ -17,6 +17,6 @@ _Typischer Irrtum:_ Ein Token ist nicht dasselbe wie ein Wort und auch nicht das
 
 _Im Alltag:_
 
-> „Copilot sagt, mein Dokument sei zu lang. Es sind doch nur 60 Seiten.“
+> „Das Prompt Tool in unserem Agenten hat viel mehr Copilot Credits verbraucht als geplant. Es fasst doch nur Prüfberichte zusammen.“
 >
-> „60 Seiten sind schnell über hunderttausend Tokens, das sprengt das Kontextfenster. Gib ihm nur das Kapitel, das du brauchst.“
+> „Prompt Tools werden nach Tokens abgerechnet, und ein Bericht mit allen Anhängen hat schnell Zehntausende davon. Gib ihm nur den Abschnitt mit den Feststellungen, dann wird jeder Lauf günstiger und schneller.“

@@ -8,16 +8,18 @@ Bias means that an AI systematically favours or disadvantages certain groups, op
 
 A [language model](./Sprachmodell.md) learns during [training](./Training.md) from texts written by people. Those texts contain all the prejudices and imbalances that exist in the world. If most executives in the data are men, the model is more likely to write “he” when describing a managing director. If a region rarely appears in the data, the model knows less about it and judges more crudely.
 
-At work this matters wherever the AI judges or writes about people. Pre-sorting job applications, drafting performance reviews, rating customer enquiries or writing texts about target groups. In these situations a bias can disadvantage individuals without you noticing.
+At work this matters wherever the AI judges or writes about people. Pre-sorting job applications, drafting performance reviews, assessing exam answers in a training course or writing texts about target groups. In these situations a bias can disadvantage individuals without you noticing.
 
-You notice it when the suggestions look uniform. Similar CVs are rated differently, and the difference comes down to name, age or origin. Examples and images always show the same type of person. What helps then is to give the model the criteria explicitly, to remove names and photos from the documents before you upload them, and to repeat the assessment with the details swapped. If a different result comes out, bias was at work. Decisions about people stay with you in every case, see [human-in-the-loop](./Human-in-the-Loop.md).
+You notice it when the suggestions look uniform. Similar CVs are rated differently, and the difference comes down to name, age or origin. Examples and images always show the same type of person. What helps then is to give the model the criteria explicitly, to remove names and photos from the documents before you attach them, and to repeat the assessment with the details swapped. If a different result comes out, bias was at work. Decisions about people stay with you in every case, see [human-in-the-loop](./Human-in-the-Loop.md).
 
-The topic is also regulated by law. The [EU AI Act](./EU AI Act.md) generally classifies AI systems that take part in decisions about hiring, promotion or dismissal as high-risk. Special obligations apply, and your company should have them checked before such a tool is put to use.
+In some situations Microsoft Copilot declines such tasks itself. Microsoft describes filters against what it calls workplace harms: judgments about an employee's performance, attitude or personal characteristics drawn from their workplace communication. Do not treat this as your safeguard. It does not cover every case.
+
+The topic is also regulated by law. The [EU AI Act](./EU AI Act.md) generally classifies AI systems that take part in decisions about hiring, promotion or dismissal as high-risk. Special obligations apply, and your organisation should have them checked before such a tool or agent is put to use.
 
 _Common misconception:_ “The AI is neutral because it has no feelings.” The model has no opinion, but it passes on the distortions in its data.
 
 _In practice:_
 
-> “I'll have ChatGPT boil the 40 applications down to three favourites, then we can skip the screening.”
+> “I'll have Copilot boil the 40 applications down to three favourites, then we can skip the screening.”
 >
 > “Careful, there may be bias in that, and with hiring decisions that is legally sensitive. Ask for one summary per application at most. We make the selection ourselves, by our own criteria.”

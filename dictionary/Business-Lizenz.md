@@ -1,25 +1,23 @@
 ---
-description: Firmenversion eines KI-Dienstes mit Datenschutzvertrag, ohne Training mit deinen Eingaben und mit Admin-Kontrolle
-english: Enterprise / Business plan
-aliases: [Enterprise-Version, Teamlizenz]
+description: Kommerzielle Version eines KI-Dienstes mit Datenschutzvertrag, ohne Training mit deinen Eingaben und mit Admin-Kontrolle
+english: Business licence
+aliases: [Enterprise-Version, Unternehmenslizenz, Kommerzielle Lizenz, Business-Plan]
 ---
 
-Eine Business-Lizenz ist die Firmenversion eines KI-Dienstes, etwa ChatGPT Business oder Enterprise, Claude for Work, Gemini in Google Workspace oder Microsoft 365 Copilot. Sie unterscheidet sich von der Gratis-Version weniger in dem, was die KI kann, als in den Bedingungen, unter denen sie es tut.
+Eine Business-Lizenz ist die kommerzielle Version eines KI-Dienstes, die eine Organisation für ihre Mitarbeitenden kauft. Sie unterscheidet sich von einer kostenlosen Verbraucherversion weniger darin, was die KI kann, als in den Bedingungen.
 
-Der wichtigste Unterschied betrifft deine Eingaben. Bei vielen Gratis-Versionen dürfen die Anbieter das, was du eintippst, zum Training ihrer Modelle verwenden. Bei Business-Lizenzen ist das vertraglich ausgeschlossen. Dein Angebotsentwurf, die Kundenliste oder das interne Protokoll bleiben also deine Daten und tauchen nicht irgendwann in der Antwort für jemand anderen auf.
+Drei Dinge sind zugesichert. Erstens deine Eingaben: Viele kostenlose Verbraucherdienste dürfen das, was du eintippst, zum Training ihrer Modelle verwenden. Eine Business-Lizenz schließt das vertraglich aus. Zweitens der Vertrag selbst: eine Vereinbarung zur Auftragsverarbeitung, in der der Anbieter zusagt, wie er mit Daten umgeht, wo sie verarbeitet werden und wer zugreifen darf. In der Regel lässt sich die Nutzung erst damit mit [DSGVO und KI](./DSGVO und KI.md) vereinbaren, und ohne sie darf die Organisation meist keine [personenbezogenen Daten](./Personenbezogene Daten.md) in das Werkzeug geben. Drittens die Verwaltung: Die IT vergibt Zugänge und legt fest, welche Funktionen, Agenten und Connectors erlaubt sind.
 
-Der zweite Unterschied ist der Vertrag. Zu einer Business-Lizenz gehört in der Regel ein Auftragsverarbeitungsvertrag (AVV), in dem der Anbieter zusichert, wie er mit Daten umgeht, wo sie gespeichert werden und wer darauf zugreifen darf. Erst damit lässt sich die Nutzung mit den Regeln aus [DSGVO und KI](./DSGVO und KI.md) in Einklang bringen. Ohne diesen Vertrag darf das Unternehmen in der Regel keine [personenbezogenen Daten](./Personenbezogene Daten.md) in das Werkzeug geben, und ob Mitarbeitende das mit Privatkonten trotzdem tun, kann niemand kontrollieren.
+Microsoft ist das Beispiel, mit dem du arbeitest. Stand Dezember 2026 gibt es drei Stufen, und ein Hinweis in den Apps zeigt dir deine. „Copilot Chat (Basic)“ ist bei den üblichen Microsoft-365-Abos dabei: Chat mit Websuche und dem, was du hochlädst. „Microsoft 365 Copilot (Basic)“ bringt zusätzlich Copilot-Funktionen in Word, Excel, PowerPoint und OneNote. „Microsoft 365 Copilot (Premium)“ ist die bezahlte Zusatzlizenz pro Person: Copilot zieht deine Mails, Dateien und Meetings automatisch heran, und Agenten mit Arbeitsdaten sind enthalten. Manches wird zusätzlich nach Verbrauch abgerechnet, in Copilot Credits, zum Beispiel Copilot Cowork.
 
-Der dritte Unterschied ist die Verwaltung. Die IT kann Konten anlegen und sperren, festlegen, welche Funktionen und Connectors erlaubt sind, und sehen, wie stark die Nutzung ist. Das hilft beim Einführen und beim Abschalten, wenn jemand das Unternehmen verlässt.
+Der entscheidende Punkt: Der Schutz hängt nicht von der Stufe ab. Microsoft nennt ihn Enterprise Data Protection. Er gilt für alle drei Stufen, sobald du mit deinem Arbeitskonto angemeldet bist, unter denselben Vertragsbedingungen wie für die Mails und Dateien deiner Organisation, mit Microsoft als Auftragsverarbeiter. Eingaben und Antworten werden nicht zum Training der zugrunde liegenden Modelle verwendet. Du erkennst den geschützten Modus am grünen Schild und an der Bezeichnung „Arbeit“ (englisch „Work“) unter deinem Profil. Mit einem privaten Microsoft-Konto gilt nichts davon. Private Konten oder andere Werkzeuge für die Arbeit zu nutzen, heißt [Schatten-KI](./Schatten-KI.md).
 
-Darum stellt die Firma eine Lizenz, statt zu sagen „nehmt halt ChatGPT“. Die Lizenz bündelt Datenschutz, Vertrag und Kontrolle, und sie gibt dir eine klare Antwort auf die Frage, welches Werkzeug du für Firmendaten verwenden darfst. Das Gegenteil davon, Privatkonten für Firmenarbeit, nennt man [Schatten-KI](./Schatten-KI.md).
+Die Lizenz macht die Antworten nicht richtiger. Fehler bleiben dieselben, und das Prinzip [Human-in-the-Loop](./Human-in-the-Loop.md) gilt weiter.
 
-Was die Lizenz nicht tut: Sie macht die Antworten nicht richtiger. Fehler, Erfindungen und Lücken bleiben dieselben wie in der Gratis-Version, und das Prinzip [Human-in-the-Loop](./Human-in-the-Loop.md), also dass ein Mensch prüft, gilt weiterhin.
-
-_Typischer Irrtum:_ „Mit der Business-Lizenz darf ich alles eingeben.“ Die Lizenz regelt, was der Anbieter mit den Daten tut. Was du eingeben darfst, regelt eure [KI-Richtlinie](./KI-Richtlinie.md), und die kann strenger sein.
+_Typischer Irrtum:_ „Mit der Business-Lizenz darf ich alles eingeben.“ Die Lizenz regelt, was der Anbieter mit den Daten tut. Was du eingeben darfst, regelt eure [KI-Richtlinie](./KI-Richtlinie.md), und die kann strenger sein, etwa bei Kundendaten unter einer Vertraulichkeitsvereinbarung.
 
 _Im Alltag:_
 
-> „Ich nutz für die Kundenmails einfach mein privates ChatGPT, geht schneller.“
+> „Ich habe keine Premium-Lizenz, deshalb gebe ich die Auditnotizen lieber nicht in Copilot Chat ein.“
 >
-> „Lieber nicht. Mit der Business-Lizenz der Firma werden die Eingaben nicht fürs Training genutzt, und es gibt einen Vertrag dazu. Bei deinem Privatkonto weißt du das nicht.“
+> „An der Stufe liegt es nicht. Wenn du mit deinem Arbeitskonto angemeldet bist und das grüne Schild siehst, gilt derselbe Schutz. Prüfen musst du nur, ob unsere KI-Richtlinie diese Art von Daten erlaubt.“

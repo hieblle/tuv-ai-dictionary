@@ -1,25 +1,25 @@
 ---
-description: Agent in Copilot Studio, der durch ein Ereignis startet statt durch eine Chat-Eingabe, etwa eine neue Mail oder einen Zeitplan
+description: Agent in Copilot Studio, der durch ein Ereignis startet, etwa eine neue E-Mail oder einen Zeitplan, statt durch eine Chat-Eingabe
 english: Autonomous Agent
-aliases: [Autonomous Agent, Ereignisgesteuerter Agent, Autonomer Agent in Copilot Studio]
+aliases: [Autonomous Agent, Autonome Agenten, Ereignisgesteuerter Agent]
 ---
 
-Ein autonomer Agent ist ein [Agent](./Agent.md) in [Copilot Studio](./Copilot Studio.md), der ohne Chat-Eingabe loslegt. Nicht ein Mensch startet ihn, sondern ein Ereignis: eine neue E-Mail im Postfach, ein ausgefülltes Formular, eine neue Datei in SharePoint oder ein Zeitplan, der alle zehn Minuten feuert.
+Ein autonomer Agent ist ein [Agent](./Agent.md) in [Copilot Studio](./Copilot Studio.md), der ohne Chat-Eingabe zu arbeiten beginnt. Niemand tippt. Ein Ereignis startet die Arbeit, und ein Mensch prüft das Ergebnis. Typische Ereignisse sind eine neue E-Mail in einem Postfach, eine neue Datei in einer SharePoint-Bibliothek, ein neuer Eintrag in einer Liste oder ein Zeitplan.
 
-Technisch macht ein [Event Trigger](./Event Trigger.md) den Unterschied. Sobald ein Agent mindestens einen solchen Auslöser hat, gilt er als autonom. Das Ereignis liefert eine Nachricht an den Agenten, die sogenannte Trigger-Payload, zum Beispiel Text und Absender der E-Mail. Der Agent liest sie, schaut in seine [Instructions](./Instructions.md) und entscheidet mit [Generative Orchestration](./Generative Orchestration.md) selbst, welche [Tools](./Tools.md) oder Topics er einsetzt. Am Ende steht ein Ergebnis, das niemand im Chat angefordert hat: ein angelegtes Ticket, eine beantwortete Mail, ein befüllter Datensatz.
+Technisch macht ein [Event Trigger](./Event Trigger.md) den Unterschied. Der Trigger schickt dem Agenten eine Nachricht mit den Daten des Ereignisses, zum Beispiel Absender, Betreff und Text der E-Mail. Der Agent liest sie, folgt seinen [Instructions](./Instructions.md) und wählt mit [Generative Orchestration](./Generative Orchestration.md) die [Tools](./Tools.md), die er braucht. Am Ende steht etwas, das niemand im Chat angefordert hat: ein Antwortentwurf, ein ausgefüllter Listeneintrag, ein zur Prüfung vorbereiteter Bericht.
 
-Ein Beispiel aus dem Einkauf: Eine Lieferantenrechnung kommt per Mail. Der Agent liest sie, prüft die Bestellnummer im ERP-System, legt den Vorgang an und schickt bei Abweichungen eine Rückfrage an die Sachbearbeiterin. Ein Beispiel aus dem Vertrieb: Ein Formular auf der Website geht ein, der Agent qualifiziert die Anfrage, legt einen Lead an und schlägt eine Antwort vor.
+Ein Beispiel aus dem Labor: Ein Laborbericht trifft in einem gemeinsamen Postfach ein. Der Agent liest die Messwerte aus, vergleicht sie mit den Grenzwerten der Norm und legt den Entwurf eines Prüfberichts zur Freigabe in einen Teams-Kanal.
 
-Damit steigt der [Autonomiegrad](./Autonomiegrad.md) deutlich. Niemand sitzt daneben und liest jede Antwort mit, bevor sie rausgeht. Deshalb gelten die Regeln für Agenten hier besonders streng: Für Schritte mit Außenwirkung, etwa das Versenden einer Mail oder das Ändern von Stammdaten, sollte eine [Freigabe](./Freigabe.md) durch einen Menschen eingebaut sein. Die Anweisungen müssen auch den Fall abdecken, dass die Daten unvollständig oder widersprüchlich sind.
+Damit steigt der [Autonomiegrad](./Autonomiegrad.md) deutlich, denn niemand liest mit, während der Agent arbeitet. Das Muster heißt deshalb Agent plus Trigger plus [Human-in-the-Loop](./Human-in-the-Loop.md). Lass den Agenten vorbereiten und einen Menschen abschicken. Schritte mit Außenwirkung, etwa eine E-Mail an einen Kunden oder eine Änderung an Stammdaten, brauchen eine [Freigabe](./Freigabe.md).
 
-Drei Punkte sind in der Praxis wichtig. Erstens läuft ein autonomer Agent mit den Rechten der Person, die ihn gebaut hat, denn es gibt keinen angemeldeten Nutzer. Was du darfst, darf dann der Agent. Zweitens kostet jeder Lauf Copilot Credits, auch wenn das Ereignis belanglos war. Ein Zeitplan, der alle zehn Minuten feuert, erzeugt rund um die Uhr Verbrauch. Drittens lassen sich die Läufe in der Monitor-Ansicht von Copilot Studio nachvollziehen. Das solltest du nach dem Start regelmäßig tun.
+Drei Punkte sind in der Praxis wichtig, Stand Dezember 2026. Erstens arbeitet ein autonomer Agent im Standard-Harness mit den Verbindungen seines [Makers](./Maker.md), weil es keinen angemeldeten Nutzer gibt. Was dein Konto darf, darf der Agent, also grenze ihn eng ein. Der neuere Microsoft-Copilot-Harness bietet Trigger als Vorschau, und dort kann ein geteilter Agent mit den Zugangsdaten des jeweiligen Nutzers laufen, siehe [Harness in Copilot Studio](./Harness in Copilot Studio.md). Zweitens verbraucht jeder Lauf [Copilot Credits](./Copilot Credits.md), auch wenn alle Kolleginnen und Kollegen eine Microsoft 365 Copilot-Lizenz haben, denn die Lizenz deckt keinen Lauf ohne Nutzer ab. Drittens solltest du die Läufe nach dem Start prüfen. Die Seite „Activity“ zeigt jeden automatischen Lauf Schritt für Schritt, die Seite „Monitor“ zeigt Ergebnisse und Trigger-Nutzung über die Zeit.
 
-Deklarative Agenten in Microsoft Copilot können nicht autonom laufen. Autonomie gibt es in Copilot Studio oder bei Custom Engine Agents.
+Agenten aus dem Agent Builder können nicht autonom laufen. Sie sind deklarative Agenten und warten immer auf einen Nutzer.
 
-_Typischer Irrtum:_ Autonom heißt nicht unkontrolliert. Du legst mit Anweisungen, Werkzeugrechten und Freigabeschritten fest, wie weit der Agent allein gehen darf.
+_Typischer Irrtum:_ Autonom heißt nicht unkontrolliert. Mit Anweisungen, engen Berechtigungen und Freigabeschritten legst du fest, wie weit der Agent allein gehen darf.
 
 _Im Alltag:_
 
-> „Kann unser Rechnungs-Agent nicht einfach selbst loslegen, wenn eine Mail reinkommt?“
+> „Kann unser Rechnungs-Agent nicht einfach loslegen, wenn eine E-Mail reinkommt?“
 >
-> „Ja, dann wird er ein autonomer Agent mit einem Event Trigger auf das Postfach. Aber lass ihn Buchungen nur vorbereiten, die Freigabe bleibt bei dir. Und denk dran, er arbeitet mit deinen Rechten.“
+> „Ja, mit einem Trigger auf das Postfach wird er ein autonomer Agent. Lass ihn die Buchung aber nur vorbereiten, die Freigabe bleibt bei dir. Und denk dran: Er arbeitet mit deinen Rechten und verbraucht bei jedem Lauf Credits.“

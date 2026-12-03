@@ -1,25 +1,23 @@
 ---
-title: Business License
-description: The company version of an AI service, with a data processing contract, no training on your inputs and admin control
-aliases: [Enterprise plan, Business plan, Enterprise version, Team license, Business-Lizenz]
+title: Business Licence
+description: The commercial version of an AI service, with a data processing contract, no training on your inputs and admin control
+aliases: [Enterprise plan, Business plan, Enterprise version, Commercial licence, Business license, Business-Lizenz]
 ---
 
-A business license is the company version of an AI service, such as ChatGPT Business or Enterprise, Claude for Work, Gemini in Google Workspace or Microsoft 365 Copilot. It differs from the free version less in what the AI can do than in the conditions under which it does it.
+A business licence is the commercial version of an AI service that an organisation buys for its staff. It differs from a free consumer version less in what the AI can do than in the conditions.
 
-The most important difference concerns your inputs. With many free versions, the providers may use what you type to train their models. With business licenses this is excluded by contract. Your draft quote, the customer list or the internal minutes remain your data and will not turn up one day in an answer for somebody else.
+Three things are guaranteed. First, your inputs: many free consumer services may use what you type to train their models. A business licence excludes this by contract. Second, the contract itself: a data processing agreement in which the provider commits to how it handles data, where it is processed and who may access it. As a rule, only with that in place can the use be reconciled with [GDPR and AI](./DSGVO und KI.md), and without it the organisation generally may not put [personal data](./Personenbezogene Daten.md) into the tool. Third, administration: IT assigns access and decides which features, agents and connectors are allowed.
 
-The second difference is the contract. A business license usually comes with a data processing agreement (DPA) in which the provider commits to how it handles data, where it is stored and who may access it. Only with that in place can the use be reconciled with the rules under [GDPR and AI](./DSGVO und KI.md). Without this contract, the company generally may not put [personal data](./Personenbezogene Daten.md) into the tool, and whether employees do it anyway with private accounts is something nobody can control.
+Microsoft is the example you work with. As of December 2026 there are three tiers, and a label in the apps shows yours. “Copilot Chat (Basic)” comes with the usual Microsoft 365 subscriptions: chat with web search, plus whatever you upload. “Microsoft 365 Copilot (Basic)” adds Copilot features inside Word, Excel, PowerPoint and OneNote. “Microsoft 365 Copilot (Premium)” is the paid add-on per person: Copilot pulls in your emails, files and meetings automatically and includes agents that use work data. Some things are billed by usage on top, in Copilot Credits, for example Copilot Cowork.
 
-The third difference is administration. IT can create and block accounts, decide which features and connectors are allowed, and see how heavily the tool is used. That helps with the rollout and with switching access off when someone leaves the company.
+The point that matters: the protection does not depend on the tier. Microsoft calls it Enterprise Data Protection. It applies to all three tiers as soon as you are signed in with your work account, under the same contract terms that cover your organisation’s emails and files, with Microsoft acting as data processor. Prompts and answers are not used to train the underlying models. You recognise the protected mode by the green shield and the “Work” label under your profile. With a personal Microsoft account, none of this applies. Using private accounts or other tools for work is called [shadow AI](./Schatten-KI.md).
 
-This is why the company provides a license instead of saying “just use ChatGPT”. The license bundles data protection, contract and control, and it gives you a clear answer to the question of which tool you may use for company data. The opposite, private accounts for company work, is called [shadow AI](./Schatten-KI.md).
+The licence does not make the answers more correct. Errors stay the same, and the [human-in-the-loop](./Human-in-the-Loop.md) principle still applies.
 
-What the license does not do: it does not make the answers more correct. Errors, inventions and gaps stay the same as in the free version, and the [human-in-the-loop](./Human-in-the-Loop.md) principle, meaning a person checks the result, still applies.
-
-_Common misconception:_ “With the business license I can enter anything.” The license governs what the provider does with the data. What you may enter is governed by your [AI policy](./KI-Richtlinie.md), and that can be stricter.
+_Common misconception:_ “With the business licence I can enter anything.” The licence governs what the provider does with the data. What you may enter is governed by your [AI policy](./KI-Richtlinie.md), and that can be stricter, for example for customer data under a confidentiality agreement.
 
 _In practice:_
 
-> “I just use my private ChatGPT for the customer emails, it’s quicker.”
+> “I have no Premium licence, so I’d rather not put the audit notes into Copilot Chat.”
 >
-> “Better not. With the company’s business license, inputs aren’t used for training and there’s a contract covering it. With your private account you don’t know that.”
+> “The tier isn’t the issue. If you’re signed in with your work account and see the green shield, the same protection applies. What you still need to check is whether our AI policy allows this kind of data.”

@@ -1,25 +1,25 @@
 ---
-description: Copilot verankert Antworten in Firmendaten (Work) oder in Web-Ergebnissen (Web), umschaltbar und getrennt geregelt
+description: Copilot verankert Antworten in Arbeitsdaten oder in Web-Ergebnissen, gesteuert über die Work-IQ-Schaltfläche und die Websuche
 english: Work Grounding and Web Grounding
-aliases: [Arbeit und Web, Work-Modus und Web-Modus, Webinhalte-Schalter, Web search in Copilot]
+aliases: [Work-IQ-Schaltfläche, Work IQ Toggle, Arbeit und Web, Work-Modus und Web-Modus, Webinhalte-Schalter, Web search in Copilot]
 ---
 
-Work-Grounding und Web-Grounding sind die beiden Quellen, aus denen [Microsoft Copilot](./Microsoft Copilot.md) eine Antwort speist. Beim Work-Grounding holt Copilot Inhalte aus [Microsoft Graph](./Microsoft Graph.md), also aus deinen Mails, Dateien, Chats und Besprechungen. Beim Web-Grounding schickt es eine Suchanfrage an Bing und nutzt aktuelle Webseiten. Was [Grounding](./Grounding.md) grundsätzlich bedeutet, erklärt der Hauptbegriff.
+Work-Grounding und Web-Grounding sind die beiden Arten von [Grounding](./Grounding.md), aus denen [Microsoft Copilot](./Microsoft Copilot.md) eine Antwort speist. Beim Work-Grounding holt Copilot Inhalte aus deinen Arbeitsdaten: Mails, Dateien, Chats und Besprechungen in [Microsoft Graph](./Microsoft Graph.md), aufbereitet von der Schicht, die Microsoft Work IQ nennt. Beim Web-Grounding schickt es eine Suchanfrage an Bing und nutzt aktuelle Webseiten.
 
-In [Microsoft Copilot Chat](./Microsoft Copilot Chat.md) siehst du beides als Modi „Arbeit“ und „Web“. Im Arbeitsmodus antwortet Copilot aus Firmendaten und kann zusätzlich das Web dazunehmen, wenn der Schalter für Webinhalte an ist. Im Webmodus arbeitet es nur mit öffentlichen Quellen und ohne Zugriff auf deine Daten. In der Antwort trennt Copilot die Herkunft in Abschnitte wie „Aus den Daten deines Unternehmens“ und „Aus dem Web“, jeweils mit Quellenangaben.
+Die Schalter haben sich geändert. Früher hatte [Microsoft Copilot Chat](./Microsoft Copilot Chat.md) zwei Reiter, „Arbeit“ und „Web“. Stand Dezember 2026 hat Microsoft sie durch eine einzige Work-IQ-Schaltfläche oben im Chat ersetzt. Ist Work IQ an, darf Copilot deine Arbeitsdaten nutzen, zusätzlich zum Web und zu deinen Anhängen. Ist Work IQ aus, antwortet es aus dem Web und aus dem, was du anhängst, und kennt weiterhin dein Profil und deine gespeicherten Vorlieben. Mit der Lizenz Microsoft 365 Copilot (Premium) ist die Schaltfläche standardmäßig an. Ohne diese Lizenz gibt es kein Work-Grounding zum Einschalten, siehe [Copilot-Lizenzen](./Copilot-Lizenzen.md). Die Umstellung wird noch ausgerollt.
 
-Die beiden Wege sind technisch getrennt. Web-Grounding ändert keine Berechtigungen in Microsoft 365. Und es schickt nicht deinen ganzen Prompt ins Web: Copilot erzeugt aus deiner Frage eine kurze Suchanfrage aus wenigen Wörtern. Dateien, E-Mails, hochgeladene Dokumente und deine Nutzerkennung gehen nicht an Bing. In Copilot Chat kannst du die tatsächlich gesendeten Suchanfragen nachlesen.
+Web-Grounding ändert keine Berechtigungen in Microsoft 365. Und es schickt nicht deinen ganzen Prompt ins Web: Copilot erzeugt aus deiner Frage eine kurze Suchanfrage. Ganze Dateien, E-Mails und deine Nutzerkennung gehen nicht an Bing. In Copilot Chat stehen die tatsächlich gesendeten Suchanfragen 24 Stunden lang bei den Quellen einer Antwort.
 
-Trotzdem gelten für Websuchen andere Regeln als für Firmendaten. Laut Microsoft fallen sie nicht unter die Datenschutzvereinbarung für Microsoft 365 und nicht unter die [EU Data Boundary](./EU Data Boundary.md). Microsoft sagt zu, Suchanfragen nicht für Werbung und nicht zum Training von Modellen zu nutzen. Für Unternehmen mit strengen Vorgaben ist das dennoch ein Grund, genau hinzusehen.
+Trotzdem gelten für Websuchen andere Regeln als für Firmendaten. Laut Microsoft fallen sie nicht unter die Datenschutzvereinbarung (Data Protection Addendum) und nicht unter die [EU Data Boundary](./EU Data Boundary.md). Microsoft sagt zu, Suchanfragen nicht für Werbung und nicht zum Training von Modellen zu nutzen.
 
-Admins steuern das Web-Grounding über eine Richtlinie mit drei Stufen: Web an, Web aus, oder Web nur im Webmodus und in Copilot Chat, aber nicht im Arbeitsmodus. Ohne Richtlinie ist Web-Grounding an. Zusätzlich lassen sich einzelne Domänen von der Websuche ausschließen. Du selbst findest in den Einstellungen den Schalter „Webinhalte“, der geräteübergreifend gilt.
+Admins steuern das Web-Grounding über die Richtlinie „Allow web search in Copilot“. Sie hat drei Stufen: an, aus, oder nur dort aus, wo Copilot mit deinen Arbeitsdaten arbeitet. Die Richtlinie verwendet noch die alten Namen Work mode und Web mode. Ohne Richtlinie ist die Websuche an. Deinen eigenen Schalter findest du in den Einstellungen der Copilot-App unter Personalisierung, Erweitert. Hat der Admin die Websuche abgeschaltet, ist er ausgegraut.
 
-Im Alltag gilt: Fragen zu Projekten, Personen und Dokumenten gehören in den Arbeitsmodus. Fragen nach aktuellen Gesetzen, Marktpreisen oder Nachrichten brauchen das Web. Die Kombination hilft bei Aufgaben wie „Vergleiche unser Angebot mit den öffentlichen Preisen des Wettbewerbers“. Prüfe Webquellen wie bei jeder [Websuche](./Websuche.md), bevor du sie weitergibst.
+Ein [Maker](./Maker.md) entscheidet in Copilot Studio dieselben zwei Dinge pro Agent: Quellen unter [Knowledge](./Knowledge.md) für Arbeitsdaten und die Einstellung „Web Search“ für das öffentliche Web.
 
-_Typischer Irrtum:_ Viele glauben, im Arbeitsmodus bleibe alles im Haus. Solange der Webschalter an ist, kann Copilot für dieselbe Frage auch eine Suchanfrage an Bing schicken.
+_Typischer Irrtum:_ Viele glauben, mit eingeschaltetem Work IQ bleibe alles im Haus. Solange die Websuche erlaubt ist, kann Copilot trotzdem eine Suchanfrage an Bing schicken.
 
 _Im Alltag:_
 
-> „Copilot soll mir die neue Reisekostenpauschale nennen. Warum zeigt es mir zuerst unsere alte Richtlinie?“
+> „Ich habe Copilot gefragt, was die aktuelle Ausgabe der Norm verlangt, und es zitiert unsere interne Checkliste von vor zwei Jahren.“
 >
-> „Weil du im Arbeitsmodus bist und die Richtlinie auf SharePoint liegt. Schalte Webinhalte dazu oder frag im Webmodus, dann bekommst du den aktuellen Satz aus einer öffentlichen Quelle.“
+> „Work IQ ist an, also hat es zuerst die Checkliste auf SharePoint gefunden. Frag ausdrücklich nach der öffentlichen Quelle oder schalte Work IQ für diese Frage aus. Und prüf die Webquelle, bevor du sie zitierst.“

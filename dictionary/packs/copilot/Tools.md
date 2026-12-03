@@ -1,24 +1,24 @@
 ---
-description: Bausteine in Copilot Studio, mit denen ein Agent andere Systeme anspricht, etwa Konnektoren, Flows, Prompts, APIs und MCP-Server
-aliases: [Actions, Aktionen, Plugins, Plugin Actions, Werkzeuge, Tool Groups]
+description: Bausteine in Copilot Studio, mit denen ein Agent in anderen Systemen handelt, etwa Konnektoren, Agent Flows, Prompts und MCP-Server
+aliases: [Actions, Aktionen, Plugin Actions, Add a tool, Tool Nodes, Werkzeuge]
 ---
 
-Tools sind in [Copilot Studio](./Copilot Studio.md) die Bausteine, mit denen ein [Agent](./Agent.md) über das Antworten hinaus etwas tut: Daten abfragen, einen Datensatz anlegen, eine E-Mail schicken, einen Ablauf starten. Das allgemeine Prinzip dahinter beschreibt der Eintrag [Tool Use](./Tool Use.md). Hier geht es darum, wie es in Copilot Studio konkret aussieht.
+Tools sind in [Copilot Studio](./Copilot Studio.md) die Bausteine, mit denen ein [Agent](./Agent.md) über das Antworten hinaus etwas tut: Daten abfragen, einen Datensatz anlegen, eine E-Mail schicken, einen Ablauf starten. Das allgemeine Prinzip beschreibt der Eintrag [Tool Use](./Tool Use.md).
 
-Der Name hat sich mehrfach geändert. Anfangs hießen diese Bausteine Plugins, dann Actions (Aktionen), seit 2025 Tools. In Menüs steht heute „Tool hinzufügen“, der Knoten in einem [Topic](./Topics.md) heißt aber teils noch Aktionsknoten. Ältere Anleitungen und Schulungsvideos verwenden die alten Namen, gemeint ist dasselbe.
+Auf der Seite Tools eines Agenten wählst du „Add a tool“. Stand Dezember 2026 nennt Microsoft sieben Arten: einen fertigen [Power Platform Connector](./Power Platform Connectors.md) mit Aktionen wie „Send an email (V2)“, einen Custom Connector, einen [Agent Flow](./Agent Flows.md) für mehrere Schritte in fester Reihenfolge, einen [Prompt](./Prompt Tool.md) für eine wiederkehrende Textaufgabe, eine REST-API, einen MCP-Server (siehe [MCP in Copilot Studio](./MCP in Copilot Studio.md)) und [Computer Use](./Computer Use in Copilot Studio.md). Im selben Dialog wählst du ein vorhandenes Tool aus oder legst ein neues an.
 
-Ein Tool kann verschiedene Dinge sein: ein [Power Platform Connector](./Power Platform Connectors.md) zu Outlook, SharePoint, Dataverse, SAP oder ServiceNow, ein [Agent Flow](./Agent Flows.md) für mehrstufige Automatisierung, ein [Prompt Tool](./Prompt Tool.md), das einen eigenen Modellaufruf kapselt, eine REST-API, ein MCP-Server (siehe [MCP in Copilot Studio](./MCP in Copilot Studio.md)) oder [Computer Use](./Computer Use in Copilot Studio.md). Jedes Tool hat einen Namen, eine Beschreibung, Eingaben und ein Verhalten nach dem Aufruf.
+Jedes Tool hat eine Konfigurationsseite. Unter Details vergibst du Name und Beschreibung. Die Beschreibung ist wichtig: Bei [Generative Orchestration](./Generative Orchestration.md) entscheidet der Agent anhand von Name, Beschreibung und Gespräch, ob er das Tool aufruft. „Hilft bei Bestellungen“ führt zu falschen Aufrufen. Besser: „Legt eine Bestellanforderung an. Nicht für Statusabfragen.“ Mit „Allow agent to decide dynamically when to use the tool“ darf der Agent das Tool selbst wählen. Ohne diese Option ruft es nur ein [Topic](./Topics.md) auf. „Ask the end user before running“ holt vorher eine Bestätigung ein und ist standardmäßig aus. Schalte es für alles ein, was etwas versendet oder ändert. Das ist deine [Freigabe](./Freigabe.md). Unter Authentication legst du fest, ob das Tool mit den Zugangsdaten der Nutzerin läuft, das ist die Voreinstellung, oder mit deinen eigenen als Maker.
 
-Die Beschreibung ist wichtiger, als sie aussieht. Bei [Generative Orchestration](./Generative Orchestration.md) entscheidet der Agent anhand von Beschreibung und Gesprächskontext, ob und wann er ein Tool nutzt. Eine vage Beschreibung wie „Hilft bei Bestellungen“ führt zu falschen Aufrufen. Besser: „Legt eine Bestellanforderung im Einkaufssystem an. Nicht für Statusabfragen.“ Bei klassischer Orchestrierung ruft nur ein Topic ein Tool explizit auf.
+Eingaben füllt das Modell standardmäßig aus dem Gespräch, und der Agent fragt nach, was fehlt. Unter Completion legst du fest, was danach passiert: Der Agent verwendet das Ergebnis in seiner eigenen Antwort, schreibt eine Antwort mit generativer KI oder sendet einen festen Text oder eine Adaptive Card.
 
-In den Einstellungen eines Tools legst du fest, ob der Agent es selbst wählen darf, ob er den Nutzer vorher um [Freigabe](./Freigabe.md) fragen soll, ob Eingaben vom Modell gefüllt oder fest vorgegeben werden, und ob das Tool mit den Rechten der Nutzerin oder des Erstellers läuft. Außerdem, was nach dem Aufruf passiert: nichts antworten, eine KI-formulierte Antwort schreiben oder eine feste Nachricht beziehungsweise Adaptive Card ausgeben.
+Grenzen: Ein Agent darf bis zu 128 Tools haben, Microsoft empfiehlt aber 25 bis 30, weil die Auswahl mit mehr Tools ungenauer wird. Tools, die eine Datenrichtlinie blockiert, erscheinen als nicht verfügbar, und ein Info-Symbol nennt die Richtlinie.
 
-Grenzen: Ein Agent darf bis zu 128 Tools haben, Microsoft empfiehlt deutlich weniger, etwa 25 bis 30, weil die Auswahl sonst ungenau wird. Tools, die eine DLP-Richtlinie blockiert, erscheinen ausgegraut. Im GitHub Copilot [Harness](./Harness.md) findest du Tools im Build-Tab, mit Work IQ als vorinstalliertem Standard-Tool.
+Ältere Unterlagen nennen Tools „Actions“ oder „Plugins“. Stand Dezember 2026 meint Microsoft mit „Plugin“ etwas anderes: ein Paket aus Skills, Tools und Agenten, das Admins in Microsoft Copilot bereitstellen.
 
-_Typischer Irrtum:_ Ein Tool ist kein Zugriff auf alles in einem System. Es ist eine konkrete Fähigkeit, etwa „E-Mail senden“, mit genau den Rechten, die die hinterlegte Verbindung hat.
+_Typischer Irrtum:_ Ein Tool ist kein Zugriff auf alles in einem System. Es ist eine konkrete Fähigkeit, etwa „E-Mail senden“, mit genau den Rechten der hinterlegten Verbindung.
 
 _Im Alltag:_
 
-> „Ich habe den SharePoint-Connector als Tool hinzugefügt, aber der Agent legt keine Dateien ab.“
+> „Ich habe ‚Send an email‘ als Tool hinzugefügt, aber der Agent nutzt es nie.“
 >
-> „Schau auf die Beschreibung und auf die Verbindung. Steht da, dass das Tool Dateien speichert? Und läuft es mit deinen Rechten oder denen des Nutzers?“
+> „Benenn es nach dem, was es tut, zum Beispiel ‚Entwurf an Lead-Auditor senden‘, und beschreib, wann es dran ist. Der Agent wählt nach Name und Beschreibung. Und schalte die Bestätigung vor dem Senden ein.“

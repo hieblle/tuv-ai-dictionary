@@ -1,22 +1,25 @@
 ---
-description: Software per Chat erstellen lassen, ohne selbst Code zu schreiben, mit Coding-Agenten wie Claude Code, GitHub Copilot oder Lovable
+description: Software per Chat erstellen lassen, ohne selbst Code zu schreiben, mit einem Coding-Agenten wie GitHub Copilot oder Copilot Code
+english: Vibe coding
 aliases: [Coding-Agent, KI-Programmierung]
 ---
 
-Vibe Coding heißt, Software per Chat erstellen zu lassen, ohne selbst eine Zeile Code zu schreiben. Du beschreibst, was das Programm tun soll, ein Coding-Agent schreibt und startet den Code, und du sagst, was noch anders sein soll.
+Vibe Coding heißt, Software per Chat erstellen zu lassen, ohne selbst Code zu schreiben. Du beschreibst, was das Programm tun soll, ein Coding-Agent schreibt den Code und führt ihn aus, und du sagst, was sich ändern muss.
 
-Dahinter stecken [Agenten](./Agent.md), die auf Programmieren spezialisiert sind: Claude Code, GitHub Copilot, Lovable, Replit oder Codex in ChatGPT. Sie schreiben nicht nur Code, sondern testen ihn in einer Sandbox, lesen Fehlermeldungen und bessern nach, in derselben Schleife wie jeder andere Agent. Der Name kommt daher, dass man dem Gefühl (Vibe) folgt, statt den Code zu verstehen: Funktioniert es? Gut. Wenn nicht, beschreibst du das Problem, und der Agent versucht es noch einmal.
+Dahinter stehen [Agenten](./Agent.md), die aufs Programmieren spezialisiert sind. Sie schreiben Code, führen ihn aus, lesen die Fehlermeldungen und bessern nach, in derselben Schleife wie jeder andere Agent. Der Name kommt daher, dass man nach Gefühl arbeitet, nach dem Vibe, statt den Code zu verstehen.
 
-Für Nicht-Entwickler ist das ein Weg, kleine Werkzeuge selbst zu bauen. Im Controlling wird aus einer Excel-Auswertung, die bisher jeden Monat zwei Stunden Handarbeit war, ein kleines Skript, das die Dateien einliest und die Zusammenfassung erzeugt. Im Vertrieb entsteht in einer Stunde ein Prototyp für einen Angebotsrechner. In der Verwaltung ein Formular, das Anträge in eine Liste schreibt. Typisch sind Dinge, die bisher zu klein für die IT waren.
+In der Microsoft-Welt gibt es dafür drei Orte (Stand Dezember 2026). GitHub Copilot ist der Coding-Assistent für Entwickler und wird eigens lizenziert. Copilot Code ist eine Registerkarte in Microsoft Copilot, die aus einer Beschreibung ein Dashboard, ein kleines internes Werkzeug oder ein Skript macht und eine Live-Vorschau zeigt. Es ist eine Vorschau in Microsofts Frontier-Programm und wird nach Verbrauch abgerechnet, die meisten sehen es also noch nicht. Und Copilot Cowork kann aus einer Beschreibung einfache interaktive Apps bauen. Ist nichts davon für dich freigeschaltet, dann ist das vorerst die Antwort: Andere Coding-Werkzeuge sind im Job keine Option.
 
-Die Grenze liegt dort, wo andere von dem Programm abhängen. Wartung: Wenn das Skript in drei Monaten nicht mehr läuft, weil sich das Excel-Format geändert hat, muss jemand den Fehler finden, und du hast den Code nie gelesen. Sicherheit: Ein Agent schreibt Code, der funktioniert, nicht unbedingt Code, der Passwörter schützt oder Eingaben prüft. Firmen-IT: Ein Tool, das auf Kundendaten zugreift, in der Firma verteilt wird oder an Systeme angebunden ist, fällt unter die Regeln der IT und der [KI-Richtlinie](./KI-Richtlinie.md), ganz gleich, wer es gebaut hat. Sonst entsteht eine neue Form von [Schatten-KI](./Schatten-KI.md): Programme, die im Unternehmen laufen, aber niemand verantwortet.
+Für Nicht-Entwickler ist das ein Weg, kleine Werkzeuge zu bauen, die bisher zu klein für die IT waren: ein Skript für eine monatliche Excel-Auswertung, ein Prototyp für einen Audittage-Rechner.
 
-Eine gute Faustregel: Vibe Coding für Dinge, die du allein nutzt, die mit unkritischen Daten arbeiten und die du notfalls wegwerfen kannst. Alles, was bleiben soll, geht zur IT, und dort ist der Prototyp eine gute Vorlage, weil er zeigt, was du brauchst.
+Die Grenze liegt dort, wo andere sich auf das Programm verlassen. Wartung: Wenn das Skript nicht mehr läuft, weil sich das Excel-Format geändert hat, muss jemand den Fehler finden, und du hast den Code nie gelesen. Sicherheit: Ein Agent schreibt Code, der funktioniert, aber nicht unbedingt Code, der Passwörter schützt. Und Regeln: Ein Werkzeug, das auf Kundendaten zugreift oder in der Organisation geteilt wird, fällt unter die Regeln der IT und die [KI-Richtlinie](./KI-Richtlinie.md), egal wer es gebaut hat. Sonst entsteht eine neue Form von [Schatten-KI](./Schatten-KI.md): Programme, für die niemand zuständig ist.
 
-_Typischer Irrtum:_ Dass der Code läuft, heißt nicht, dass er richtig ist. Ein Skript kann die Summe falsch bilden und trotzdem fehlerfrei durchlaufen. Prüfe das Ergebnis mit einem Fall, den du von Hand nachgerechnet hast.
+Eine Faustregel: Vibe Coding für Dinge, die du allein nutzt, mit unkritischen Daten, die du auch wieder wegwerfen könntest. Alles, was Bestand haben soll, geht an die IT, und dort ist der Prototyp eine gute Vorlage. Frag dich vor dem Bauen, ob ein Flow in Power Automate oder ein Agent in Copilot Studio die Aufgabe auch erledigen würde.
+
+_Typischer Irrtum:_ Dass der Code läuft, heißt nicht, dass er richtig ist. Ein Skript kann falsch summieren und trotzdem ohne Fehler durchlaufen. Prüfe das Ergebnis an einem Fall, den du von Hand nachgerechnet hast.
 
 _Im Alltag:_
 
-> „Ich habe mir mit Claude Code ein Skript gebaut, das die Monatsauswertung aus fünf Excel-Dateien zusammenfasst. Soll ich das dem ganzen Team geben?“
+> „Ich habe mir von Copilot eine kleine App bauen lassen, die den Monatsbericht aus fünf Excel-Dateien zusammenstellt. Soll ich die dem ganzen Team geben?“
 >
-> „Für dich selbst super. Wenn das Team damit arbeiten soll, zeig es der IT. Die muss wissen, dass es existiert, und jemand muss es pflegen, wenn sich das Format ändert.“
+> „Für dich selbst passt das. Wenn das Team damit arbeiten soll, zeig sie der IT. Die muss wissen, dass es sie gibt, und jemand muss sie pflegen, wenn sich das Format ändert.“

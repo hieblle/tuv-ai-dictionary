@@ -1,11 +1,11 @@
 ---
 title_de: Microsoft Copilot
 title_en: Microsoft Copilot
-stand_de: November 2026
-stand_en: November 2026
+stand_de: Dezember 2026
+stand_en: December 2026
 description_de: Begriffe rund um Microsoft Copilot, Copilot Studio und Agenten im Microsoft-Ökosystem
 description_en: Terms around Microsoft Copilot, Copilot Studio and agents in the Microsoft ecosystem
-chapters_en: [The Copilot Family, Agents in Copilot, "Copilot Studio: Basics", "Copilot Studio: Advanced", Data and Security]
+chapters_en: [The Copilot Family, Agents in Copilot, "Copilot Studio: Basics", "Copilot Studio: Advanced", Data and Security, Licences and Cost]
 ---
 
 ## Kapitel 1 — Copilot-Familie
@@ -13,15 +13,17 @@ chapters_en: [The Copilot Family, Agents in Copilot, "Copilot Studio: Basics", "
 - Microsoft Copilot
 - Microsoft Copilot Chat
 - Copilot Pages
-- Copilot Notebooks
+- Copilot Workspaces
 - Researcher und Analyst
 - Copilot Memory
-- Scheduled Prompts
+- Scheduled Tasks
 - Agent Builder in Copilot
 - Copilot Studio
 
 ## Kapitel 2 — Agenten in Copilot
 
+- Deklarativer Agent
+- Custom Engine Agent
 - Autonomer Agent
 - Event Trigger
 - Copilot Connectors
@@ -43,6 +45,8 @@ chapters_en: [The Copilot Family, Agents in Copilot, "Copilot Studio: Basics", "
 - Agent Flows
 - Prompt Tool
 - Model Selection
+- Maker
+- Power Automate
 
 ## Kapitel 4 — Copilot Studio: Fortgeschritten
 
@@ -56,11 +60,21 @@ chapters_en: [The Copilot Family, Agents in Copilot, "Copilot Studio: Basics", "
 - Environments und Solutions
 - Authentication
 - Sharing
+- Microsoft Foundry
 
 ## Kapitel 5 — Daten und Sicherheit
 
 - Microsoft Graph
 - Semantischer Index
 - Work-Grounding und Web-Grounding
+- Security Trimming
+- Oversharing
+- Sensitivity Labels
+- DLP
 - Enterprise Data Protection
 - EU Data Boundary
+
+## Kapitel 6 — Lizenzen und Kosten
+
+- Copilot-Lizenzen
+- Copilot Credits

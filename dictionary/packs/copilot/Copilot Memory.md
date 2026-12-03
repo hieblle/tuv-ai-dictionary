@@ -1,24 +1,24 @@
 ---
-description: Personalisierung in Copilot mit gespeicherten Erinnerungen und eigenen Anweisungen, die über einzelne Chats hinaus gelten
-aliases: [Memory in Copilot, Saved Memories, Custom Instructions, Enhanced Personalization, Personalisierung in Copilot]
+description: Personalisierung in Microsoft Copilot über gespeicherte Erinnerungen, Chatverlauf, Work Insights und eigene Anweisungen
+aliases: [Memory in Copilot, Memory in Work IQ, Copilot personalization and memory, Saved Memories, Custom Instructions, Enhanced Personalization, Personalisierung in Copilot]
 ---
 
-Copilot Memory ist die Personalisierung in Microsoft Copilot. Copilot merkt sich Dinge über dich, die über einen einzelnen Chat hinaus gelten: deine Rolle, bevorzugte Sprache, laufende Projekte, wie du Zusammenfassungen gern hast. Beim nächsten Gespräch nutzt er das, ohne dass du es wiederholst. Das Grundprinzip beschreibt der Eintrag [Memory](./Memory.md), hier geht es um die Umsetzung in Copilot.
+Copilot Memory ist die Personalisierung in [Microsoft Copilot](./Microsoft Copilot.md). Copilot merkt sich Dinge über dich, die über einen einzelnen Chat hinaus gelten: deine Rolle, deine bevorzugte Sprache, wie du Zusammenfassungen gern hast. Im nächsten Gespräch nutzt er sie, ohne dass du dich wiederholst. Das allgemeine Prinzip steht unter [Memory](./Memory.md). Microsofts Hilfeseiten nennen die Funktion auch „Memory in Work IQ“.
 
-Die Personalisierung hat drei Teile, die du in den Einstellungen unter Personalization findest. Saved Memories (gespeicherte Erinnerungen) sind einzelne Fakten, die Copilot aus deinen Chats ableitet oder die du ihm ausdrücklich gibst: „Merk dir, dass ich im Einkauf arbeite und Angebote immer netto brauche.“ Custom Instructions (eigene Anweisungen) sind Vorgaben, die für jede Antwort gelten, etwa „Antworte kurz, auf Deutsch, ohne Aufzählungen“. Dazu kommt der Chatverlauf, aus dem Copilot bei Bedarf Zusammenhänge zieht. Zusätzlich kennt Copilot mit Lizenz deine Arbeitsumgebung über den [Microsoft Graph](./Microsoft Graph.md), das ist aber kein Memory, sondern Grounding.
+Die Personalisierung hat mehrere Teile. Saved Memories sind einzelne Fakten. Copilot schlägt vor, etwas zu speichern, das wichtig wirkt, oder du sagst es ausdrücklich: „Merk dir, dass ich Managementsysteme auditiere und Feststellungen mit Normkapitel brauche.“ Der Hinweis „Memory updated“ bestätigt das. Custom Instructions sind Regeln für jede Antwort, etwa „Antworte kurz und auf Deutsch“. Aus deinem Chatverlauf leitet Copilot ab, was dir wichtig ist. Work Insights stammen aus deinen Arbeitsinhalten, zum Beispiel dein Schreibstil in Mails. Mit der Frage „Was weißt du über mich?“ bekommst du eine Übersicht.
 
-Was gespeichert ist, kannst du einsehen, einzeln löschen oder komplett abschalten. Das Löschen eines Chats löscht die daraus entstandenen Erinnerungen nicht, dafür gibt es die eigene Liste. Die Daten liegen laut Microsoft in einem versteckten Ordner deines Exchange-Postfachs, also innerhalb des Unternehmens. Admins steuern die Funktion über die Einstellung Enhanced Personalization. Ist sie aus, können Nutzer Memory nicht einschalten.
+Du verwaltest das alles in der Copilot-App unter „Settings and more“, dann „Chat settings“, dann „Personalization“. Dort siehst und löschst du gespeicherte Erinnerungen oder schaltest die Teile ab. Einen Chat zu löschen löscht nicht die Erinnerungen, die daraus entstanden sind. Ein temporärer Chat nutzt und verändert das Memory nicht. Die Aufbewahrungsregeln deiner Organisation können für ihn trotzdem gelten.
 
-Stand Oktober 2026 führt Microsoft Teile der Funktion noch als Vorschau, und der Termin für die allgemeine Verfügbarkeit wurde mehrfach verschoben. Ob und in welchem Umfang Memory bei dir aktiv ist, siehst du in den Einstellungen. Die Funktion steht laut Microsoft auch in [Microsoft Copilot Chat](./Microsoft Copilot Chat.md) ohne Lizenz zur Verfügung.
+Laut Microsoft liegen die Erinnerungen in einem verborgenen Ordner deines Exchange-Postfachs, also im Microsoft 365 deiner Organisation. Admins steuern die Funktion über die Einstellung „Enhanced personalization“. Sie ist standardmäßig an. Ist sie aus, kannst du Memory nicht einschalten. Stand Dezember 2026 führt Microsofts Admin-Dokumentation Personalisierung und Memory weiterhin als Preview. Verfügbar ist die Funktion in [Microsoft Copilot Chat](./Microsoft Copilot Chat.md) mit und ohne kostenpflichtige Lizenz.
 
-Im Alltag spart Memory Wiederholungen. Wer Copilot jeden Tag für Mails nutzt, legt einmal fest, dass Entwürfe per Sie und ohne Floskeln formuliert werden. Wer ein Projekt betreut, lässt sich merken, wer die Ansprechpartner sind und welche Vorlage gilt. Aber Memory sammelt auch, was du nebenbei erwähnst: Namen von Kunden, eine Krankmeldung, einen Konflikt im Team. Darum lohnt ein regelmäßiger Blick in die Liste. Was dort nicht hingehört, löschst du ([Personenbezogene Daten](./Personenbezogene Daten.md)).
+Im Alltag spart Memory Wiederholungen. Es sammelt aber auch, was du nebenbei erwähnst: Kundennamen, eine Krankmeldung, einen Konflikt im Team. Schau regelmäßig in die Liste und lösch, was dort nicht hingehört ([personenbezogene Daten](./Personenbezogene Daten.md)).
 
-Für die Compliance gibt es eine Besonderheit: Erinnerungen fallen laut Microsoft nicht unter die üblichen Aufbewahrungsrichtlinien, sind aber über eDiscovery auffindbar. Wer dafür zuständig ist, sollte das kennen (eDiscovery und Audit).
+Ein Detail für die Compliance: Laut Microsoft gelten die üblichen Aufbewahrungsrichtlinien nicht für Erinnerungen, und Memory-Aktionen erzeugen keine Einträge im Audit-Protokoll. Admins können gespeicherte Erinnerungen trotzdem über eDiscovery finden und löschen. Wer für Datenschutz zuständig ist, sollte das wissen.
 
-_Typischer Irrtum:_ Memory bedeutet nicht, dass Copilot alle alten Chats kennt. Er speichert ausgewählte Fakten. Was nicht als Erinnerung angelegt wurde, ist im nächsten Chat nicht da.
+_Typischer Irrtum:_ Memory ist kein Grounding. Was Copilot in deinem Postfach und deinen Dateien findet, holt er jedes Mal frisch über [Microsoft Graph](./Microsoft Graph.md). Im Memory stehen nur ausgewählte Fakten über dich und deine Vorlieben.
 
 _Im Alltag:_
 
-> „Copilot schreibt meine Mailentwürfe plötzlich auf Englisch, obwohl ich das nie wollte.“
+> „Copilot schreibt meine Mail-Entwürfe plötzlich auf Englisch, das wollte ich nie.“
 >
-> „Schau in den Einstellungen unter Personalisierung nach. Wahrscheinlich hat er sich aus einem englischen Projekt etwas gemerkt. Lösch den Eintrag oder schreib in die eigenen Anweisungen, dass Mails auf Deutsch sein sollen.“
+> „Schau in den Chat-Einstellungen unter Personalization nach. Wahrscheinlich hat er sich etwas aus einem englischen Projekt gemerkt. Lösch die Erinnerung oder schreib in deine Custom Instructions, dass Mails auf Deutsch sein sollen.“

@@ -1,23 +1,23 @@
 ---
-description: Der Anweisungstext eines Agenten in Copilot Studio, der Rolle, Ton, Grenzen und Vorgehen festlegt
+description: Der Anweisungstext eines Agenten in Copilot Studio, der Rolle, Grenzen, Antwortformat und Vorgehen festlegt
 english: Instructions
 aliases: [Anweisungen, Agent Instructions, Agentenanweisungen]
 ---
 
-Instructions (Anweisungen) sind der Text, mit dem du einem Agenten in [Copilot Studio](./Copilot Studio.md) sagst, wer er ist, was er tun soll und was nicht. Technisch ist das der [Systemprompt](./Systemprompt.md) des Agenten: Er wird dem Sprachmodell bei jeder Anfrage unsichtbar vorangestellt. Du findest das Feld auf der Übersichtsseite des Agenten.
+Instructions (Anweisungen) sind der Text, mit dem du einem Agenten in [Copilot Studio](./Copilot Studio.md) sagst, wer er ist, was er tun soll und was nicht. Technisch ist das der [Systemprompt](./Systemprompt.md) des Agenten: Er wird dem Sprachmodell bei jeder Anfrage unsichtbar vorangestellt. Du findest das Feld auf der Seite „Overview“ des Agenten unter „Instructions“. Es fasst bis zu 8.000 Zeichen.
 
-Bei [generativer Orchestration](./Generative Orchestration.md) sind die Instructions die zentrale Steuerung. Der Agent entscheidet anhand der Instructions und der Beschreibungen von [Topics](./Topics.md), [Tools](./Tools.md) und Wissensquellen, welche Schritte er geht. Steht in den Instructions „Prüfe zuerst im Handbuch, bevor du ein Ticket anlegst“, hält sich der Agent in der Regel daran. Steht nichts dazu, entscheidet er selbst.
+Bei [generativer Orchestration](./Generative Orchestration.md) nutzt der Agent die Instructions für drei Dinge: Er entscheidet, welche [Tools](./Tools.md), [Topics](./Topics.md) und Quellen aus [Knowledge](./Knowledge.md) er aufruft, er füllt die Eingaben eines Tools, und er formuliert die Antwort. Der Orchestrator wählt Tools, Topics und Quellen zuerst nach ihren Namen und Beschreibungen aus. Ein Tool namens „IT-Ticket anlegen“ mit der Beschreibung „Verwenden, wenn jemand ein technisches Problem meldet“ wird gewählt. „Flow1“ nicht. Bring also zuerst Namen und Beschreibungen in Ordnung und nutze die Instructions für Fälle, die mehrdeutig sind oder eine feste Reihenfolge brauchen.
 
-Microsoft gibt einen Leitfaden für gute Instructions. Schreib einfach und aktiv, in kurzen Sätzen oder nummerierten Schritten. Nenne Tools und Topics mit genau dem Namen, den sie in Copilot Studio tragen. Beschreibe nicht nur, was ein Tool kann, sondern auch, wofür es nicht gedacht ist. Lege fest, was der Agent bei Unsicherheit tut, etwa „Wenn die Antwort nicht in den Wissensquellen steht, sag das und verweise auf HR“. Lege Ton und Sprache fest, etwa Du oder Sie. Und sag, wie Quellen angegeben werden sollen, zum Beispiel „Nenne immer die Quelle im Text“.
+Microsoft empfiehlt drei kurze Teile, geschrieben als Markdown-Abschnitte: Constraints (was der Agent beantwortet und was er ablehnt), Response format (Länge, Aufbau, was immer enthalten sein muss) und Guidance (welche Quelle oder welches Tool wann). Tippst du im Feld einen Schrägstrich „/“, wählst du ein Tool, ein Topic, eine Wissensquelle, einen anderen Agenten, eine Variable oder eine Power-Fx-Formel aus einem Menü, statt den Namen frei zu tippen. Eine Anweisung zu einem Tool oder einer Quelle, die der Agent gar nicht hat, kann er nicht befolgen, und er sagt dir das auch nicht.
 
-Ein paar Mechaniken lohnt es sich zu kennen. Mit einem Schrägstrich „/“ im Textfeld verweist du direkt auf ein Tool, eine Variable, eine Power-Fx-Formel oder einen verbundenen Agenten, statt den Namen frei zu tippen. Das Wort „reason“ in einem Schritt weist den Agenten an, für diesen Schritt ein Reasoning-Modell zu nutzen, sofern Deep Reasoning in deiner Umgebung aktiv ist. Neben den Agent Instructions gibt es weitere Anweisungsfelder: Payload Instructions bei [Event Triggern](./Event Trigger.md), Prompt Instructions im [Prompt Tool](./Prompt Tool.md) und eigene Instructions je Child Agent.
+Manches lässt sich hier nicht steuern. Microsoft rät von Anweisungen ab, die die Darstellung von Quellenangaben ändern, weil der Agent dann gültige Antworten verwerfen kann. Auch das Suchverhalten und die Fallback-Nachricht erreichst du so nicht: Diesen Text änderst du im System-Topic „Fallback“. Und Instructions sind keine Sicherheitsmaßnahme. „Gib keine Gehaltsdaten heraus“ ist ein Wunsch an das Modell, keine Zugriffskontrolle, und gegen [Prompt Injection](./Prompt Injection.md) schützt der Satz nur begrenzt. Was der Agent nicht sehen soll, darf nicht in seinen Wissensquellen liegen.
 
-Instructions ersetzen keine Sicherheitsmaßnahmen. Ein Satz wie „Gib keine Gehaltsdaten heraus“ ist ein Wunsch an das Modell, keine Zugriffskontrolle, und gegen [Prompt Injection](./Prompt Injection.md) schützt er nur begrenzt. Was der Agent nicht sehen soll, darf nicht in seinen Wissensquellen liegen. Teste Änderungen an den Instructions im [Test Panel](./Test Panel und Activity Map.md) mit denselben Fragen wie vorher, weil ein neuer Satz auch anderes Verhalten verschieben kann.
+Füge immer nur eine Regel hinzu und stell danach im [Test Panel](./Test Panel und Activity Map.md) dieselben Fragen wie vorher. Trigger und Prompts haben eigene Anweisungsfelder, siehe [Event Trigger](./Event Trigger.md) und [Prompt Tool](./Prompt Tool.md). All das beschreibt den Standard-[Harness](./Harness in Copilot Studio.md), Stand Dezember 2026.
 
-_Typischer Irrtum:_ Längere Instructions sind nicht automatisch bessere. Widersprüchliche oder zu viele Regeln machen den Agenten unberechenbarer, nicht genauer.
+_Typischer Irrtum:_ Längere Instructions sind nicht automatisch bessere. Microsoft empfiehlt, sie so kurz und einfach wie möglich zu halten, weil widersprüchliche Regeln den Agenten unberechenbarer machen.
 
 _Im Alltag:_
 
-> „Der Agent erfindet Antworten, wenn im SharePoint nichts steht. Kann ich das abstellen?“
+> „Der Agent erfindet Antworten, wenn in der Audit-Checkliste nichts dazu steht. Kann ich das in den Instructions verbieten?“
 >
-> „Schreib es in die Instructions: ‚Antworte nur aus den Wissensquellen. Wenn dort nichts steht, sag das und nenne den Ansprechpartner.‘ Danach mit zehn alten Fragen testen.“
+> „Ein Satz hilft, aber der Schalter sitzt in den Einstellungen: Schalte unter Generative AI ‚Allow ungrounded responses‘ aus. Dann trägst du im Fallback-Topic die Ansprechperson ein und testest mit deinen Standardfragen.“

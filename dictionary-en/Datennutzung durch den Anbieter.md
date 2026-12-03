@@ -1,23 +1,23 @@
 ---
 title: Provider Data Use
-description: Whether the provider uses your inputs to train its models; depends on the account, the contract and your settings
-aliases: [Training on user data, Opt-out]
+description: What the provider does with your prompts and files; in Copilot with a work account, no model training, by contract
+aliases: [Training on user data, Enterprise Data Protection, Opt-out]
 ---
 
-Provider data use describes what ChatGPT, Gemini, Claude or Microsoft Copilot do with what you type and upload. The first question almost every newcomer asks is: “Is my input used for training?” The answer is: it depends on which account you use and what you have set.
+Provider data use describes what the provider of an AI tool does with what you type and attach. The first question most people ask is: “Is my input used for training?” For Microsoft Copilot in your work account the answer is no, and the reason is a contract, not a setting.
 
-With the free versions and many personal subscriptions of ChatGPT, Gemini and Claude, the providers may generally use inputs to improve their models, which means for [training](./Training.md). All three offer a choice in the settings, often under labels such as “data controls”, “improve the model for everyone” or “activity”. Switching it off is an opt-out. As of November 2026, the defaults and labels differ between providers and regions, and they change regularly. So do not rely on this entry: open the settings of your account and read the current version of the privacy notice.
+Microsoft calls its commitments Enterprise Data Protection. They apply to Microsoft Copilot and Microsoft Copilot Chat as soon as you are signed in with your work account, on every licence tier: Copilot Chat (Basic), Microsoft 365 Copilot (Basic) and Microsoft 365 Copilot (Premium). Prompts, responses and the work data Copilot reads are not used for [training](./Training.md) the underlying models. They fall under the same terms as your emails and files in Microsoft 365, with Microsoft acting as a processor for your organisation. In Copilot Chat you recognise the protection by the green shield. The licence tier changes what Copilot can reach, not how your data is protected. That is the core of a [business licence](./Business-Lizenz.md).
 
-Business and enterprise plans generally commit to not using inputs for training. This applies to ChatGPT Business and Enterprise, Claude for Work, Gemini in Google Workspace and Microsoft 365 Copilot. Microsoft calls its commitments Enterprise Data Protection: prompts and responses stay within the company tenant and do not flow into model training. These commitments are in the contract, not in a switch that someone could flip by accident. That is the core of a [business plan](./Business-Lizenz.md).
+No training does not mean no trace. Prompts and responses are stored in your organisation's Microsoft 365 environment, and admins can search, audit and retain them. Your chats are protected from the provider, not from your own organisation's compliance rules.
 
-The difference between training and storage matters. Even when no training takes place, the provider usually keeps chats for a while, for abuse checks or because you may want to reopen them later. How long and where is set out in the contract documents. For the [confidentiality](./Vertraulichkeit.md) of company data, both count. An opt-out in a personal account prevents training, but it does not turn the account into a company tool: there is no contract, no admin control and no commitment on where data is stored. A personal account holding company data is still [shadow AI](./Schatten-KI.md), and the risk of [data leakage](./Datenabfluss.md) remains.
+Three details, as of December 2026. Web search queries that Copilot sends to Bing follow separate terms and are outside the EU Data Boundary, though Microsoft commits not to use them for advertising or training. The models behind Copilot come from OpenAI and Anthropic, which act as Microsoft's subprocessors under the same commitments. The Anthropic models are outside the EU Data Boundary and off for EU organisations until an admin enables them. Agents can add terms of their own, so check what an agent connects to.
 
-In practical terms: use the approved tool in your company account for company data. In personal accounts, set the opt-out and still keep anything confidential out.
+Consumer assistants work differently, which is why only approved tools are allowed at work. In a personal account, also in Copilot with a private Microsoft account, consumer terms apply. As a rule, providers may then use conversations to improve their models unless you opt out, and your organisation has no contract and no control. Work data in a personal account is [shadow AI](./Schatten-KI.md) and a risk of [data leakage](./Datenabfluss.md). What you may enter in Copilot is decided by your organisation's [AI policy](./KI-Richtlinie.md), not by Microsoft.
 
-_Common misconception:_ “I switched off training, so my data is safe.” The opt-out only covers training. Storage, access by the provider and the missing contract remain.
+_Common misconception:_ “Copilot Chat is the free version, so Microsoft trains on it.” No. In the work account, Enterprise Data Protection covers Copilot Chat (Basic) too.
 
 _In practice:_
 
 > “Is my input used for training when I use Copilot at work?”
 >
-> “Not in the company account, Microsoft commits to that under Enterprise Data Protection. In your personal ChatGPT, check the data controls, it is often switched on by default.”
+> “No, as long as you are signed in with your work account and see the green shield. Whether the document may go in there is a question for our AI policy.”

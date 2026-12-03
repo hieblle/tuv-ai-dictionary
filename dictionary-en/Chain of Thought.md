@@ -10,7 +10,7 @@ The benefit comes from how a [language model](./Sprachmodell.md) works. It produ
 
 An example from purchasing. You ask: “Which of the three suppliers is cheaper if we order 800 units and supplier B gives a five percent discount from 500 units?” Without being asked to, the AI may name a supplier straight away, and it can be wrong. With “Work through each supplier separately”, it lists the calculation and you can check it. That is the second advantage: you see how the answer came about and spot mistakes before you work with it.
 
-Newer models have this technique built in. With [reasoning](./Reasoning.md), the model thinks on its own, often longer and more thoroughly, before it answers. In ChatGPT, Claude and Gemini this is available as a separate mode or kicks in automatically for difficult questions. For simple tasks you do not need it. A translation or a short summary does not get better through thinking, only slower.
+Newer models have this technique built in. With [reasoning](./Reasoning.md), the model thinks on its own, often longer and more thoroughly, before it answers. In Copilot Chat you find it in the model selector as Think deeper. In the default setting Auto, Copilot decides for itself whether a question needs it (as of December 2026). For simple tasks you do not need it. A translation or a short summary does not get better through thinking, only slower.
 
 Chain of thought does not replace checking. The reasoning sounds convincing even when one intermediate step is wrong. Read along with the chain, especially where numbers are involved. If a step is wrong, say so and have it recalculated. That is part of [iterating](./Iterieren.md).
 

@@ -1,23 +1,25 @@
 ---
 description: Feste Automatisierungen in Copilot Studio aus Auslöser und Aktionen, die ein Agent als Tool aufruft oder die allein laufen
 english: Agent flows
-aliases: [Agent-Flows, Agentenflüsse, Power Automate Flows in Copilot Studio, Cloud Flows]
+aliases: [Agent-Flows, Agentenflüsse, Flows in Copilot Studio, When an agent calls the flow, Workflows in Copilot Studio]
 ---
 
-Agent Flows sind feste Abläufe in [Copilot Studio](./Copilot Studio.md): ein Auslöser, dann eine Kette von Aktionen, die jedes Mal gleich durchläuft. Ein Beispiel: Wenn der Agent einen Urlaubsantrag entgegennimmt, trägt der Flow ihn in eine SharePoint-Liste ein, schickt der Führungskraft eine Teams-Nachricht zur Freigabe und meldet das Ergebnis zurück. Das ist [Workflow-Automatisierung](./Workflow-Automatisierung.md), direkt im Agenten.
+Agent Flows sind feste Abläufe in [Copilot Studio](./Copilot Studio.md): ein Auslöser, dann eine Kette von Aktionen, die jedes Mal gleich durchläuft. Ein Beispiel: Der Agent nimmt eine Zertifizierungsanfrage entgegen, und der Flow trägt sie in eine SharePoint-Liste ein, holt die Freigabe der Teamleitung ein und meldet das Ergebnis zurück. Das ist [Workflow-Automatisierung](./Workflow-Automatisierung.md), direkt im Agenten.
 
-Agent Flows sind die Nachfolger der Power Automate Flows in Copilot Studio. Microsoft hat sie im März 2025 eingeführt. Sie werden in Copilot Studio gebaut, entweder im grafischen Designer oder indem du den Ablauf in normaler Sprache beschreibst und einen Entwurf generieren lässt. Die Aktionen kommen aus denselben [Power Platform Connectors](./Power Platform Connectors.md), die auch Power Automate nutzt: Outlook, SharePoint, Dataverse, SAP, ServiceNow und viele mehr. Dazu kommen KI-Aktionen: ein Prompt-Knoten, ein Knoten, der einen anderen Copilot-Studio-Agenten aufruft, ein Knoten zum Extrahieren von Daten aus Dokumenten und ein Schritt „Request information“, der einen Menschen um Eingabe oder Freigabe bittet. Damit baust du [Human-in-the-Loop](./Human-in-the-Loop.md) direkt in den Ablauf ein.
+Agent Flows sind gebaut wie die Cloud Flows von [Power Automate](./Power Automate.md), du erstellst und verwaltest sie aber in Copilot Studio. Die Aktionen kommen aus denselben [Power Platform Connectors](./Power Platform Connectors.md). Dazu kommen KI-Aktionen, etwa einen Prompt ausführen, und Schritte, die auf einen Menschen warten: Genehmigungen und „Request information“. Damit baust du [Human-in-the-Loop](./Human-in-the-Loop.md) direkt in den Ablauf ein.
 
-Der Unterschied zum Agenten selbst liegt in der Vorhersehbarkeit. Der Agent entscheidet mit [generativer Orchestration](./Generative Orchestration.md) von Fall zu Fall, was er tut. Ein Flow tut immer dasselbe. Deshalb gehört alles, was zuverlässig und nachvollziehbar sein muss, in einen Flow: Datensätze anlegen, Genehmigungen einholen, Systeme abgleichen. Der Agent übernimmt das Verstehen und Nachfragen und ruft den Flow als [Tool](./Tools.md) auf. Ein Flow kann aber auch ohne Agenten laufen, zum Beispiel nach Zeitplan oder wenn eine E-Mail eintrifft.
+Der Unterschied zum Agenten selbst liegt in der Vorhersehbarkeit. Der Agent entscheidet mit [generativer Orchestration](./Generative Orchestration.md) von Fall zu Fall, was er tut. Ein Flow geht immer denselben Weg. Deshalb gehört alles, bei dem die Reihenfolge zählt, in einen Flow: Datensätze anlegen, Genehmigungen einholen, Berechnungen, Weiterleitungen. Der Agent übernimmt das Verstehen und Nachfragen und ruft den Flow als [Tool](./Tools.md) auf.
 
-Abgerechnet werden Agent Flows über die Kapazität von Copilot Studio in Copilot Credits, nach Anzahl der ausgeführten Aktionen, nicht über Power-Automate-Lizenzen. Testläufe kosten nichts. Ein bestehender Power Automate Cloud Flow lässt sich in einen Agent Flow umwandeln, der Weg zurück ist nicht vorgesehen. Flows liegen in Solutions, damit du sie zwischen [Environments](./Environments und Solutions.md) transportieren kannst.
+Damit der Agent ihn als Tool aufrufen kann, beginnt der Flow mit dem Auslöser „When an agent calls the flow“ und gibt seine Antwort mit der Aktion „Respond to the agent“ zurück. Er ist veröffentlicht. Und er antwortet innerhalb von 100 Sekunden. Legst du den Flow aus dem Agenten heraus an (Tools › Add tool › Agent flow), sind Auslöser und Antwort schon vorbereitet. Gib ihm danach einen Namen und eine Beschreibung, die sagen, wann er zu verwenden ist, denn danach wählt der Agent aus.
 
-Seit 2026 gibt es daneben „Workflows“ auf dem GitHub Copilot [Harness](./Harness.md) von Copilot Studio, ein neues Format mit eigenen KI-Knoten. Stand Oktober 2026 bestehen beide nebeneinander, und Agent Flows lassen sich nicht automatisch in Workflows überführen.
+Abgerechnet werden Agent Flows in [Copilot Credits](./Copilot Credits.md) je ausgeführter Aktion, nicht über Power-Automate-Lizenzen. Testläufe im Designer und im Test-Chat des Agenten kosten nichts. Stand Dezember 2026 kostet ein Flow, der über „When an agent calls the flow“ aufgerufen wird, nichts, solange eine angemeldete Person mit der Lizenz Microsoft 365 Copilot (Premium) mit dem Agenten chattet. Läuft der Agent von selbst, etwa nach einem [Event Trigger](./Event Trigger.md), verbraucht der Flow Credits, egal welche Lizenzen die Leute haben. Ein bestehender Cloud Flow lässt sich in einen Agent Flow umwandeln, einen Weg zurück gibt es nicht.
 
-_Typischer Irrtum:_ Ein Agent Flow ist nicht „KI“, nur weil er in Copilot Studio liegt. Die KI steckt in einzelnen Knoten oder im aufrufenden Agenten, der Flow selbst ist eine feste Abfolge.
+Agent Flows gehören zum Standard-[Harness](./Harness in Copilot Studio.md), der neuere Microsoft Copilot Harness hat ein eigenes Format namens Workflows.
+
+_Typischer Irrtum:_ Ein Agent Flow ist nicht „KI“, nur weil er in Copilot Studio liegt. Die KI steckt in einzelnen Aktionen oder im aufrufenden Agenten, der Flow selbst ist eine feste Abfolge.
 
 _Im Alltag:_
 
-> „Soll der Agent die Bestellung direkt im ERP anlegen, oder lieber ein Flow?“
+> „Soll der Agent den Prüfauftrag direkt im System anlegen, oder lieber ein Flow?“
 >
-> „Ein Flow. Der Agent sammelt die Angaben und fragt nach, der Flow legt den Datensatz an und holt vorher die Freigabe vom Einkauf. So passiert das jedes Mal gleich.“
+> „Ein Flow. Der Agent sammelt die Angaben und fragt nach, der Flow legt den Datensatz an und holt vorher die Freigabe der Teamleitung. So passiert das jedes Mal gleich.“

@@ -1,23 +1,23 @@
 ---
-description: Die Nutzung privater oder nicht freigegebener KI-Werkzeuge durch Mitarbeitende, meist ohne Wissen des Unternehmens
+description: Die Nutzung privater oder nicht freigegebener KI-Werkzeuge bei der Arbeit, meist ohne Wissen der Organisation
 english: Shadow AI
 aliases: [Shadow AI]
 ---
 
-Schatten-KI (Shadow AI) ist die Nutzung von KI-Werkzeugen im Arbeitsalltag, die das Unternehmen nicht freigegeben hat und oft nicht einmal kennt. Typisch ist das private ChatGPT-Konto am Diensthandy, die kostenlose Übersetzungs-App oder ein Browser-Plugin, das Mails zusammenfasst.
+Schatten-KI (Shadow AI) ist die Nutzung von KI-Werkzeugen im Arbeitsalltag, die die Organisation nicht freigegeben hat und oft nicht einmal kennt. Typisch ist ein privater KI-Assistent am Diensthandy, eine kostenlose Übersetzungsseite oder eine Browser-Erweiterung, die Mails zusammenfasst.
 
-Schatten-KI entsteht, weil die Werkzeuge nützlich sind und die Hürde niedrig ist. Wer am Abend privat mit Gemini eine Reise geplant hat, nutzt es am nächsten Morgen für das Protokoll. Oft gibt es kein freigegebenes Werkzeug, oder das freigegebene ist umständlich, langsam oder nur für wenige lizenziert. Manchmal weiß die Person einfach nicht, dass es Regeln gibt. Die Annahme „bei uns macht das niemand“ trifft in der Regel nicht zu.
+In deiner Organisation ist die Grenze einfach zu ziehen. Freigegeben sind nur die Microsoft-Werkzeuge: Microsoft [Copilot](./Copilot.md) im Chat und in den Microsoft-365-Apps, [Agent Builder](./Agent Builder.md), Copilot Studio und Power Automate, jeweils mit deinem Arbeitskonto. Alles andere ist Schatten-KI, sobald du es für die Arbeit verwendest. Dazu gehören Assistenten, die viele aus der privaten Nutzung kennen und schätzen, etwa ChatGPT, Claude oder Gemini. Dazu gehört auch Copilot selbst, wenn du mit einem privaten Microsoft-Konto angemeldet bist, ebenso KI-Notizdienste oder Plugins, die du auf eigene Faust einrichtest.
 
-Das Risiko liegt weniger im Werkzeug als in den Daten. Mit privaten Konten gibt es keinen Vertrag zwischen Unternehmen und Anbieter, keine Zusage zum Ausschluss vom [Training](./Training.md) und keine Kontrolle über Speicherort und Löschung. Kundendaten, Vertragsentwürfe oder Kalkulationen in einem Gratis-Tool sind ein [Datenabfluss](./Datenabfluss.md), den niemand bemerkt, bis es zu spät ist. Hinzu kommt, dass Ergebnisse ungeprüft in Dokumente wandern und dass das Unternehmen seine Pflicht zur [KI-Kompetenz](./KI-Kompetenz.md) nicht erfüllen kann, wenn es nicht weiß, wer womit arbeitet.
+Warum so streng? Das Risiko liegt weniger im Werkzeug als in den Daten und im Vertrag. Bei einem privaten Konto gibt es keinen Vertrag zwischen deiner Organisation und dem Anbieter, keine Zusage, dass Eingaben nicht ins [Training](./Training.md) fließen, und keine Kontrolle über Speicherort und Löschung. Kundenunterlagen, Auditfeststellungen oder Berichtsentwürfe in so einem Werkzeug sind ein [Datenabfluss](./Datenabfluss.md), den niemand bemerkt. Und niemand kann später nachvollziehen, was wohin gegangen ist. Mit dem Arbeitskonto läuft Copilot unter dem Vertrag deiner Organisation mit Microsoft. In Copilot Chat zeigt ein grünes Schild oben im Fenster, dass dieser Schutz aktiv ist (Stand Dezember 2026).
 
-Woran du Schatten-KI erkennst: Texte, die plötzlich auffallend glatt und gleichförmig klingen. Übersetzungen, die niemand beauftragt hat. Kolleginnen, die „kurz mal fragen“ und dabei das Handy zücken. Das sind keine Anlässe für Vorwürfe, sondern Hinweise, dass der Bedarf da ist.
+Schatten-KI entsteht, weil die Werkzeuge nützlich sind und die Hürde niedrig ist. Wer abends mit einem privaten Assistenten den Urlaub geplant hat, greift am nächsten Morgen auch für das Protokoll danach.
 
-Die Lösung sind gute erlaubte Werkzeuge statt Verbote. Ein Verbot ohne Alternative verschiebt die Nutzung nur weiter in den Schatten. Wirksamer ist ein Werkzeug mit [Business-Lizenz](./Business-Lizenz.md), das mindestens so gut ist wie das private, etwa Microsoft 365 Copilot für alle, die mit Office arbeiten, dazu eine kurze [KI-Richtlinie](./KI-Richtlinie.md), die klar sagt, was erlaubt ist, und ein einfacher Weg, neue Werkzeuge zu beantragen. Wenn jemand bereits private Konten genutzt hat, ist Offenheit sinnvoller als Sanktionen, damit die Person sagt, was sie eingegeben hat, und das Unternehmen den Schaden einschätzen kann.
+Der freigegebene Weg: Probiere die Aufgabe zuerst in Copilot Chat. Schafft Copilot sie nicht, sag deinem AI Ambassador oder der IT, was fehlt. Oft schließt ein Agent oder ein Flow die Lücke. Die [KI-Richtlinie](./KI-Richtlinie.md) sagt, was erlaubt ist. Hast du schon ein privates Konto für die Arbeit verwendet, sag es offen, damit sich der Schaden einschätzen lässt. Viele Organisationen setzen außerdem technische Kontrollen ein, die warnen oder blockieren, wenn du Arbeitsinhalte in eine externe KI-Seite einfügst.
 
-_Typischer Irrtum:_ Viele glauben, ein Verbot in der Richtlinie beende Schatten-KI. Es macht sie nur unsichtbar. Erst ein brauchbares erlaubtes Werkzeug verändert das Verhalten.
+_Typischer Irrtum:_ „Schatten-KI ist es nur, wenn ich geheime Daten eingebe.“ Es zählt das Werkzeug, nicht der Inhalt. Ein nicht freigegebener Assistent bleibt auch für einen harmlosen Text nicht freigegeben.
 
 _Im Alltag:_
 
-> „Ich nehm für die Angebotstexte mein privates ChatGPT, das ist schneller als alles, was wir hier haben.“
+> „Ich nehm für die Berichtstexte mein privates ChatGPT, das ist schneller als alles, was wir hier haben.“
 >
-> „Genau das wollen wir abstellen, aber nicht mit Verboten. Sag mir, was dir fehlt, dann beantrage ich die Business-Lizenz dafür. Bis dahin bitte Copilot, da ist wenigstens ein Vertrag dahinter.“
+> „Das ist Schatten-KI, auch wenn das Ergebnis gut ist. Bei uns sind nur die Microsoft-Werkzeuge freigegeben. Zeig mir den Prompt, wir probieren ihn in Copilot Chat mit deinem Arbeitskonto. Wenn etwas fehlt, trage ich es zur IT.“

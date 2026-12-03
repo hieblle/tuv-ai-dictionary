@@ -1,20 +1,18 @@
 ---
 title: Grounding
-description: Basing answers on specific documents or links, visible through source references, so you can verify the statement
+description: Basing answers on specific documents or links, visible through citations, so you can verify the statement
 aliases: [Source references, Citations, References, Quellenangabe]
 ---
 
-Grounding means an AI answer is based on specific sources: a document, an email or a web page that the model actually had in front of it while answering. You can see it in the source references, that is, footnotes, links or file names in the answer. They make it possible to check a statement instead of having to take it on faith.
+Grounding means an AI answer is based on specific sources: a document, an email or a web page that the model actually had in front of it while answering. You can see it in the citations, that is, numbered references, links or file names in the answer.
 
-Grounding happens when the model works with material that was brought into the chat. With [web search](./Websuche.md) that is the pages it found, with [RAG](./RAG.md) the retrieved document passages, with an upload the attached file. Microsoft 365 Copilot describes itself as “grounded in Microsoft Graph”: before it answers, it fetches matching emails, files and Teams messages from your Microsoft environment and shows numbered references to the sources it used under many of its answers. ChatGPT, Gemini and Claude show links when using web search.
+Grounding happens when the model works with material that was brought into the conversation. With [web search](./Websuche.md) that is the pages it found, with [RAG](./RAG.md) the retrieved passages, with an attachment the file itself. Microsoft Copilot knows three such sources: content you attach or reference, the web (web grounding), and your work data (work grounding), meaning your emails, files, chats and meetings. Work data requires a Microsoft 365 Copilot (Premium) licence. As of December 2026, you switch it with the Work IQ button at the top of the chat, which has replaced the former Work and Web tabs. Web search has its own toggle in the chat settings.
 
-The benefit is obvious. Without a source you can only guess whether a figure comes from the current contract or from the model's [parametric knowledge](./Trainingswissen.md). With a source you open the document, find the passage, and see within a minute whether the statement is correct. That is the core of [human-in-the-loop](./Human-in-the-Loop.md): not recalculating everything, but checking where things come from before anything goes out.
+Without a source you can only guess whether a figure comes from the current contract or from the model's [parametric knowledge](./Trainingswissen.md). With a source you open the document, find the passage, and see within a minute whether the statement is correct. That is [human-in-the-loop](./Human-in-the-Loop.md) in practice: check where things come from before anything goes out.
 
-Still, be careful: sources can be invented too. A model without web search or RAG has no grounding and can produce convincing-sounding titles, authors and links from its parametric knowledge that do not exist. That is a form of [hallucination](./Halluzination.md). You recognize it when the link leads nowhere, the document does not exist, or the cited passage says something else. Hence the rule: open the link, read the passage. A source you have not looked at is not a check.
+Still, be careful: sources can be invented too. A model that answers without web search, work data or an attached file has no grounding and can produce convincing titles, authors and links that do not exist. That is a form of [hallucination](./Halluzination.md). Hence the rule: open the link, read the passage. A source you have not looked at is not a check. A quieter error: the source exists, but it is the wrong one, such as an old edition or a draft. A glance at the date and file path helps.
 
-A second error is quieter. The source exists, but it is the wrong one: an old version, a draft, a document about a different product. Here a glance at the date and file path helps.
-
-In everyday work it pays to actively demand grounding. Adding “For every statement, say which document it comes from” to your [prompt](./Prompt.md) makes the answer checkable and shows where the model had no basis.
+It pays to actively demand grounding. Additions to your [prompt](./Prompt.md) such as “Use this file only” or “For every statement, say which document and section it comes from” make the answer checkable. If you build an agent in Copilot Studio, you can go one step further and switch off the setting “Allow ungrounded responses”. The agent then only answers when it has used one of its knowledge sources or tools.
 
 _Common misconception:_ “If there are links, the answer is backed up.” Only once you have opened the link and found the passage is it backed up.
 
@@ -22,8 +20,4 @@ _In practice:_
 
 > “Copilot says the delivery period was shortened to 14 days, with a source.”
 >
-> “Which file is it citing? Open it and see whether that is the signed version or the draft from purchasing.”
->
-> “The draft.”
->
-> “Then the answer is grounded in the draft, not in the contract. Ask again for the signed version.”
+> “Which file is it citing? Open it and see whether that is the signed contract or the draft from purchasing. If it is the draft, reference the signed version with a slash and ask again.”

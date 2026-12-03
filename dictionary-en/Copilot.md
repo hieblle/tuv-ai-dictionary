@@ -1,23 +1,25 @@
 ---
 title: Copilot
-description: Microsoft’s AI assistant in Word, Outlook, Teams, Excel and PowerPoint that works with your company data
-aliases: [Microsoft 365 Copilot, M365 Copilot, Copilot Chat]
+description: Microsoft’s name for its AI products, at work mainly Microsoft Copilot in Word, Outlook, Teams and the Copilot app
+aliases: [Microsoft Copilot, Microsoft 365 Copilot, M365 Copilot, Copilot Chat]
 ---
 
-Copilot is the name Microsoft uses for its AI features. At work it usually means Microsoft 365 Copilot: an [AI assistant](./KI-Assistent.md) that sits directly in Word, Outlook, Teams, Excel and PowerPoint and works with your company’s data.
+Copilot is the name Microsoft uses for its AI products. At work it usually means Microsoft Copilot: an [AI assistant](./KI-Assistent.md) that sits in Word, Excel, PowerPoint, Outlook, Teams and its own Copilot app. The product used to be called Microsoft 365 Copilot, and the licences still carry that name (as of December 2026).
 
-Copilot does something different in each application. In Word it writes drafts and summarizes long documents. In Outlook it drafts replies and condenses long email threads. In Teams it summarizes meetings, including ones you did not attend, as long as a transcript exists. In Excel it helps with formulas and spots patterns in tables. In PowerPoint it turns a Word document into a first set of slides. On top of that there is a separate chat window where you can ask questions across all sources.
+Several things share the name, and it helps to keep them apart. Microsoft Copilot Chat is the chat that comes with the usual Microsoft 365 subscriptions. It answers from the web and from what you upload or have open. The paid add-on licence adds your work data: emails, files, meetings and chats are pulled in automatically, and Copilot does more inside the Office apps. A label in the apps shows which one you have: “Copilot Chat (Basic)”, “Microsoft 365 Copilot (Basic)” or “Microsoft 365 Copilot (Premium)”.
 
-What Copilot cannot do matters just as much. It only knows what sits in Microsoft 365 and is shared with you. It makes mistakes, especially with numbers in Excel and with summaries that drop a subordinate clause. And it is no substitute for expertise: a contract drafted by Copilot is a draft, nothing more. The [human-in-the-loop](./Human-in-the-Loop.md) principle, meaning a person checks the result, applies here without exception.
+Around the chat sit agents: Researcher and Analyst from Microsoft, and agents your organisation builds itself. Copilot Cowork carries out tasks for you across Microsoft 365 and asks before important actions. Copilot Code and Autopilot are previews in Microsoft’s Frontier programme. These three are billed by usage. Copilot Studio is the tool for building agents. GitHub Copilot for developers and Security Copilot for security teams are separate products with their own licences.
 
-Several products carry the name. The free Copilot Chat, available in the browser or in Windows, is an AI chatbot with web search but no access to your company data. Only the paid Microsoft 365 Copilot license connects the AI to your emails, files and calendars. If in doubt, ask your IT department which version is enabled for you.
+In the apps, Copilot does something different in each one. In Word it writes drafts and summarises long documents. In Outlook it drafts replies and condenses long email threads. In Teams it summarises meetings. In Excel it helps with formulas and analysis. In PowerPoint it turns a document into a first set of slides.
 
-On data protection, Microsoft commits that inputs and company data are processed inside the company tenant and are not used to train the models. That is a commitment by the vendor, written into the contract and usually reviewed by IT and the data protection officer. It does not change the rule that you should not enter anything you would not put in a company email. More under [business license](./Business-Lizenz.md).
+What Copilot cannot do matters just as much. It only knows what sits in Microsoft 365 or in connected systems and is shared with you. It makes mistakes, especially with numbers and with summaries that drop a detail. A test report drafted by Copilot is a draft, nothing more. The [human-in-the-loop](./Human-in-the-Loop.md) principle, meaning a person checks the result, applies without exception.
 
-_Common misconception:_ “I have Copilot, so I can have my emails summarized.” Only with the Microsoft 365 license. The free Copilot Chat cannot see your emails.
+The models behind Copilot come from OpenAI and, where your admin has enabled them, from Anthropic. Copilot picks one by itself or lets you choose between a quick and a more thorough mode. Whichever model answers, your prompts stay under your organisation’s contract with Microsoft and are not used to train the models. More under [business licence](./Business-Lizenz.md).
+
+_Common misconception:_ “I have Copilot, so it can summarise my emails of the week.” Only with the add-on licence. Copilot Chat without it does not search your mailbox.
 
 _In practice:_
 
-> “Can you summarize where we are in the supplier thread? That’s 40 emails.”
+> “Can you summarise where we are in the supplier thread? That’s 40 emails.”
 >
-> “Do it with Copilot in Outlook, it summarizes the whole thread. But check the dates, it mixes those up sometimes.”
+> “Do it with Copilot in Outlook, it summarises the whole thread. But check the dates, it mixes those up sometimes.”

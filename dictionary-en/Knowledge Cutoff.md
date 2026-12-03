@@ -6,18 +6,18 @@ aliases: [Training cutoff, Cutoff date, Wissensstand, Wissensstichtag, Trainings
 
 The knowledge cutoff is the date up to which the texts reach that a [model](./Modell.md) was trained on. Anything that happened after that date, the model does not know from its own knowledge.
 
-The reason lies in [training](./Training.md). The model reads its texts once, before release, and is then no longer changed. A model with a knowledge cutoff in spring does not know the change in the law from autumn, nor your supplier's new managing director, nor the product you launched in summer. The cutoff usually lies a few months before the release, because training takes time.
+The reason lies in [training](./Training.md). The model reads its texts once, before release, and is then no longer changed. A model with a knowledge cutoff in spring does not know the change in the law from autumn, nor the new edition of a standard, nor the service your organisation launched in summer. The cutoff usually lies several months before the release, because training takes time. For the models you can choose in Copilot Studio, Microsoft's documentation states up to when each was trained.
 
-The symptom is easy to miss, because the model does not say “I don't know that”. It answers with the state of knowledge it has, and just as confidently as with everything else. Ask it for the current minimum wage, the applicable tax rate or the latest version of a standard, and you may get an old value with no warning. Sometimes the model also mixes old and new, because it has read texts from both periods.
+The symptom is easy to miss, because the model does not say “I don't know that”. It answers confidently with the state of knowledge it has. Ask it for the current minimum wage, the applicable tax rate or the latest edition of a standard, and you may get an old value with no warning.
 
-You notice it in answers that are plausible but outdated, or when the model does not know an event that you know. Then one of two things helps. Either you switch on [web search](./Websuche.md), which many tools offer, and the model pulls in current pages. Or you provide the current information yourself, such as the circular or the new price list as a file. The model then works with your [context knowledge](./Kontextwissen.md) instead of its old training knowledge.
+You notice it in answers that are plausible but outdated, or when the model does not know an event that you know. Then one of two things helps. The first is [web search](./Websuche.md). In Copilot Chat it is on by default if your organisation allows it, and you can tell it was used by the sources listed under the answer. The second is to provide the current information yourself, such as the circular or the valid edition of the standard as a file. The model then works with your [context knowledge](./Kontextwissen.md) instead of its old training knowledge. An agent you build in Copilot Studio needs the same help: it only knows newer facts through its knowledge sources or through web search, if you switch that on.
 
-For everyday work this means: for anything that changes, such as prices, laws, people, products or dates, keep the knowledge cutoff in mind and provide the source or verify the answer. For stable topics, such as how to word an email politely or how to build an Excel formula, it hardly matters.
+For everyday work this means: for anything that changes, such as prices, laws, standards, people or dates, keep the knowledge cutoff in mind and provide the source or verify the answer. For stable topics, such as how to word an email politely or how to build an Excel formula, it hardly matters.
 
-_Common misconception:_ A model with web search does not have a later knowledge cutoff. It only looks things up when needed, and only if search is switched on and the model recognizes that it should search.
+_Common misconception:_ A model with web search does not have a later knowledge cutoff. It only looks things up when needed, and only if search is switched on and the model recognises that it should search.
 
 _In practice:_
 
-> “I asked Gemini about the current collective agreement, and it still quotes the old amounts.”
+> “I asked Copilot which edition of the standard applies, and it named one that was replaced last year.”
 >
-> “Knowledge cutoff. The model only knows what was published up to its cutoff date. Upload the current collective agreement or switch on web search.”
+> “Knowledge cutoff. The model only knows what was published up to its cutoff date. Give it the current edition as a file, or check that web search is on and look at the sources it lists.”

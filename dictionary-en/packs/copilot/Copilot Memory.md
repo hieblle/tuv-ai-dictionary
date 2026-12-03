@@ -1,25 +1,25 @@
 ---
 title: Copilot Memory
-description: Personalisation in Copilot with saved memories and custom instructions that carry over from one chat to the next
-aliases: [Memory in Copilot, Saved Memories, Custom Instructions, Enhanced Personalization, Personalisation in Copilot]
+description: Personalisation in Microsoft Copilot through saved memories, chat history, work insights and custom instructions across chats
+aliases: [Memory in Copilot, Memory in Work IQ, Copilot personalization and memory, Saved memories, Custom instructions, Enhanced personalization]
 ---
 
-Copilot Memory is the personalisation feature in Microsoft Copilot. Copilot remembers things about you that apply beyond a single chat: your role, preferred language, ongoing projects, how you like your summaries. In the next conversation it uses them without you repeating yourself. The general principle is described under [memory](./Memory.md). This entry is about how Copilot implements it.
+Copilot Memory is the personalisation feature in [Microsoft Copilot](./Microsoft Copilot.md). Copilot remembers things about you that apply beyond a single chat: your role, your preferred language, how you like your summaries. In the next conversation it uses them without you repeating yourself. The general principle is described under [memory](./Memory.md). Microsoft's help pages also call the feature “memory in Work IQ”.
 
-Personalisation has three parts, which you find in the settings under Personalization. Saved memories are individual facts that Copilot derives from your chats or that you give it explicitly: “Remember that I work in purchasing and always need quotes net of tax.” Custom instructions are rules that apply to every answer, such as “Answer briefly, in German, without bullet points”. Then there is the chat history, which Copilot draws on for connections when needed. In addition, Copilot with a license knows your work environment through the [Microsoft Graph](./Microsoft Graph.md), but that is grounding, not memory.
+Personalisation has several parts. Saved memories are individual facts. Copilot suggests saving something that seems important, or you say it outright: “Remember that I audit management systems and need findings with the clause number.” A notice “Memory updated” confirms it. Custom instructions are rules for every answer, such as “Answer briefly and in German”. From your chat history Copilot infers what matters to you. Work insights come from your work content, for example your writing style in emails. Ask “What do you know about me?” to see a summary.
 
-You can view what is stored, delete individual items or switch the whole thing off. Deleting a chat does not delete the memories that came from it. According to Microsoft, the data lives in a hidden folder of your Exchange mailbox, so inside the company. Admins control the feature through the Enhanced Personalization setting. If it is off, users cannot turn memory on.
+You manage all of this in the Copilot app under Settings and more, then Chat settings, then Personalization. There you view and delete saved memories or switch the parts off. Deleting a chat does not delete the memories that came from it. A temporary chat neither uses nor updates memory, but your organisation's retention rules can still apply to it.
 
-As of October 2026, Microsoft still lists parts of the feature as preview, and the date for general availability has been postponed several times. According to Microsoft, the feature is also available in [Microsoft Copilot Chat](./Microsoft Copilot Chat.md) without a license.
+According to Microsoft, memories are stored in a hidden folder of your Exchange mailbox, so inside your organisation's Microsoft 365. Admins control the feature through the setting Enhanced personalization. It is on by default. If it is off, you cannot turn memory on. As of December 2026 Microsoft's admin documentation still lists personalisation and memory as a preview. It is available in [Microsoft Copilot Chat](./Microsoft Copilot Chat.md) with and without the paid licence.
 
-Day to day, memory saves repetition. If you use Copilot for email every day, you set once that drafts should be formal and free of filler phrases. If you look after a project, you have it remember who the contacts are and which template applies. But memory also collects what you mention in passing: customer names, a sick note, a conflict in the team. So it pays to look at the list regularly. Whatever does not belong there, you delete ([personal data](./Personenbezogene Daten.md)).
+Day to day, memory saves repetition. But it also collects what you mention in passing: customer names, a sick note, a conflict in the team. Look at the list regularly and delete what does not belong there ([personal data](./Personenbezogene Daten.md)).
 
-There is one compliance detail: according to Microsoft, memories are not covered by the usual retention policies, but they can be found through eDiscovery. Whoever is responsible for that should know it (eDiscovery and audit).
+One compliance detail: according to Microsoft, the usual retention policies do not apply to memories, and memory actions create no audit log entries. Admins can still find and delete saved memories through eDiscovery. Whoever is responsible for data protection should know this.
 
-_Common misconception:_ Memory does not mean Copilot knows all your old chats. It stores selected facts. What was not saved as a memory is simply not there in the next chat.
+_Common misconception:_ Memory is not grounding. What Copilot finds in your mailbox and files comes fresh from [Microsoft Graph](./Microsoft Graph.md) each time. Memory holds only selected facts about you and your preferences.
 
 _In practice:_
 
 > “Copilot suddenly writes my email drafts in English, and I never asked for that.”
 >
-> “Check the settings under Personalization. It probably remembered something from an English project. Delete the entry, or write in your custom instructions that emails should be in German.”
+> “Check Personalization in the chat settings. It probably saved something from an English project. Delete that memory, or write in your custom instructions that emails should be in German.”

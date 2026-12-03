@@ -1,23 +1,25 @@
 ---
-description: Die KI schreibt Gesprochenes mit und fasst es zusammen, etwa als Teams-Transkript, Copilot-Recap oder beim Diktieren
+description: Die KI schreibt Gesprochenes mit und fasst es zusammen, als Teams-Transkript, Meeting-Zusammenfassung oder beim Diktieren
 english: Transcription
-aliases: [Sprache und Transkription, Sprachmodus, Diktieren, Meeting-Zusammenfassung]
+aliases: [Sprache und Transkription, Sprachmodus, Diktieren, Meeting-Zusammenfassung, Recap, Copilot Voice]
 ---
 
-Transkription heißt, dass die KI gesprochene Sprache versteht und mitschreibt (eine automatische Mitschrift) und daraus Zusammenfassungen, Aufgabenlisten oder Antworten machen kann. Im Büro begegnet dir das in drei Formen: Diktieren statt Tippen, Meetings mitschreiben lassen und mit der KI reden statt schreiben.
+Transkription heißt, dass die KI gesprochene Sprache versteht und mitschreibt und aus dieser Mitschrift Zusammenfassungen, Aufgabenlisten oder Antworten machen kann. Im Büro begegnet sie dir in drei Formen: diktieren statt tippen, Meetings mitschreiben lassen und mit der KI sprechen statt schreiben.
 
-Beim Diktieren sprichst du in Word, Outlook oder in die ChatGPT-App, und der Text erscheint. Die Erkennung ist heute gut genug für Mails und Notizen, auch mit Dialekt, Fachbegriffe musst du gelegentlich korrigieren. Viele Leute nutzen das unterwegs oder für erste Entwürfe, die sie dann am Rechner überarbeiten, siehe [Iterieren](./Iterieren.md).
+Beim Diktieren sprichst du, und der Text erscheint. Word und Outlook haben dafür eine Diktierfunktion, das Eingabefeld von Microsoft Copilot auch. Die Erkennung reicht für Mails und Notizen, Fachbegriffe und Namen musst du gelegentlich korrigieren. Viele nutzen das für erste Entwürfe, die sie dann am Schreibtisch überarbeiten, siehe [Iterieren](./Iterieren.md).
 
-Bei Meetings erzeugt Teams ein Transkript, also eine Mitschrift mit Sprecher und Zeit. Microsoft 365 Copilot baut daraus den „Recap“: eine Zusammenfassung, die besprochenen Themen, offene Fragen und wer was übernommen hat. Du kannst auch fragen: „Was wurde zum Budget gesagt?“ und bekommst die passende Stelle. Das funktioniert nur, wenn die Transkription vor dem Meeting eingeschaltet wurde; nachträglich geht nichts. Ähnliches bieten Google Meet mit Gemini und Zoom.
+In Meetings erstellt Teams ein Transkript, also eine Mitschrift mit Sprechernamen und Zeitstempeln. Alle im Meeting sehen einen Hinweis, wenn die Transkription startet. Darauf baut der Recap in Teams auf (in der deutschen Oberfläche „Zusammenfassung“): eine KI-Zusammenfassung mit Notizen und Folgeaufgaben. Er braucht die Copilot-Lizenz oder Teams Premium, und es gibt ihn nur, wenn das Meeting transkribiert wurde. Nachholen lässt sich das nicht. Mit Copilot-Lizenz kannst du außerdem während oder nach dem Meeting fragen: „Was wurde zum Audittermin gesagt?“
 
-Der Sprachmodus ist das Gegenstück zur Transkription: Du redest mit ChatGPT, Gemini oder Copilot wie am Telefon, und die KI antwortet gesprochen. Das eignet sich zum Nachdenken beim Gehen, zum Üben eines Kundengesprächs oder wenn die Hände beschäftigt sind, etwa in der Produktion.
+Wer das Meeting organisiert, legt fest, wie Copilot genutzt werden darf (Stand Dezember 2026). „Während und nach der Besprechung“ setzt ein Transkript voraus. Bei „Nur während der Besprechung“ arbeitet Copilot mit flüchtigen Sprachdaten, die nach dem Meeting nicht aufbewahrt werden. Es gibt dann kein Transkript und keinen Recap. „Aus“ schaltet Copilot zusammen mit Aufzeichnung und Transkription ab. Die mittlere Option passt für vertrauliche Gespräche, in denen du Hilfe bei den Notizen willst, aber keine Mitschrift.
 
-Wichtig ist die Einwilligung der Teilnehmenden. Wer ein Meeting aufzeichnet oder transkribiert, verarbeitet Stimme und Aussagen anderer Menschen, und das sind [personenbezogene Daten](./Personenbezogene Daten.md). Teams zeigt eine Meldung, wenn die Transkription läuft, aber die Meldung ersetzt nicht das Fragen. Üblich ist: zu Beginn ansagen, Einwände ernst nehmen, bei vertraulichen Punkten pausieren. Bei externen Teilnehmern und bei Gesprächen mit dem Betriebsrat gelten oft eigene Regeln, siehe [DSGVO und KI](./DSGVO und KI.md).
+Copilot Voice ist das Gegenstück zur Transkription: Du sprichst mit Copilot wie am Telefon, und er antwortet laut. Das eignet sich zum Durchdenken, zum Üben eines schwierigen Gesprächs oder wenn du die Hände nicht frei hast.
 
-Du merkst, dass die Transkription Fehler hat, wenn Namen falsch geschrieben sind oder Zahlen nicht zusammenpassen. Die Zusammenfassung übernimmt solche Fehler ungeprüft. Darum gilt: Wer eine Entscheidung aus dem Recap übernimmt, liest die Stelle im Transkript nach.
+Wichtig ist die Einwilligung. Wer ein Meeting transkribiert, verarbeitet Stimmen und Aussagen anderer, und das sind [personenbezogene Daten](./Personenbezogene Daten.md). Der Hinweis in Teams ersetzt das Fragen nicht. Üblich ist: am Anfang ankündigen, Einwände ernst nehmen, bei vertraulichen Punkten pausieren. Für externe Teilnehmende, Kundentermine und Gespräche mit dem Betriebsrat gelten oft eigene Regeln, siehe [DSGVO und KI](./DSGVO und KI.md).
+
+Transkriptionsfehler erkennst du an falsch geschriebenen Namen oder Zahlen, die nicht zusammenpassen. Die Zusammenfassung übernimmt solche Fehler ungeprüft. Deshalb gilt: Wer nach einem Beschluss aus dem Recap handelt, liest die Stelle vorher im Transkript nach.
 
 _Im Alltag:_
 
-> „Ich war nicht im Jour fixe, gibt es ein Protokoll?“
+> „Ich war im Jour fixe nicht dabei, gibt es ein Protokoll?“
 >
-> „Transkription war an, schau in den Copilot-Recap. Die Aufgabenliste stimmt meistens, aber den Liefertermin würde ich im Transkript nachlesen.“
+> „Die Transkription lief, schau in den Recap in Teams. Die Aufgabenliste stimmt meistens, aber den Liefertermin würde ich im Transkript nachlesen.“

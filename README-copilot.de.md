@@ -6,9 +6,9 @@
 
 Diese Erweiterung richtet sich an Menschen, die aktiv mit Microsoft Copilot arbeiten, eigene Agenten in Copilot Studio bauen oder Copilot im Unternehmen einführen und verwalten. Sie setzt die allgemeinen Begriffe aus dem Hauptwörterbuch voraus und verlinkt dorthin.
 
-Microsoft benennt Produkte und Funktionen oft um. Stand dieser Erweiterung: **November 2026**. Wenn dir eine veraltete Bezeichnung auffällt, freuen wir uns über einen Hinweis als Issue oder Pull Request.
+Microsoft benennt Produkte und Funktionen oft um. Stand dieser Erweiterung: **Dezember 2026**. Wenn dir eine veraltete Bezeichnung auffällt, freuen wir uns über einen Hinweis als Issue oder Pull Request.
 
-In der [Graph-Ansicht](https://hieblle.github.io/tuv-ai-dictionary/?lang=de&ext=copilot) lassen sich die Kapitel der Erweiterung über die Kapitelliste rechts unten einblenden. Die Copilot-Begriffe docken dann an das allgemeine Netz an.
+In der [Graph-Ansicht](https://hieblle.github.io/tuv-ai-dictionary/?lang=de&ext=copilot) ist dieses Add-on standardmäßig eingeblendet; die Kapitel lassen sich über die Kapitelliste rechts unten aus- und einblenden. Die Copilot-Begriffe docken dann an das allgemeine Netz an.
 
 ## Inhalt
 
@@ -18,18 +18,20 @@ In der [Graph-Ansicht](https://hieblle.github.io/tuv-ai-dictionary/?lang=de&ext=
 - [Microsoft Copilot](#microsoft-copilot)
 - [Microsoft Copilot Chat](#microsoft-copilot-chat)
 - [Copilot Pages](#copilot-pages)
-- [Copilot Notebooks](#copilot-notebooks)
+- [Copilot Workspaces](#copilot-workspaces)
 - [Researcher und Analyst](#researcher-und-analyst)
 - [Copilot Memory](#copilot-memory)
-- [Scheduled Prompts](#scheduled-prompts)
+- [Scheduled Tasks](#scheduled-tasks)
 - [Agent Builder in Copilot](#agent-builder-in-copilot)
 - [Copilot Studio](#copilot-studio)
 
 </details>
 
 <details>
-<summary><strong>Kapitel 2: Agenten in Copilot</strong> (5 Begriffe)</summary>
+<summary><strong>Kapitel 2: Agenten in Copilot</strong> (7 Begriffe)</summary>
 
+- [Deklarativer Agent](#deklarativer-agent)
+- [Custom Engine Agent](#custom-engine-agent)
 - [Autonomer Agent](#autonomer-agent)
 - [Event Trigger](#event-trigger)
 - [Copilot Connectors](#copilot-connectors)
@@ -39,7 +41,7 @@ In der [Graph-Ansicht](https://hieblle.github.io/tuv-ai-dictionary/?lang=de&ext=
 </details>
 
 <details>
-<summary><strong>Kapitel 3: Copilot Studio: Grundlagen</strong> (13 Begriffe)</summary>
+<summary><strong>Kapitel 3: Copilot Studio: Grundlagen</strong> (15 Begriffe)</summary>
 
 - [Harness in Copilot Studio](#harness-in-copilot-studio)
 - [Topics](#topics)
@@ -54,11 +56,13 @@ In der [Graph-Ansicht](https://hieblle.github.io/tuv-ai-dictionary/?lang=de&ext=
 - [Agent Flows](#agent-flows)
 - [Prompt Tool](#prompt-tool)
 - [Model Selection](#model-selection)
+- [Maker](#maker)
+- [Power Automate](#power-automate)
 
 </details>
 
 <details>
-<summary><strong>Kapitel 4: Copilot Studio: Fortgeschritten</strong> (10 Begriffe)</summary>
+<summary><strong>Kapitel 4: Copilot Studio: Fortgeschritten</strong> (11 Begriffe)</summary>
 
 - [MCP in Copilot Studio](#mcp-in-copilot-studio)
 - [Computer Use in Copilot Studio](#computer-use-in-copilot-studio)
@@ -70,17 +74,30 @@ In der [Graph-Ansicht](https://hieblle.github.io/tuv-ai-dictionary/?lang=de&ext=
 - [Environments und Solutions](#environments-und-solutions)
 - [Authentication](#authentication)
 - [Sharing](#sharing)
+- [Microsoft Foundry](#microsoft-foundry)
 
 </details>
 
 <details>
-<summary><strong>Kapitel 5: Daten und Sicherheit</strong> (5 Begriffe)</summary>
+<summary><strong>Kapitel 5: Daten und Sicherheit</strong> (9 Begriffe)</summary>
 
 - [Microsoft Graph](#microsoft-graph)
 - [Semantischer Index](#semantischer-index)
 - [Work-Grounding und Web-Grounding](#work-grounding-und-web-grounding)
+- [Security Trimming](#security-trimming)
+- [Oversharing](#oversharing)
+- [Sensitivity Labels](#sensitivity-labels)
+- [DLP](#dlp)
 - [Enterprise Data Protection](#enterprise-data-protection)
 - [EU Data Boundary](#eu-data-boundary)
+
+</details>
+
+<details>
+<summary><strong>Kapitel 6: Lizenzen und Kosten</strong> (2 Begriffe)</summary>
+
+- [Copilot-Lizenzen](#copilot-lizenzen)
+- [Copilot Credits](#copilot-credits)
 
 </details>
 
@@ -89,323 +106,381 @@ In der [Graph-Ansicht](https://hieblle.github.io/tuv-ai-dictionary/?lang=de&ext=
 
 ### Microsoft Copilot
 
-Microsoft Copilot ist der KI-Assistent von Microsoft für die Arbeit. Er steckt in Word, Excel, PowerPoint, Outlook, Teams und in einer eigenen Copilot-App und kennt deine Arbeitsdaten: Mails, Kalender, Chats, Dateien. Bis Oktober 2026 hieß das Produkt Microsoft 365 Copilot. Die Lizenz, die den vollen Umfang freischaltet, heißt weiterhin „Microsoft 365 Copilot“, mehr dazu unter Copilot Premium und Basic.
+Microsoft Copilot ist der KI-Assistent von Microsoft für die Arbeit. Du nutzt ihn in der Copilot-App, im Browser unter copilot.cloud.microsoft und direkt in Word, Excel, PowerPoint, Outlook und Teams. Bis Herbst 2026 hieß das Produkt Microsoft 365 Copilot. Stand Dezember 2026 verwendet Microsofts Dokumentation den neuen Namen, die kostenpflichtige Lizenz heißt aber weiterhin „Microsoft 365 Copilot“.
 
-Der Name ist der häufigste Stolperstein, weil Microsoft mehrere Produkte „Copilot“ nennt. [Microsoft Copilot Chat](#microsoft-copilot-chat) ist der kostenlose Chat für alle mit Microsoft-365-Konto. Er arbeitet mit dem Web und mit dem, was du ihm gibst, aber ohne Lizenz nicht von sich aus mit deinen Arbeitsdaten. GitHub Copilot ist ein Assistent für Entwickler beim Programmieren und wird getrennt lizenziert. Die Copilot-App auf Windows für private Microsoft-Konten und Security Copilot für Sicherheitsteams sind ebenfalls eigene Produkte. Dieser Eintrag meint den Copilot für die Arbeit mit Firmenkonto.
+Der Name ist die häufigste Stolperfalle, denn mehrere Dinge heißen Copilot. [Microsoft Copilot Chat](#microsoft-copilot-chat) ist der Chat, den alle mit einem Microsoft-365-Arbeitskonto bekommen. Was Copilot darüber hinaus kann, hängt von deiner Lizenz ab, siehe [Copilot-Lizenzen](#copilot-lizenzen). GitHub Copilot für Entwickler, Security Copilot für Sicherheitsteams und [Copilot Studio](#copilot-studio) zum Bauen von Agenten sind eigene Produkte mit eigener Lizenzierung. Dieselbe App bedient auch private Microsoft-Konten. Bist du mit dem Arbeitskonto angemeldet, siehst du unter deinem Profil das Label „Work“ und das grüne Schild der [Enterprise Data Protection](#enterprise-data-protection).
 
-Was die Lizenz enthält: Copilot in den Office-Apps (Entwürfe in Word, Analysen in Excel, Folien in PowerPoint, Zusammenfassungen in Outlook und Teams), den Chat mit [Work-Grounding](#work-grounding-und-web-grounding), also mit automatischem Zugriff auf deine Arbeitsdaten über den [Microsoft Graph](#microsoft-graph), die Reasoning-Agenten [Researcher und Analyst](#researcher-und-analyst), [Copilot Pages](#copilot-pages), [Copilot Notebooks](#copilot-notebooks), den [Agent Builder in Copilot](#agent-builder-in-copilot) und bevorzugten Zugang bei hoher Auslastung (Priority Access). Dazu kommen Verwaltungs- und Auswertungswerkzeuge für Admins.
+Mit der kostenpflichtigen Lizenz antwortet Copilot aus deinen Arbeitsdaten: Mails, Dateien, Besprechungen, Kalender und Chats. Er erreicht sie über [Microsoft Graph](#microsoft-graph) und Work IQ, die Schicht, über die Copilot und Agenten mit den Inhalten deiner Organisation arbeiten. Das ist [Work-Grounding](#work-grounding-und-web-grounding): Copilot holt zuerst passende Inhalte und baut die Antwort darauf auf. Mit der Schaltfläche „Work IQ“ im Chat schaltest du die Arbeitsdaten ein und aus. Copilot sieht nur, was du selbst sehen darfst. Deshalb bekommen zwei Kolleginnen auf dieselbe Frage verschiedene Antworten, und deshalb fallen alte Freigabefehler plötzlich auf ([Oversharing](#oversharing)).
 
-Das Grounding ist der eigentliche Unterschied zu einem allgemeinen Chatbot. Copilot antwortet nicht nur aus seinem Trainingswissen, sondern holt sich zuerst passende Mails, Dokumente und Meetings und baut die Antwort darauf auf ([Grounding](README.de.md#grounding)). Dabei sieht er nur, was du selbst sehen darfst. Deshalb bekommen zwei Kolleginnen auf dieselbe Frage unterschiedliche Antworten, wenn sie unterschiedliche Zugriffsrechte haben. Und deshalb werden alte Freigabefehler sichtbar: Eine Datei, die versehentlich für alle lesbar ist, taucht plötzlich in Antworten auf (Oversharing).
+Rund um den Chat gibt es weitere Bausteine: [Copilot Pages](#copilot-pages) für Ergebnisse, an denen du weiterarbeitest, [Copilot Workspaces](#copilot-workspaces) für gemeinsamen Projektkontext, die Agenten [Researcher und Analyst](#researcher-und-analyst) und den [Agent Builder](#agent-builder-in-copilot) für eigene Agenten. Stand Dezember 2026 führt Microsoft eine neue Startseite namens Home ein, auf der Chat und Cowork zusammenkommen. Cowork erledigt Aufgaben für dich und wird nach Verbrauch abgerechnet.
 
-Im Alltag ist Copilot ein [KI-Assistent](README.de.md#ki-assistent), der dir Vorarbeit abnimmt, aber Prüfung verlangt. Er fasst einen langen Mail-Verlauf zusammen, schreibt den Entwurf für die Antwort, bereitet dich mit den letzten Dateien auf ein Meeting vor oder sucht quer durch Teams und SharePoint, was zum Projekt Huber zuletzt besprochen wurde. Prompts und Antworten bleiben im Unternehmen und werden nicht zum Trainieren der Modelle verwendet ([Enterprise Data Protection](#enterprise-data-protection)).
+Die Sprachmodelle hinter Copilot kommen von mehreren Anbietern, darunter OpenAI und Anthropic. Standardmäßig wählt Copilot für jede Anfrage selbst ein Modell. Welche zur Verfügung stehen, legen eure Admins fest.
 
-_Typischer Irrtum:_ „Wir haben Copilot“ heißt oft nur, dass Copilot Chat verfügbar ist. Ob du die Lizenz hast, merkst du daran, ob Copilot deine Mails und Dateien von selbst findet oder ob du sie ihm jedes Mal geben musst.
+Im Alltag ist Copilot ein [KI-Assistent](README.de.md#ki-assistent), der Vorarbeit übernimmt und trotzdem geprüft werden muss. Er fasst einen langen Mailverlauf zusammen, entwirft die Antwort oder bereitet dich mit den letzten Berichten auf ein Audit vor.
+
+_Typischer Irrtum:_ „Wir haben Copilot“ heißt oft nur, dass Copilot Chat verfügbar ist. Die kostenpflichtige Lizenz erkennst du daran, dass Copilot deine Mails und Dateien von selbst findet.
 
 _Im Alltag:_
 
 > „Ich habe Copilot in Teams, aber er findet meine Mails nicht. Ist der kaputt?“
 >
-> „Wahrscheinlich hast du nur Copilot Chat ohne Lizenz. Der sieht deine Mails nicht von selbst. Frag bei der IT nach, ob du eine Copilot-Lizenz bekommst, oder häng die Mail direkt an.“
+> „Du hast wahrscheinlich Copilot Chat ohne die kostenpflichtige Lizenz. Schau auf das Label unter deinem Namen in der Copilot-App. Bis dahin öffnest du die Mail oder hängst sie an.“
 
 ### Microsoft Copilot Chat
 
-Microsoft Copilot Chat ist der KI-Chat, den jede Person mit einem Microsoft-365-Arbeitskonto nutzen kann, ohne dass das Unternehmen eine Copilot-Lizenz kauft. Du erreichst ihn in der Copilot-App, in Teams, in Outlook und im Browser. Er beantwortet Fragen mit Hilfe des Webs, schreibt und überarbeitet Texte, analysiert hochgeladene Dateien und erzeugt Bilder.
+Microsoft Copilot Chat ist der KI-Chat, den alle mit einem geeigneten Microsoft-365-Arbeitskonto nutzen können, ohne die kostenpflichtige Copilot-Lizenz. Du erreichst ihn unter copilot.cloud.microsoft, in der Copilot-App am Rechner und am Handy, im Edge-Browser, in Outlook und in Teams. Er beantwortet Fragen mit Hilfe des Webs, schreibt und überarbeitet Texte, wertet hochgeladene Dateien aus und erstellt Bilder.
 
-Der Name hat sich mehrfach geändert. 2023 hieß das Produkt Bing Chat Enterprise, danach eine Zeit lang einfach Copilot, dann Microsoft 365 Copilot Chat. In älteren Texten findest du auch „Business Chat“ oder „BizChat“. Seit Oktober 2026 heißt es Microsoft Copilot Chat. Gemeint ist immer dasselbe: der Chat mit Firmenkonto.
+Der Name hat mehrfach gewechselt: Bing Chat Enterprise, dann einfach Copilot, dann Microsoft 365 Copilot Chat. In älteren Texten steht auch „Business Chat“ oder „BizChat“. Stand Dezember 2026 heißt er Microsoft Copilot Chat, und das Label unter deinem Profil lautet „Copilot Chat (Basic)“.
 
-Der wichtigste Unterschied zu [Microsoft Copilot](#microsoft-copilot) mit Lizenz liegt im Grounding. Ohne Lizenz antwortet Copilot Chat aus dem Web und aus dem, was du ihm mitgibst: eine hochgeladene Datei, ein kopierter Text, die gerade geöffnete Mail in Outlook. Er durchsucht aber nicht von sich aus dein Postfach, deinen Kalender oder SharePoint. Mit Lizenz schaltet derselbe Chat auf [Work-Grounding](#work-grounding-und-web-grounding) um und zieht Arbeitsdaten automatisch heran. Die Oberfläche sieht gleich aus, die Antworten sind andere.
+Der wichtigste Unterschied zu [Microsoft Copilot](#microsoft-copilot) mit kostenpflichtiger Lizenz ist das Grounding. Copilot Chat arbeitet mit Webdaten. Inhalte deiner Organisation nutzt er nur, wenn du sie mitgibst: Du fügst einen Text ein, lädst eine Datei hoch oder nutzt den Chat in Outlook oder Teams, wo er das geöffnete Element sieht. Dein Postfach, deinen Kalender oder SharePoint durchsucht er nicht von selbst. Mit der kostenpflichtigen Lizenz kommt im selben Chat das [Work-Grounding](#work-grounding-und-web-grounding) dazu, und Copilot zieht Arbeitsdaten selbst heran. Die Details stehen unter [Copilot-Lizenzen](#copilot-lizenzen).
 
-Der zweite Unterschied ist die Priorität. Nutzer ohne Lizenz haben Standard Access. Bei hoher Auslastung können Funktionen wie Datei-Upload, Bildgenerierung oder Reasoning-Modelle vorübergehend eingeschränkt sein. Lizenzierte Nutzer haben Priority Access und bekommen außerdem die Sprachfunktionen.
+Der zweite Unterschied ist die Kapazität. Ohne die kostenpflichtige Lizenz gelten für Funktionen wie die Bilderstellung Fair-Use-Grenzen. Die Zahlen veröffentlicht Microsoft nicht. Erreichst du eine Grenze, sagt Copilot dir das im Produkt. Das ist keine Störung. Lizenzierte Nutzer haben Vorrang.
 
-Trotzdem ist Copilot Chat kein Spielzeug. Er läuft unter [Enterprise Data Protection](#enterprise-data-protection): Prompts und Antworten werden wie deine Mails behandelt, nicht zum Trainieren der Modelle verwendet und von den Compliance-Werkzeugen des Unternehmens erfasst. Das ist der Grund, warum viele Firmen Copilot Chat freigeben und private Chatbots verbieten. Was du hier eingibst, bleibt im Unternehmen. In einem privaten ChatGPT-Konto gilt das nicht ([Schatten-KI](README.de.md#schatten-ki)).
+Copilot Chat ist trotzdem ein vollwertiges Arbeitswerkzeug. Er läuft unter [Enterprise Data Protection](#enterprise-data-protection): Prompts und Antworten sind durch dieselben Zusagen geschützt wie deine Mails und Dateien und werden nicht zum Training der Modelle verwendet. Das grüne Schild im Chat zeigt, dass der Schutz aktiv ist. Deshalb erlauben viele Organisationen Copilot Chat und keine privaten Chatbots: Ein privates Konto bei einem anderen Assistenten bietet diese Zusagen nicht ([Schatten-KI](README.de.md#schatten-ki)).
 
-Auch Agenten gibt es ohne Lizenz. Microsofts Coaching-Agenten wie Writing Coach oder Prompt Coach und selbst gebaute Agenten, die nur mit Anweisungen und Web arbeiten, sind frei nutzbar. Agenten, die auf Firmendaten zugreifen, kann das Unternehmen per nutzungsbasierter Abrechnung freischalten (Copilot Credits). [Copilot Pages](#copilot-pages) und Notebooks stehen ebenfalls zur Verfügung. Admins können den Chat anpinnen, die Websuche abschalten oder ihn ganz entfernen.
+Einiges funktioniert auch ohne die kostenpflichtige Lizenz: [Copilot Pages](#copilot-pages), [Copilot Workspaces](#copilot-workspaces) mit weniger Quellen und Agenten, die nur mit Anweisungen und öffentlichen Websites arbeiten. Agenten, die Daten deiner Organisation nutzen, gibt es nur, wenn eure Admins die nutzungsbasierte Abrechnung eingerichtet haben ([Copilot Credits](#copilot-credits)). [Researcher und Analyst](#researcher-und-analyst) brauchen die kostenpflichtige Lizenz. Admins können den Chat anheften, die Websuche abschalten oder den Zugriff ganz entfernen.
 
-_Typischer Irrtum:_ Viele halten Copilot Chat für eine abgespeckte Testversion. Er ist ein vollwertiger Chat mit Webzugriff und Datenschutzzusagen, ihm fehlt nur der automatische Zugriff auf Arbeitsdaten.
+_Typischer Irrtum:_ Copilot Chat ist keine abgespeckte Testversion. Er hat Webzugriff und dieselben Datenschutzzusagen. Was fehlt, ist der automatische Zugriff auf deine Arbeitsdaten.
 
 _Im Alltag:_
 
-> „Darf ich den Vertragsentwurf in Copilot Chat einfügen? In ChatGPT soll ich das ja nicht.“
+> „Darf ich den Entwurf des Prüfberichts in Copilot Chat einfügen?“
 >
-> „Mit dem Firmenkonto ja, das grüne Schild zeigt dir die Enterprise Data Protection. Der Text bleibt bei uns. Lass trotzdem Namen weg, wenn du sie nicht brauchst.“
+> „Mit deinem Arbeitskonto ja, wenn unsere KI-Richtlinie das für diese Art von Daten erlaubt. Achte auf das grüne Schild, und lass Namen weg, die niemand braucht.“
 
 ### Copilot Pages
 
-Copilot Pages ist eine Seite neben dem Chat, auf die du eine Antwort von Copilot übernimmst und dann weiterbearbeitest. Statt eine gute Antwort aus dem Verlauf zu kopieren, klickst du unter der Antwort auf „Edit in Pages“. Die Antwort wird zu einem Dokument, das bleibt, das du teilen kannst und an dem mehrere Personen gleichzeitig arbeiten.
+Copilot Pages ist eine Seite neben dem Chat, auf der aus einer Antwort von Copilot ein bleibender Inhalt wird. Statt eine gute Antwort aus dem Chat zu kopieren, öffnest du die drei Punkte darunter und wählst „Edit in Pages“. Die Antwort landet auf einer Seite, die bestehen bleibt, die du teilen kannst und die mehrere Personen gleichzeitig bearbeiten.
 
-Der Chat selbst ist flüchtig. Antworten verschwinden im Verlauf, und wer sie weitergeben will, kopiert sie in eine Mail oder ein Word-Dokument. Pages schließt diese Lücke. Die Seite liegt neben dem Chat, du kannst links weiterfragen und rechts das Ergebnis einbauen. Markierst du Text auf der Seite, kannst du Copilot bitten, ihn zu kürzen, umzuformulieren oder eine Tabelle daraus zu machen.
+Die Seite öffnet sich neben dem Chat. Auf der einen Seite fragst du weiter, auf der anderen baust du das Ergebnis. Du schreibst selbst auf der Seite oder sagst Copilot, er soll einen Abschnitt kürzen, eine Tabelle ergänzen oder eine Frage zum vorhandenen Inhalt beantworten. Du kannst auch gleich mit einer Seite beginnen: über das Plus im Eingabefeld und dann „Draft page or code“, oder du bittest Copilot einfach, eine Seite zu erstellen.
 
-Technisch ist eine Page eine Loop-Seite. Sie wird in deinem persönlichen Speicher in SharePoint abgelegt und lässt sich wie andere Loop-Inhalte in Teams oder Outlook einbetten. Teilst du die Seite, sehen die Kolleginnen deine Änderungen live und du ihre. Der Chat, aus dem die Seite stammt, bleibt privat. Nur die Seite wird geteilt, nicht dein Gespräch mit Copilot. Mehrere Pages, Dateien und Chats zu einem Thema kannst du in [Copilot Notebooks](#copilot-notebooks) sammeln.
+Stand Dezember 2026 findest du deine Seiten in der Copilot Library in der linken Navigation der Copilot-App, zusammen mit den Bildern, die du erstellt hast. Technisch sind neue Seiten .page-Dateien. Ältere waren Loop-Dateien, beide funktionieren weiter. Sie liegen im Microsoft-365-Speicher deiner Organisation. Über einen Freigabelink öffnen Kolleginnen und Kollegen die Seite und sehen deine Änderungen live. Der Chat, aus dem die Seite stammt, bleibt privat. Mehrere Seiten, Dateien und Chats zu einem Thema lassen sich in [Copilot Workspaces](#copilot-workspaces) sammeln.
 
-Im Alltag entsteht so aus einer Frage ein Arbeitsstand. Beispiel Einkauf: Du lässt Copilot die drei Angebote für die neuen Drucker vergleichen, übernimmst die Tabelle in eine Page, ergänzt eine Spalte mit eurer Einschätzung und teilst die Seite mit der Abteilungsleitung. Sie trägt ihre Fragen direkt ein, du fragst Copilot im Chat daneben und ergänzt die Antworten. Beispiel HR: Die Gliederung für den Onboarding-Leitfaden kommt aus dem Chat, der Text wächst dann gemeinsam auf der Seite.
+Im Alltag wird so aus einer Frage ein Arbeitsentwurf. Du lässt Copilot drei Angebote für neue Messgeräte vergleichen, übernimmst die Tabelle auf eine Seite, ergänzt eine Spalte mit der Einschätzung deines Teams und teilst die Seite mit deiner Abteilungsleiterin. Sie schreibt ihre Fragen dazu, du fragst Copilot daneben und trägst die Antworten ein.
 
-Pages ist für Arbeitskonten mit SharePoint- oder OneDrive-Speicher verfügbar, auch mit [Microsoft Copilot Chat](#microsoft-copilot-chat) ohne Lizenz. Um Copilot direkt auf der Seite zu nutzen, etwa für markierten Text, brauchst du laut Microsoft eine Lizenz. Admins können Pages über eine Richtlinie abschalten, standardmäßig ist es an.
+Laut Microsoft ist Pages für Arbeitskonten mit SharePoint- oder OneDrive-Speicher verfügbar, auch mit [Microsoft Copilot Chat](#microsoft-copilot-chat) ohne die kostenpflichtige Lizenz. Admins können das Erstellen von Seiten per Richtlinie abschalten.
 
-Eine Grenze solltest du kennen: Was Copilot in die Seite geschrieben hat, ist nicht geprüfter als im Chat. Zahlen, Quellen und Zitate verdienen denselben Blick wie sonst auch ([Halluzination](README.de.md#halluzination)). Und wer die Seite teilt, teilt auch die Inhalte, die Copilot aus Arbeitsdaten geholt hat. Prüfe vor dem Teilen, ob alles darin für die Empfänger bestimmt ist ([Vertraulichkeit](README.de.md#vertraulichkeit)).
+Was Copilot auf die Seite geschrieben hat, ist nicht besser geprüft als im Chat. Zahlen, Quellen und Zitate verdienen dieselbe Kontrolle wie immer ([Halluzination](README.de.md#halluzination)). Und wer eine Seite teilt, teilt auch, was Copilot aus Arbeitsdaten geholt hat. Prüf vor dem Teilen, ob alles darauf für die Empfänger bestimmt ist ([Vertraulichkeit](README.de.md#vertraulichkeit)).
 
-_Typischer Irrtum:_ Eine Page ist kein Export. Sie bleibt mit Copilot verbunden, lebt in Loop und wird gemeinsam bearbeitet, anders als eine Kopie in Word.
+_Typischer Irrtum:_ Eine Seite ist kein Export. Sie bleibt mit Copilot verbunden und wird gemeinsam bearbeitet, anders als eine Kopie in Word.
 
 _Im Alltag:_
 
-> „Ich habe die Copilot-Zusammenfassung in den Team-Chat kopiert, jetzt haben drei Leute drei Versionen.“
+> „Ich habe die Copilot-Zusammenfassung in den Teamchat kopiert, und jetzt haben drei Leute drei Versionen.“
 >
-> „Nimm nächstes Mal ‚Edit in Pages‘. Dann gibt es eine Seite, alle arbeiten darin, und du fragst Copilot direkt daneben weiter.“
+> „Nimm beim nächsten Mal ‚Edit in Pages‘. Dann gibt es eine Seite, alle arbeiten darauf, und du fragst Copilot direkt daneben weiter.“
 
-### Copilot Notebooks
+### Copilot Workspaces
 
-Copilot Notebooks ist ein Arbeitsraum in Copilot, in dem du alles zu einem Thema sammelst: Dateien, Copilot Pages, OneNote-Seiten, E-Mails, Teams-Meetings, Links. Stellst du im Notebook eine Frage, antwortet Copilot nur aus diesen Quellen. Er durchsucht nicht dein ganzes OneDrive, nicht dein Postfach und nicht das Web.
+Copilot Workspaces ist der neue Name von Copilot Notebooks. Ein Workspace ist ein Ort in [Microsoft Copilot](#microsoft-copilot), an dem du und dein Team alles zu einem Thema sammelt und gemeinsam mit Copilot daran arbeitet. Microsoft führt den neuen Namen seit Ende Oktober 2026 schrittweise ein. Stand Dezember 2026 kann in der App und auf Hilfeseiten deshalb noch „Notebooks“ stehen. Bestehende Notebooks werden automatisch zu Workspaces. Laut Microsoft geht dabei nichts verloren, und keine Funktion fällt weg.
 
-Das ist der Punkt, der Notebooks von einem normalen Chat unterscheidet. Im Chat mit [Work-Grounding](#work-grounding-und-web-grounding) entscheidet Copilot selbst, welche Mails und Dokumente er heranzieht. Das ist bequem, aber bei einem klar umrissenen Thema oft zu breit: Er mischt die aktuelle Angebotsversion mit einer alten oder zieht eine Mail heran, die nichts mit dem Projekt zu tun hat. Im Notebook legst du den [Kontext](README.de.md#kontext) selbst fest. Was drin ist, zählt, der Rest nicht.
+Der Kern ist gleich geblieben. Du fügst Quellen hinzu, bei Microsoft „References“: Word-, Excel-, PowerPoint- und PDF-Dateien, [Copilot Pages](#copilot-pages), OneNote-Seiten, Links. Mit der kostenpflichtigen Lizenz kommen Mails, Teams-Besprechungen und ganze SharePoint-Ordner dazu. Stellst du im Workspace eine Frage, antwortet Copilot nur aus diesen Quellen. Er durchsucht nicht dein ganzes OneDrive, nicht dein Postfach und nicht das Web.
 
-Ein Notebook hat eine Übersichtsseite, die Copilot aus den Quellen erzeugt, dazu den Chat und die Quellenliste. Pro Notebook sind laut Microsoft bis zu 300 Dateien möglich, darunter Word, Excel, PowerPoint, PDF, Loop und OneNote. Aus den Quellen kann Copilot auch eine Audio-Zusammenfassung, einen Lernleitfaden oder eine Infografik erstellen. Es gibt zwei Oberflächen: eine schlanke in der Copilot-App und den vollen Arbeitsbereich in OneNote. Beide zeigen dasselbe Notebook.
+Im normalen Chat mit [Work-Grounding](#work-grounding-und-web-grounding) entscheidet Copilot selbst, welche Mails und Dokumente er heranzieht. Bei einem klar umrissenen Thema ist das oft zu breit. Im Workspace legst du den [Kontext](README.de.md#kontext) selbst fest. Aus den Quellen erstellt Copilot auch Zusammenfassungen, Word-Dokumente, Präsentationen oder eine Audio-Übersicht.
 
-Typische Einsätze: Ein Projektnotebook mit Angebot, Vertrag, Protokollen und den Mails des Kunden. Ein Notebook für die Jahresplanung mit Budgettabellen und Strategiepapier. Ein Einarbeitungsnotebook für neue Kolleginnen mit Handbuch, Prozessbeschreibungen und häufigen Fragen. Wenn drei Wochen später die Frage kommt „Was hatten wir dem Kunden zur Lieferzeit zugesagt?“, fragst du das Notebook, statt vier Ordner zu öffnen.
+Neu ist der Fokus auf Teams. Du lädst Kolleginnen und Kollegen ein, ihr arbeitet gleichzeitig an denselben Dateien und Seiten und seht, wer woran sitzt. Für die eigene Arbeit bietet Microsoft „Projects“ auf der Home-Seite der Copilot-App an. Workspaces sind für die Arbeit in der Gruppe gedacht.
 
-Notebooks sind für Nutzer mit Copilot-Lizenz und für [Microsoft Copilot Chat](#microsoft-copilot-chat) verfügbar, ein SharePoint- oder OneDrive-Speicher ist Voraussetzung. Zugriffsrechte bleiben erhalten: Was du nicht öffnen darfst, kannst du auch nicht als Quelle nutzen.
+Du findest Workspaces in der linken Navigation der Copilot-App. Eine ausführlichere Ansicht derselben Inhalte gibt es in OneNote. Laut Microsoft nutzt Copilot pro Workspace bis zu 300 Quellen für seine Antworten. Wer [Microsoft Copilot Chat](#microsoft-copilot-chat) ohne die kostenpflichtige Lizenz nutzt, kann bis zu 50 Quellen hinzufügen und nur einfachere Arten wie Dateien und öffentliche Links. Voraussetzung ist SharePoint- oder OneDrive-Speicher.
 
-Wichtig für die Pflege: Ein Notebook ist so aktuell wie seine Quellen. Ändert sich eine verknüpfte Datei, ändern sich auch die Antworten. Wer veraltete Dokumente drin lässt, bekommt Antworten daraus. Und wie überall gilt: Copilot fasst zusammen, was in den Quellen steht, und kann dabei Details verwechseln. Bei wichtigen Zahlen hilft der Klick auf den Verweis zur Originalstelle ([Halluzination](README.de.md#halluzination)).
+Ein typischer Einsatz: ein Workspace für ein Zertifizierungsprojekt mit Angebot, Vertrag, Auditberichten und den Mails des Kunden.
 
-_Typischer Irrtum:_ Ein Notebook ist kein Speicherort für Dateien. Es verweist auf Dateien, die weiter in SharePoint, OneDrive oder OneNote liegen, und gibt Copilot nur den Rahmen vor, aus dem er antwortet.
+Ein Workspace ist so aktuell wie seine Quellen. Wer veraltete Dokumente drin lässt, bekommt Antworten aus veralteten Dokumenten. Und Copilot kann beim Zusammenfassen Details verwechseln. Bei wichtigen Zahlen öffnest du die zitierte Stelle ([Halluzination](README.de.md#halluzination)).
+
+_Typischer Irrtum:_ Jemanden einzuladen heißt nicht, nur den Chat zu zeigen. Alle Eingeladenen können bearbeiten, und das Teilen kann ihnen auch Zugriff auf die enthaltenen Dateien geben. Prüf vorher die Quellen ([Oversharing](#oversharing)).
 
 _Im Alltag:_
 
 > „Copilot zieht bei Fragen zum Projekt Huber ständig das alte Angebot von 2024 heran.“
 >
-> „Leg ein Notebook für Huber an und nimm nur das aktuelle Angebot, den Vertrag und die letzten Protokolle rein. Dann bleibt er in diesem Rahmen.“
+> „Leg einen Workspace für Huber an, das hieß früher Notebook. Nimm nur das aktuelle Angebot, den Vertrag und die letzten Berichte rein. Dann bleibt Copilot in diesem Rahmen.“
 
 ### Researcher und Analyst
 
 Englisch: *Researcher and Analyst*
 
-Researcher und Analyst sind zwei Agenten, die Microsoft in Copilot mitliefert. Beide nutzen [Reasoning](README.de.md#reasoning)-Modelle, die vor der Antwort mehrere Denkschritte durchlaufen, und beide brauchen dafür deutlich länger als der normale Chat. Researcher ist für Recherche gebaut, Analyst für Zahlen.
+Researcher und Analyst sind zwei Agenten, die Microsoft mit [Microsoft Copilot](#microsoft-copilot) mitliefert. Beide arbeiten eine Aufgabe in mehreren Schritten durch, bevor sie antworten ([Reasoning](README.de.md#reasoning)), und beide brauchen deutlich länger als der normale Chat. Researcher ist für Recherche gebaut, Analyst für Daten.
 
-Researcher arbeitet wie [Deep Research](README.de.md#deep-research) in anderen Produkten, aber mit Zugriff auf deine Arbeitsumgebung. Er zerlegt eine Frage in Teilfragen, stellt oft erst Rückfragen, sucht dann in Mails, Meetings, Dateien, Teams-Chats, angebundenen Systemen und im Web und liefert einen gegliederten Bericht mit Quellenangaben. Das dauert einige Minuten, bei großen Fragen deutlich länger. Typische Aufträge: „Fasse zusammen, was wir intern über den Markteintritt in Polen wissen, und ergänze aktuelle Marktdaten“ oder „Bereite eine Wettbewerbsübersicht für das Strategiemeeting vor, mit unseren letzten Angeboten als Vergleich“.
+Researcher ist das, was andere Produkte [Deep Research](README.de.md#deep-research) nennen, mit Zugriff auf deine Arbeitsumgebung. Er zerlegt eine Frage in Teilfragen, stellt oft erst Rückfragen und durchsucht dann die Mails, Besprechungen, Dateien und Chats, auf die du Zugriff hast, angebundene Systeme und das Web. Das Ergebnis ist ein gegliederter Bericht mit Quellenangaben. Du kannst die Suche auf Arbeitsinhalte oder auf das Web begrenzen oder beides nutzen. Laut Microsoft dauern einfache Anfragen unter fünf Minuten, aufwendige 10 bis 45 Minuten. Eine typische Anfrage: „Fass zusammen, was wir intern zur neuen Maschinenverordnung wissen, und ergänze den aktuellen Stand der Normen.“
 
-Analyst denkt Schritt für Schritt über Daten nach, schreibt dafür Python-Code, führt ihn aus und zeigt dir den Code, wenn du willst. Du gibst ihm eine Excel-Tabelle oder mehrere Dateien und fragst nach Mustern, Prognosen oder Diagrammen. Beispiel Vertrieb: „Hier sind die Umsätze der letzten drei Jahre je Region. Wo brechen wir ein, und wie sähe eine Prognose für nächstes Jahr aus?“ Laut Microsoft ist Analyst für Excel-nahe Aufgaben die bessere Wahl, Researcher für alles, was Text und Quellen braucht.
+Analyst ist das Gegenstück für Daten. Du hängst Excel-Tabellen, CSV-Dateien oder andere Daten an und stellst eine Frage in normaler Sprache. Analyst berechnet Kennzahlen, sucht Trends und Ausreißer und liefert einen Bericht mit Diagrammen und Tabellen. Beispiel aus einem Labor: „Hier sind die Messreihen der letzten drei Jahre je Prüfstand. Wo driften die Werte, und was fällt auf?“ Für Tabellenaufgaben empfiehlt Microsoft Analyst.
 
-Beide Agenten gibt es nur mit [Microsoft Copilot](#microsoft-copilot)-Lizenz. Für Nutzer von Copilot Chat ohne Lizenz sind sie nicht verfügbar, auch nicht gegen Verbrauchsabrechnung. Außerdem gilt ein monatliches Kontingent: Stand Oktober 2026 nennt Microsoft 25 Anfragen pro Person und Monat für beide Agenten zusammen. Jede Anfrage will also überlegt sein. Eine schnelle Faktenfrage gehört in den Chat, nicht zum Researcher.
+Analyst findest du in der Copilot-App unter „Agents“. Researcher steht dort ebenfalls und zusätzlich im Eingabefeld unter dem Plus als „Research a topic“. Beide brauchen die kostenpflichtige Lizenz ([Copilot-Lizenzen](#copilot-lizenzen)). [Microsoft Copilot Chat](#microsoft-copilot-chat) allein enthält sie nicht. Dazu kommt ein Kontingent: Stand Dezember 2026 nennt Microsoft höchstens 25 Researcher-Anfragen pro Person und Monat.
 
-Was dabei herauskommt, ist Vorarbeit, kein fertiges Ergebnis. Researcher zitiert seine Quellen, und du solltest die wichtigsten öffnen, bevor eine Zahl in die Vorstandsvorlage wandert ([Halluzination](README.de.md#halluzination)). Analyst kann sich bei der Deutung irren, auch wenn der Code korrekt läuft. Beide sehen nur, was du selbst sehen darfst, und halten sich an die Datenschutzregeln des Unternehmens, etwa an DLP-Richtlinien.
+In Researcher kannst du das Modell wählen, auch Modelle von Anthropic, wenn eure Admins das freigeschaltet haben. Admins können beide Agenten für die Organisation auch sperren.
 
-Admins können beide Agenten für das Unternehmen blockieren. Entfernen oder entpinnen kannst du sie als Nutzer nicht. Stand Oktober 2026 kannst du im Researcher zwischen mehreren Modellen wählen, wenn die Admins das freigegeben haben.
+Was herauskommt, ist Vorarbeit, kein fertiges Ergebnis. Researcher nennt seine Quellen, und die wichtigen solltest du öffnen, bevor eine Zahl in einen Bericht für einen Kunden wandert ([Halluzination](README.de.md#halluzination)). Analyst kann deine Daten falsch deuten, auch wenn die Rechnung selbst stimmt. Beide sehen nur, was du sehen darfst, und halten sich an die Datenschutzregeln deiner Organisation, etwa an [DLP](#dlp)-Richtlinien.
 
-_Typischer Irrtum:_ Researcher ist nicht einfach „Chat mit Websuche“. Er plant, fragt nach, sucht in mehreren Runden und braucht dafür Minuten. Wer in Sekunden eine Antwort will, ist im normalen Chat besser aufgehoben.
+_Typischer Irrtum:_ Researcher ist nicht einfach „Chat mit Websuche“. Er plant, fragt nach, sucht in mehreren Runden und braucht dafür Minuten. Für eine Antwort in Sekunden nimmst du den normalen Chat.
 
 _Im Alltag:_
 
-> „Ich habe Researcher gefragt, wann das nächste Teammeeting ist, und er hat fünf Minuten gebraucht.“
+> „Ich habe Researcher gefragt, wann das nächste Teammeeting ist, und das hat fünf Minuten gedauert.“
 >
-> „Dafür ist er nicht gedacht, und du hast eine deiner 25 Anfragen verbraucht. Solche Fragen stellst du dem Chat. Researcher nimmst du für die Marktanalyse, die sonst einen Tag dauert.“
+> „Dafür ist er nicht da, und es hat eine deiner Anfragen im Monat verbraucht. Frag das den Chat. Heb dir Researcher für den Normenvergleich auf, der dich sonst einen Tag kostet.“
 
 ### Copilot Memory
 
-Copilot Memory ist die Personalisierung in Microsoft Copilot. Copilot merkt sich Dinge über dich, die über einen einzelnen Chat hinaus gelten: deine Rolle, bevorzugte Sprache, laufende Projekte, wie du Zusammenfassungen gern hast. Beim nächsten Gespräch nutzt er das, ohne dass du es wiederholst. Das Grundprinzip beschreibt der Eintrag [Memory](README.de.md#memory), hier geht es um die Umsetzung in Copilot.
+Copilot Memory ist die Personalisierung in [Microsoft Copilot](#microsoft-copilot). Copilot merkt sich Dinge über dich, die über einen einzelnen Chat hinaus gelten: deine Rolle, deine bevorzugte Sprache, wie du Zusammenfassungen gern hast. Im nächsten Gespräch nutzt er sie, ohne dass du dich wiederholst. Das allgemeine Prinzip steht unter [Memory](README.de.md#memory). Microsofts Hilfeseiten nennen die Funktion auch „Memory in Work IQ“.
 
-Die Personalisierung hat drei Teile, die du in den Einstellungen unter Personalization findest. Saved Memories (gespeicherte Erinnerungen) sind einzelne Fakten, die Copilot aus deinen Chats ableitet oder die du ihm ausdrücklich gibst: „Merk dir, dass ich im Einkauf arbeite und Angebote immer netto brauche.“ Custom Instructions (eigene Anweisungen) sind Vorgaben, die für jede Antwort gelten, etwa „Antworte kurz, auf Deutsch, ohne Aufzählungen“. Dazu kommt der Chatverlauf, aus dem Copilot bei Bedarf Zusammenhänge zieht. Zusätzlich kennt Copilot mit Lizenz deine Arbeitsumgebung über den [Microsoft Graph](#microsoft-graph), das ist aber kein Memory, sondern Grounding.
+Die Personalisierung hat mehrere Teile. Saved Memories sind einzelne Fakten. Copilot schlägt vor, etwas zu speichern, das wichtig wirkt, oder du sagst es ausdrücklich: „Merk dir, dass ich Managementsysteme auditiere und Feststellungen mit Normkapitel brauche.“ Der Hinweis „Memory updated“ bestätigt das. Custom Instructions sind Regeln für jede Antwort, etwa „Antworte kurz und auf Deutsch“. Aus deinem Chatverlauf leitet Copilot ab, was dir wichtig ist. Work Insights stammen aus deinen Arbeitsinhalten, zum Beispiel dein Schreibstil in Mails. Mit der Frage „Was weißt du über mich?“ bekommst du eine Übersicht.
 
-Was gespeichert ist, kannst du einsehen, einzeln löschen oder komplett abschalten. Das Löschen eines Chats löscht die daraus entstandenen Erinnerungen nicht, dafür gibt es die eigene Liste. Die Daten liegen laut Microsoft in einem versteckten Ordner deines Exchange-Postfachs, also innerhalb des Unternehmens. Admins steuern die Funktion über die Einstellung Enhanced Personalization. Ist sie aus, können Nutzer Memory nicht einschalten.
+Du verwaltest das alles in der Copilot-App unter „Settings and more“, dann „Chat settings“, dann „Personalization“. Dort siehst und löschst du gespeicherte Erinnerungen oder schaltest die Teile ab. Einen Chat zu löschen löscht nicht die Erinnerungen, die daraus entstanden sind. Ein temporärer Chat nutzt und verändert das Memory nicht. Die Aufbewahrungsregeln deiner Organisation können für ihn trotzdem gelten.
 
-Stand Oktober 2026 führt Microsoft Teile der Funktion noch als Vorschau, und der Termin für die allgemeine Verfügbarkeit wurde mehrfach verschoben. Ob und in welchem Umfang Memory bei dir aktiv ist, siehst du in den Einstellungen. Die Funktion steht laut Microsoft auch in [Microsoft Copilot Chat](#microsoft-copilot-chat) ohne Lizenz zur Verfügung.
+Laut Microsoft liegen die Erinnerungen in einem verborgenen Ordner deines Exchange-Postfachs, also im Microsoft 365 deiner Organisation. Admins steuern die Funktion über die Einstellung „Enhanced personalization“. Sie ist standardmäßig an. Ist sie aus, kannst du Memory nicht einschalten. Stand Dezember 2026 führt Microsofts Admin-Dokumentation Personalisierung und Memory weiterhin als Preview. Verfügbar ist die Funktion in [Microsoft Copilot Chat](#microsoft-copilot-chat) mit und ohne kostenpflichtige Lizenz.
 
-Im Alltag spart Memory Wiederholungen. Wer Copilot jeden Tag für Mails nutzt, legt einmal fest, dass Entwürfe per Sie und ohne Floskeln formuliert werden. Wer ein Projekt betreut, lässt sich merken, wer die Ansprechpartner sind und welche Vorlage gilt. Aber Memory sammelt auch, was du nebenbei erwähnst: Namen von Kunden, eine Krankmeldung, einen Konflikt im Team. Darum lohnt ein regelmäßiger Blick in die Liste. Was dort nicht hingehört, löschst du ([Personenbezogene Daten](README.de.md#personenbezogene-daten)).
+Im Alltag spart Memory Wiederholungen. Es sammelt aber auch, was du nebenbei erwähnst: Kundennamen, eine Krankmeldung, einen Konflikt im Team. Schau regelmäßig in die Liste und lösch, was dort nicht hingehört ([personenbezogene Daten](README.de.md#personenbezogene-daten)).
 
-Für die Compliance gibt es eine Besonderheit: Erinnerungen fallen laut Microsoft nicht unter die üblichen Aufbewahrungsrichtlinien, sind aber über eDiscovery auffindbar. Wer dafür zuständig ist, sollte das kennen (eDiscovery und Audit).
+Ein Detail für die Compliance: Laut Microsoft gelten die üblichen Aufbewahrungsrichtlinien nicht für Erinnerungen, und Memory-Aktionen erzeugen keine Einträge im Audit-Protokoll. Admins können gespeicherte Erinnerungen trotzdem über eDiscovery finden und löschen. Wer für Datenschutz zuständig ist, sollte das wissen.
 
-_Typischer Irrtum:_ Memory bedeutet nicht, dass Copilot alle alten Chats kennt. Er speichert ausgewählte Fakten. Was nicht als Erinnerung angelegt wurde, ist im nächsten Chat nicht da.
-
-_Im Alltag:_
-
-> „Copilot schreibt meine Mailentwürfe plötzlich auf Englisch, obwohl ich das nie wollte.“
->
-> „Schau in den Einstellungen unter Personalisierung nach. Wahrscheinlich hat er sich aus einem englischen Projekt etwas gemerkt. Lösch den Eintrag oder schreib in die eigenen Anweisungen, dass Mails auf Deutsch sein sollen.“
-
-### Scheduled Prompts
-
-Englisch: *Scheduled prompts*
-
-Scheduled Prompts (geplante Prompts) sind [Prompts](README.de.md#prompt) in [Microsoft Copilot](#microsoft-copilot), die du einmal schreibst und dann zu festen Zeiten von selbst laufen lässt. Jeden Montag um acht eine Zusammenfassung der ungelesenen Mails aus dem Wochenende. Jeden Freitag die offenen Punkte aus den Meetings der Woche. Copilot führt den Prompt zur gewählten Zeit aus, und die Antwort liegt im Chatverlauf bereit, wenn du sie brauchst.
-
-Du legst einen geplanten Prompt direkt aus dem Chat an. Du schreibst den Prompt wie gewohnt und prüfst, ob die Antwort passt. Dann fährst du mit der Maus über den Prompt und wählst „Diesen Prompt planen“. Du legst fest, wann er läuft, wie oft, und ob du per Mail benachrichtigt werden willst, sobald die Antwort da ist. Fertige Antworten erscheinen in der Chatliste, hervorgehoben und mit eigenem Symbol. Unter „Einstellungen und mehr“ findest du die Übersicht aller geplanten Prompts und kannst jeden sofort ausführen, den Zeitplan ändern, pausieren oder löschen. Das funktioniert in Copilot Chat, in Copilot in Teams und in Outlook, und laut Microsoft nur im Arbeitsbereich mit Zugriff auf deine Arbeitsdaten (Work IQ).
-
-Die Grenzen sind überschaubar, aber real. Du brauchst eine Copilot-Lizenz. Pro Person sind Stand November 2026 laut Microsoft bis zu zehn geplante Prompts möglich. Die Funktion hängt an den „verbundenen Erfahrungen“ in Microsoft 365, die ein Admin oder du selbst abschalten kannst, dann verschwindet die Option. Und der Prompt läuft mit deinen Rechten: Er sieht genau die Mails, Dateien und Termine, die du auch siehst. Eine Antwort ohne Prüfung weiterzuleiten bleibt deine Entscheidung, nicht die von Copilot.
-
-Der Nutzen liegt bei Aufgaben, die immer gleich sind und bei denen eine [Prompt-Vorlage](README.de.md#prompt-vorlage) schon gut funktioniert. Die Vorlage zu planen ist der nächste Schritt: Du sparst nicht nur das Formulieren, sondern auch das Daran-Denken. Je genauer der Prompt das Ausgabeformat vorgibt, etwa „Tabelle mit Absender, Thema, Handlungsbedarf“, desto brauchbarer sind die Ergebnisse Woche für Woche.
-
-Von einem [autonomen Agenten](#autonomer-agent) unterscheidet sich ein geplanter Prompt deutlich. Der Prompt stellt zu einer festen Zeit eine Frage und liefert dir eine Antwort. Er handelt nicht, legt nichts an, schickt keine Mail an Dritte. Ein autonomer Agent in Copilot Studio reagiert auf Ereignisse, nutzt Werkzeuge und führt mehrere Schritte aus. Für echte [Workflow-Automatisierung](README.de.md#workflow-automatisierung) mit Aktionen in anderen Systemen ist der Agent das richtige Mittel, für die regelmäßige Übersicht reicht der geplante Prompt.
-
-_Typischer Irrtum:_ Ein geplanter Prompt ist kein Agent. Er fragt, er handelt nicht. Was du mit der Antwort machst, bleibt bei dir.
+_Typischer Irrtum:_ Memory ist kein Grounding. Was Copilot in deinem Postfach und deinen Dateien findet, holt er jedes Mal frisch über [Microsoft Graph](#microsoft-graph). Im Memory stehen nur ausgewählte Fakten über dich und deine Vorlieben.
 
 _Im Alltag:_
 
-> „Ich vergesse ständig, mir montags die Mails vom Wochenende zusammenfassen zu lassen.“
+> „Copilot schreibt meine Mail-Entwürfe plötzlich auf Englisch, das wollte ich nie.“
 >
-> „Dann plan den Prompt. Einmal formulieren, Montag acht Uhr einstellen, und die Zusammenfassung liegt im Chat, wenn du den Rechner aufklappst.“
+> „Schau in den Chat-Einstellungen unter Personalization nach. Wahrscheinlich hat er sich etwas aus einem englischen Projekt gemerkt. Lösch die Erinnerung oder schreib in deine Custom Instructions, dass Mails auf Deutsch sein sollen.“
+
+### Scheduled Tasks
+
+Scheduled Tasks (geplante Aufgaben) sind [Prompts](README.de.md#prompt) in [Microsoft Copilot](#microsoft-copilot), die du einmal schreibst und dann zu festen Zeiten von selbst laufen lässt. Früher hießen sie Scheduled Prompts: Microsoft benennt sie gerade um, Stand Dezember 2026 steht auf den Hilfeseiten Scheduled Tasks. Jeden Montag um acht eine Zusammenfassung der Mails vom Wochenende. Jeden Freitag die offenen Punkte aus den Besprechungen der Woche. Copilot führt den Prompt zur gewählten Zeit aus, und die Antwort wartet in deiner Chatliste.
+
+Du legst eine geplante Aufgabe aus dem Chat an. Schreib den Prompt wie gewohnt und prüf, ob die Antwort passt. Dann fährst du mit der Maus über den Prompt und wählst „Schedule this“. Du legst fest, wann und wie oft er läuft. Fertige Antworten stehen fett und mit eigenem Symbol in der Chatliste. Die Übersicht liegt im Task Hub: Wähl das Aufgaben-Symbol oben in der linken Leiste und öffne den Reiter „Scheduled“. Dort führst du eine Aufgabe sofort aus, änderst, pausierst oder löschst sie.
+
+Die Grenzen, Stand November 2026: Du brauchst die kostenpflichtige Lizenz ([Copilot-Lizenzen](#copilot-lizenzen)). Microsoft erlaubt pro Person bis zu 10 aktive und insgesamt 50 Zeitpläne. Die neue Version funktioniert in Copilot Chat im Browser und in der Desktop-App. Teams, Outlook und die Handy-App sind zunächst nicht dabei. Die Aufgabe läuft mit deinen Rechten und sieht genau das, was du siehst.
+
+Ein Datum ist wichtig, wenn du die Funktion schon nutzt. Laut Microsoft werden die älteren Scheduled Prompts am 31. Dezember 2026 eingestellt und laufen danach nicht mehr. Willst du einen Zeitplan behalten, leg ihn als neue geplante Aufgabe noch einmal an. Frühere Antworten bleiben im Chatverlauf.
+
+Der Nutzen liegt bei Aufgaben, die immer gleich sind und bei denen eine [Prompt-Vorlage](README.de.md#prompt-vorlage) schon gut funktioniert. Gib das Ausgabeformat vor, etwa „Tabelle mit Absender, Thema, Handlungsbedarf“. Schreib auch dazu, was Copilot nicht tun darf. In Microsofts eigenen Beispielen soll Copilot vor dem Senden um Freigabe fragen und den Kalender nicht ändern.
+
+Das ist etwas anderes als ein [autonomer Agent](#autonomer-agent) in Copilot Studio. Eine geplante Aufgabe wiederholt einen Prompt zu einer festen Zeit unter deinem Konto. Ein autonomer Agent reagiert auf Ereignisse, nutzt Werkzeuge in anderen Systemen und arbeitet für ein ganzes Team. Für echte [Workflow-Automatisierung](README.de.md#workflow-automatisierung) ist der Agent das richtige Mittel.
+
+_Typischer Irrtum:_ Eine geplante Antwort ist keine geprüfte Antwort. Niemand hat sie angesehen, bevor sie ankam. Lies sie, bevor du etwas weiterleitest.
+
+_Im Alltag:_
+
+> „Meine Montagsübersicht der Wochenend-Mails ist noch ein alter Scheduled Prompt.“
+>
+> „Dann leg sie vor Jahresende als Scheduled Task neu an. Öffne den Prompt, wähl ‚Schedule this‘ und stell Montag acht Uhr ein. Die alten laufen dann nicht mehr.“
 
 ### Agent Builder in Copilot
 
 Englisch: *Agent Builder in Copilot*
 
-Der Agent Builder in Copilot ist der einfache Weg, einen eigenen [Agenten](README.de.md#agent) zu bauen. Du öffnest ihn direkt in Copilot Chat, beschreibst in normaler Sprache, was der Agent können soll, hängst Wissen an und probierst ihn im selben Fenster aus. Programmieren musst du nichts, und du verlässt Copilot dafür nicht. Das allgemeine Konzept solcher Werkzeuge erklärt der Eintrag [Agent Builder](README.de.md#agent-builder), hier geht es um die Ausführung bei Microsoft.
+Der Agent Builder in Copilot ist der einfache Weg, einen eigenen [Agenten](README.de.md#agent) zu bauen. Du öffnest ihn in Copilot Chat über „New agent“, beschreibst in normaler Sprache, was der Agent tun soll, fügst Wissen hinzu und probierst ihn im selben Fenster aus. Das allgemeine Konzept steht unter [Agent Builder](README.de.md#agent-builder). Ältere Texte nennen Microsofts Werkzeug Copilot Studio lite. Stand Dezember 2026 heißt es Agent Builder.
 
-Der Builder hat zwei Ansichten. Im Tab „Describe“ führst du ein Gespräch: „Ich brauche einen Agenten, der Fragen zu unserer Reisekostenrichtlinie beantwortet und bei Unklarheiten an HR verweist.“ Copilot formuliert daraus Name, Beschreibung und Anweisungen. Im Tab „Configure“ siehst du dieselben Felder als Formular und passt sie von Hand an: die [Instructions](#instructions), also den Systemprompt des Agenten, die Wissensquellen und die Gesprächseinstiege. Als Wissen kommen SharePoint-Ordner und -Dateien, Inhalte aus [Copilot Connectors](#copilot-connectors) und das Web in Frage. Rechts daneben testest du den Agenten sofort.
+Der Builder hat drei Reiter. Unter „Describe“ führst du ein Gespräch: „Ich brauche einen Agenten, der Fragen zu unserer Audit-Checkliste beantwortet und bei Unklarheiten an die leitende Auditorin verweist.“ Copilot macht daraus Name, Beschreibung und Anweisungen. Unter „Configure“ siehst du dieselben Felder als Formular und passt sie von Hand an: die [Instructions](#instructions) mit bis zu 8.000 Zeichen, die Wissensquellen und die Startvorschläge (Starter Prompts). Unter „Try it“ testest du den Agenten.
 
-Was dabei entsteht, ist ein deklarativer Agent: Er nutzt das Modell und die Orchestrierung von Copilot und bringt nur Anweisungen und Wissen mit. Du kannst ihn für dich behalten, mit einzelnen Personen teilen oder einen Link an das Team geben. Nutzer rufen ihn in Copilot Chat per @-Erwähnung auf oder öffnen ihn aus der Agentenliste.
+Wissen kann aus öffentlichen Websites, SharePoint-Dateien und -Ordnern, hochgeladenen Dateien und [Copilot Connectors](#copilot-connectors) kommen, mit der kostenpflichtigen Lizenz auch aus deinen Mails und Teams-Chats. Der Agent kann Dokumente, Diagramme und Bilder erstellen. Stand Dezember 2026 lassen sich auch Skills hinzufügen, also verpackte Anleitungen für eine wiederkehrende Aufgabe.
 
-Die Grenzen sind bewusst eng. Ein Agent aus dem Builder kann antworten, aber nicht handeln: kein Ticket anlegen, keine Mail senden, keinen Workflow starten, keine Anbindung an Fremdsysteme. Er funktioniert nicht in Teams-Gruppenchats. Und er hat keinen Lebenszyklus mit Test- und Produktivumgebung. Brauchst du eines davon, wechselst du zu [Copilot Studio](#copilot-studio). Dort gibt es die Option, einen Builder-Agenten zu kopieren und weiterzubauen. Im Hintergrund läuft der Agent Builder ohnehin auf der Technik von Copilot Studio.
+Heraus kommt ein [deklarativer Agent](#deklarativer-agent): Er nutzt Modell und Orchestrierung von Copilot und bringt eigene Anweisungen und eigenes Wissen mit. Zuerst ist er privat. Du teilst ihn mit einzelnen Personen oder Gruppen oder reichst ihn für den Katalog deiner Organisation ein. Dafür braucht es die Freigabe eines Admins.
 
-Lizenz: Mit [Microsoft Copilot](#microsoft-copilot)-Lizenz ist der Builder enthalten. Ohne Lizenz kannst du Agenten bauen, die nur mit Anweisungen und Web arbeiten. Sobald ein Agent Firmendaten als Wissen nutzt, braucht das Unternehmen eine nutzungsbasierte Abrechnung. Admins sehen alle Builder-Agenten im Microsoft 365 Admin Center und können das Teilen einschränken.
+Ein Builder-Agent kann nicht in anderen Systemen handeln: kein Ticket anlegen, keinen Workflow starten, keine Anbindung an eine Fachanwendung. In Teams-Gruppenchats funktioniert er nicht. Dafür wechselst du zu [Copilot Studio](#copilot-studio). Einen Builder-Agenten kannst du dorthin kopieren und weiterbauen.
 
-Wie bei jedem Agenten gilt: Wissen klein und aktuell halten, eine Anweisung für den Fall „steht nicht in meinen Unterlagen“ mitgeben und mit echten Fragen aus dem Alltag testen, bevor der Link ins Team geht.
+Zur Lizenz: Ohne die kostenpflichtige Lizenz kannst du bauen, solange der Agent nur mit Anweisungen und dem Web arbeitet. Sobald er SharePoint, hochgeladene Dateien oder Connectors nutzt, brauchen die Nutzer die kostenpflichtige Lizenz, oder deine Organisation braucht die nutzungsbasierte Abrechnung ([Copilot Credits](#copilot-credits)). Frag zuerst, welche Lizenz deine Nutzer haben.
 
-_Typischer Irrtum:_ Der Agent Builder ist keine kleine Version von Copilot Studio mit weniger Knöpfen. Er ist ein anderes Werkzeug für einen anderen Zweck: schnelle Frage-Antwort-Agenten für dich und dein Team, ohne Aktionen und ohne Betrieb.
+Halte das Wissen klein und aktuell, gib eine Anweisung für den Fall „Das steht nicht in meinen Unterlagen“ mit und teste mit echten Fragen, bevor du teilst.
+
+_Typischer Irrtum:_ Der Agent Builder ist kein kleines Copilot Studio mit weniger Knöpfen. Er ist ein Werkzeug für einen anderen Zweck: schnelle Frage-Antwort-Agenten für dich und dein Team, ohne Aktionen in anderen Systemen.
 
 _Im Alltag:_
 
-> „Ich will einen Agenten, der unsere Lieferantenfragen beantwortet und bei Bedarf eine Bestellung im Einkaufssystem anlegt.“
+> „Ich will einen Agenten, der Fragen zu unseren Prüfverfahren beantwortet und bei Bedarf einen Auftrag im Laborsystem anlegt.“
 >
-> „Den ersten Teil schaffst du im Agent Builder in einer Stunde. Für das Anlegen der Bestellung brauchst du Copilot Studio, weil der Builder keine Aktionen ausführt. Fang mit dem Fragenteil an.“
+> „Den ersten Teil baust du im Agent Builder in einer Stunde. Für den Auftrag brauchst du Copilot Studio, weil der Builder nicht in anderen Systemen handeln kann. Fang mit dem Frage-Teil an.“
 
 ### Copilot Studio
 
 Englisch: *Microsoft Copilot Studio*
 
-Copilot Studio ist Microsofts Werkzeug zum Bauen von [Agenten](README.de.md#agent), die mehr können als Fragen beantworten. Du arbeitest in einer grafischen Oberfläche, meist ohne Code, und legst fest, was der Agent weiß, was er tun darf, wie er sich verhält und wo Nutzer ihn erreichen. Das Produkt hieß bis 2023 Power Virtual Agents und gehört technisch zur Power Platform.
+Copilot Studio ist Microsofts Werkzeug für [Agenten](README.de.md#agent), die mehr können als Fragen beantworten. Du arbeitest in einer grafischen Oberfläche unter copilotstudio.microsoft.com, weitgehend ohne Code, und legst fest, was der Agent weiß, was er tun darf, wie er sich verhält und wo man ihn erreicht. Bis 2023 hieß das Produkt Power Virtual Agents.
 
-Vier Bausteine machen einen Agenten in Copilot Studio aus. [Knowledge](#knowledge) sind die Wissensquellen, aus denen er antwortet: SharePoint, Dateien, Websites, Datenbanken, angebundene Fachsysteme. [Tools](#tools) sind die Fähigkeiten, mit denen er handelt: ein Ticket anlegen, einen Datensatz suchen, eine Mail schicken, einen Workflow starten. Früher hießen sie Actions, davor Plugins. [Topics](#topics) sind vorgezeichnete Gesprächsabläufe für Fälle, die immer gleich laufen sollen, etwa eine Urlaubsanfrage mit festen Rückfragen. Und [Channels](#channels) sind die Orte, an denen der fertige Agent läuft: Teams, Microsoft Copilot, eine Website, SharePoint, ein Messenger oder das Telefon. Dazu kommen die [Instructions](#instructions), die das Verhalten in normaler Sprache beschreiben.
+Ein Agent besteht aus wenigen Bausteinen. [Instructions](#instructions) beschreiben seine Aufgabe in normaler Sprache. [Knowledge](#knowledge) sind die Quellen, aus denen er antwortet: SharePoint, Dateien, Websites, angebundene Fachsysteme. [Tools](#tools) sind das, womit er handelt: einen Datensatz nachschlagen, ein Ticket anlegen, eine Mail senden, einen [Agent Flow](#agent-flows) starten. Ein [Trigger](#trigger) lässt ihn von selbst loslegen, zum Beispiel wenn eine Mail eintrifft. [Topics](#topics) sind fest gebaute Gesprächsabläufe für die wenigen Fälle, die immer gleich laufen müssen. Und [Channels](#channels) sind die Orte, an denen der fertige Agent läuft: Teams und Microsoft Copilot, SharePoint, eine Website.
 
-Der Ablauf im Alltag: Du legst den Agenten an, schreibst die Anweisungen, hängst Wissen an, fügst Tools hinzu, testest im Testfenster, veröffentlichst und verbindest einen Kanal. Danach siehst du in der Auswertung, welche Fragen der Agent nicht beantworten konnte, und besserst nach. Ein Agent ist kein Projekt mit Ende, sondern braucht jemanden, der ihn pflegt.
+Der Ablauf im Alltag: Agent anlegen, Anweisungen schreiben, Wissen und Tools hinzufügen, im Testbereich ausprobieren, veröffentlichen und einen Kanal anbinden.
 
-Die Abgrenzung zum [Agent Builder in Copilot](#agent-builder-in-copilot) ist eine Frage der Reichweite. Der Agent Builder reicht für Frage-Antwort-Agenten für dich und dein Team. Copilot Studio nimmst du, wenn der Agent handeln soll, Fachsysteme anbindet, für eine Abteilung oder für Kunden gedacht ist, zeitgesteuert oder durch Ereignisse von selbst loslaufen soll oder einen geregelten Weg von Test nach Produktion braucht.
+Stand Dezember 2026 läuft alles, was du baust, auf einer von drei Laufzeitumgebungen, den Harnesses ([Harness in Copilot Studio](#harness-in-copilot-studio)). Der Standard-Harness ist der etablierte Weg mit Topics, Triggern und Agent Flows. Der Microsoft-Copilot-Harness ist der neuere für lange, mehrstufige Aufgaben mit Dateien. In älteren Unterlagen heißt er auch GitHub-Copilot-Harness. Der Customer-Conversation-Harness ist für Kundenservice per Chat und Telefon gedacht. Die Wahl wirkt sich auf die Kosten aus: Auf dem Microsoft-Copilot-Harness verbrauchen schon Bauen und Testen [Copilot Credits](#copilot-credits). Um auf dem Standard-Harness zu arbeiten, schaltest du in der Oberfläche „New experience“ aus.
 
-Seit 2026 unterscheidet Microsoft in Copilot Studio mehrere Laufzeiten, sogenannte Harnesses. Die klassische Laufzeit arbeitet mit Topics und Agent Flows. Eine neuere ist für lange, mehrstufige Aufgaben mit Dateien gedacht und wird nach Verbrauch abgerechnet, schon beim Bauen. Welche Laufzeit du wählst, bestimmt Funktionsumfang und Kosten.
+Der [Agent Builder in Copilot](#agent-builder-in-copilot) reicht für Frage-Antwort-Agenten für dich und dein Team. Copilot Studio nimmst du, wenn der Agent in anderen Systemen handeln, eine Abteilung oder Kunden bedienen oder von selbst starten soll, oder wenn er einen geregelten Weg vom Test in den Betrieb braucht.
 
-Lizenz: Für Nutzer mit [Microsoft Copilot](#microsoft-copilot)-Lizenz sind Agenten aus Copilot Studio in Copilot, Teams und SharePoint weitgehend enthalten. Für alle anderen Fälle rechnet Microsoft in Copilot Credits ab, vorausbezahlt oder nach Verbrauch. Admins steuern über das Power Platform Admin Center, welche Verbindungen und Kanäle erlaubt sind.
+Zur Lizenz: Mit der kostenpflichtigen Copilot-Lizenz kannst du in Copilot Studio bauen. Für lizenzierte Nutzer sind Agenten auf dem Standard-Harness in Copilot Chat, Teams und SharePoint enthalten. Alles andere wird in Copilot Credits abgerechnet. Mit einer Testlizenz kannst du bauen und testen, aber nicht veröffentlichen.
 
-_Typischer Irrtum:_ „Ohne Code“ heißt nicht „ohne Aufwand“. Ein Agent mit Tools und Fachsystemen braucht klare Anforderungen, Tests mit echten Fällen, Berechtigungen und einen Verantwortlichen für den Betrieb, genau wie andere Software.
+_Typischer Irrtum:_ „No Code“ heißt nicht „kein Aufwand“. Ein Agent mit Tools braucht klare Anforderungen, Tests mit echten Fällen, Berechtigungen und jemanden, der für den Betrieb verantwortlich ist, wie jede andere Software.
 
 _Im Alltag:_
 
-> „Die IT sagt, unser HR-Agent soll in Copilot Studio gebaut werden, nicht im Agent Builder. Warum der Aufwand?“
+> „Warum soll unser Zertifikats-Agent in Copilot Studio gebaut werden und nicht im Agent Builder?“
 >
-> „Weil er Urlaubsanträge ins HR-System schreiben soll. Dafür braucht er ein Tool, und das gibt es nur in Copilot Studio. Reines Nachschlagen im Handbuch hätte der Agent Builder geschafft.“
+> „Weil er den Zertifikatsstatus in unserem System nachschlagen und eine Aufgabe anlegen soll, wenn eines abläuft. Dafür braucht er Tools und einen Trigger, und die gibt es nur in Copilot Studio.“
 
 ## Kapitel 2: Agenten in Copilot
+
+### Deklarativer Agent
+
+Englisch: *Declarative Agent*
+
+Ein deklarativer Agent ist ein [Agent](README.de.md#agent), der auf dem Modell und der Steuerung von [Microsoft Copilot](#microsoft-copilot) läuft. Du baust kein eigenes KI-System. Du beschreibst, was der Agent wissen, tun und lassen soll, und Copilot erledigt den Rest. Das meint „deklarativ“: Du erklärst das Ziel, statt den Weg zu programmieren.
+
+Microsoft teilt Agenten für Copilot in zwei Arten: deklarative Agenten und [Custom Engine Agents](#custom-engine-agent), die ihre eigene Steuerung mitbringen. Jeder Agent, den du im [Agent Builder in Copilot](#agent-builder-in-copilot) baust, ist ein deklarativer Agent.
+
+Ein solcher Agent besteht aus wenigen Bausteinen. [Instructions](#instructions) (Anweisungen) legen fest, wer der Agent ist, wie er antwortet und was er nicht tun soll. [Knowledge](#knowledge) (Wissen) nennt die Quellen, aus denen er antwortet: SharePoint-Sites und Bibliotheken, OneDrive-Dateien, Teams-Chats, Websites oder Daten aus [Copilot Connectors](#copilot-connectors). Gesprächsstarter zeigen den Nutzern, was sie fragen können. Aktionen lassen den Agenten in einem anderen System etwas tun, über ein [API-Plugin](#api-plugin) oder einen [MCP](README.de.md#mcp)-Server. Der Agent Builder kann solche Aktionen nicht hinzufügen. Dafür kopierst du den Agenten nach [Copilot Studio](#copilot-studio) oder übergibst ihn an Entwickler.
+
+Der Agent läuft dort, wo Copilot läuft: in [Microsoft Copilot Chat](#microsoft-copilot-chat), in Teams, Word, Excel und Outlook. Weil er Modell, Sicherheit und Compliance von Microsoft 365 erbt, musst du nichts hosten. Er sieht nur Daten, die der angemeldete Nutzer ohnehin sehen darf.
+
+Ein Hinweis zu den Namen, Stand Dezember 2026. Die Dokumentation von Microsoft spricht weiter von „declarative agents“. Copilot Studio nennt dieselbe Art von Agent seit Ende Oktober 2026 „Copilot Chat agent“, und Microsoft hat dort Topics, verbundene Agenten und Evaluierungen für sie angekündigt. Frühere Namen waren „Copilot Agent“ und „Copilot Extension“.
+
+Zwei Grenzen solltest du kennen. Ein deklarativer Agent wird immer von einem Menschen im Chat gestartet. Er kann nicht von selbst auf eine eingehende E-Mail reagieren. Dafür braucht es einen [autonomen Agenten](#autonomer-agent). Und er nutzt das Modell und die Steuerung, die Microsoft bereitstellt. Wer eine eigene Steuerlogik oder ein eigenes Modell braucht, braucht einen Custom Engine Agent.
+
+Für die meisten Anliegen einer Fachabteilung reicht der deklarative Weg: ein Agent, der die Reisekostenrichtlinie erklärt, oder einer, der Fragen zu einer Prüfnorm aus der freigegebenen Bibliothek beantwortet.
+
+_Typischer Irrtum:_ Ein deklarativer Agent ist kein abgespeckter Agent. Er nutzt dasselbe Modell und dieselbe Steuerung wie Copilot selbst, nur mit deinen Anweisungen und deinem Wissen.
+
+_Im Alltag:_
+
+> „Die IT sagt, unser FAQ-Agent für Audits sei ein deklarativer Agent. Heißt das, er kann weniger?“
+>
+> „Nein. Er läuft auf dem normalen Copilot, nur mit unseren Anweisungen und dem Audit-Handbuch als Wissen. Deshalb war er auch so schnell fertig. Eng wird es erst, wenn er in einem anderen System etwas anlegen soll.“
+
+### Custom Engine Agent
+
+Ein Custom Engine Agent ist ein [Agent](README.de.md#agent), der seine eigene Maschine mitbringt: eine eigene Steuerung, also den Teil, der entscheidet, welche Quelle und welches Werkzeug als Nächstes dran ist, und oft auch ein eigenes Modell. In Copilot und Teams kann er aussehen wie jeder andere Agent, gesteuert wird er aber nicht von Copilot.
+
+Das Gegenstück ist der [deklarative Agent](#deklarativer-agent), der Modell und Orchestrator von [Microsoft Copilot](#microsoft-copilot) nutzt. Microsoft arbeitet genau mit diesem Paar: Deklarative Agenten kommen aus dem Agent Builder, Custom Engine Agents aus Copilot Studio oder von Entwicklern.
+
+Es gibt zwei Bauwege. Der Low-Code-Weg ist [Copilot Studio](#copilot-studio). Ein Agent, den du dort baust, läuft auf der Steuerung von Copilot Studio und ist aus Sicht von Copilot ein Custom Engine Agent. Microsoft betreibt die Plattform, du konfigurierst Wissen, [Tools](#tools) und Topics. Die Ausnahme sind „Copilot Chat agents“, die Copilot Studio als deklarative Agenten baut. Der Pro-Code-Weg ist für Entwickler. Sie nutzen das Microsoft 365 Agents SDK, das Teams SDK oder [Microsoft Foundry](#microsoft-foundry), wählen ein beliebiges Modell, schreiben die Steuerung als Code und betreiben den Agenten selbst, meist in Azure.
+
+Custom Engine Agents können Dinge, die ein deklarativer Agent nicht kann. Sie können ohne Nachricht eines Nutzers loslegen, zum Beispiel über einen [Event Trigger](#event-trigger), und von sich aus Nachrichten schicken. Sie können ein ganzes Team in einem Teams-Kanal oder einer Besprechung bedienen. Sie können außerhalb von Microsoft 365 laufen, etwa auf einer Website. Und du bestimmst, wie viel der Agent allein entscheiden darf, also seinen [Autonomiegrad](README.de.md#autonomiegrad).
+
+Der Preis dafür ist Verantwortung. Ein deklarativer Agent erbt Sicherheit, Compliance und die Regeln für verantwortungsvolle KI von Microsoft 365. Bei einem Custom Engine Agent muss dafür sorgen, wer ihn baut und betreibt. In Copilot Studio deckt die Plattform einen guten Teil ab, und eure Admins setzen Grenzen über Umgebungen und Datenrichtlinien. Bei einem programmierten Agenten liegen Betrieb, [Guardrails](README.de.md#guardrails) und Updates ganz bei euch. Auch die Abrechnung ist anders: Agenten aus Copilot Studio verbrauchen [Copilot Credits](#copilot-credits), wenn keine Microsoft 365 Copilot-Lizenz den Nutzer abdeckt, bei programmierten Agenten kommen Kosten für den Betrieb dazu.
+
+Nimm deshalb das Einfachste, das funktioniert: zuerst den Agent Builder, Copilot Studio, wenn der Agent handeln oder von selbst starten soll, ein Entwicklerprojekt erst, wenn die Plattform im Weg steht.
+
+_Typischer Irrtum:_ „Custom“ heißt nicht „besser“. Für Nachschlage-Agenten über ein paar Dokumente ist ein deklarativer Agent schneller gebaut und von Haus aus abgesichert.
+
+_Im Alltag:_
+
+> „Unser Dienstleister will den Agenten für Prüfberichte als Custom Engine Agent in Foundry bauen. Warum nicht einfach in Copilot Studio?“
+>
+> „Frag, was das erzwingt. Wenn er ein eigenes, feinabgestimmtes Modell oder eine Kundenanmeldung braucht, in Ordnung. Wenn nicht: Auch ein Agent aus Copilot Studio ist ein Custom Engine Agent, und den können wir selbst pflegen.“
 
 ### Autonomer Agent
 
 Englisch: *Autonomous Agent*
 
-Ein autonomer Agent ist ein [Agent](README.de.md#agent) in [Copilot Studio](#copilot-studio), der ohne Chat-Eingabe loslegt. Nicht ein Mensch startet ihn, sondern ein Ereignis: eine neue E-Mail im Postfach, ein ausgefülltes Formular, eine neue Datei in SharePoint oder ein Zeitplan, der alle zehn Minuten feuert.
+Ein autonomer Agent ist ein [Agent](README.de.md#agent) in [Copilot Studio](#copilot-studio), der ohne Chat-Eingabe zu arbeiten beginnt. Niemand tippt. Ein Ereignis startet die Arbeit, und ein Mensch prüft das Ergebnis. Typische Ereignisse sind eine neue E-Mail in einem Postfach, eine neue Datei in einer SharePoint-Bibliothek, ein neuer Eintrag in einer Liste oder ein Zeitplan.
 
-Technisch macht ein [Event Trigger](#event-trigger) den Unterschied. Sobald ein Agent mindestens einen solchen Auslöser hat, gilt er als autonom. Das Ereignis liefert eine Nachricht an den Agenten, die sogenannte Trigger-Payload, zum Beispiel Text und Absender der E-Mail. Der Agent liest sie, schaut in seine [Instructions](#instructions) und entscheidet mit [Generative Orchestration](#generative-orchestration) selbst, welche [Tools](#tools) oder Topics er einsetzt. Am Ende steht ein Ergebnis, das niemand im Chat angefordert hat: ein angelegtes Ticket, eine beantwortete Mail, ein befüllter Datensatz.
+Technisch macht ein [Event Trigger](#event-trigger) den Unterschied. Der Trigger schickt dem Agenten eine Nachricht mit den Daten des Ereignisses, zum Beispiel Absender, Betreff und Text der E-Mail. Der Agent liest sie, folgt seinen [Instructions](#instructions) und wählt mit [Generative Orchestration](#generative-orchestration) die [Tools](#tools), die er braucht. Am Ende steht etwas, das niemand im Chat angefordert hat: ein Antwortentwurf, ein ausgefüllter Listeneintrag, ein zur Prüfung vorbereiteter Bericht.
 
-Ein Beispiel aus dem Einkauf: Eine Lieferantenrechnung kommt per Mail. Der Agent liest sie, prüft die Bestellnummer im ERP-System, legt den Vorgang an und schickt bei Abweichungen eine Rückfrage an die Sachbearbeiterin. Ein Beispiel aus dem Vertrieb: Ein Formular auf der Website geht ein, der Agent qualifiziert die Anfrage, legt einen Lead an und schlägt eine Antwort vor.
+Ein Beispiel aus dem Labor: Ein Laborbericht trifft in einem gemeinsamen Postfach ein. Der Agent liest die Messwerte aus, vergleicht sie mit den Grenzwerten der Norm und legt den Entwurf eines Prüfberichts zur Freigabe in einen Teams-Kanal.
 
-Damit steigt der [Autonomiegrad](README.de.md#autonomiegrad) deutlich. Niemand sitzt daneben und liest jede Antwort mit, bevor sie rausgeht. Deshalb gelten die Regeln für Agenten hier besonders streng: Für Schritte mit Außenwirkung, etwa das Versenden einer Mail oder das Ändern von Stammdaten, sollte eine [Freigabe](README.de.md#freigabe) durch einen Menschen eingebaut sein. Die Anweisungen müssen auch den Fall abdecken, dass die Daten unvollständig oder widersprüchlich sind.
+Damit steigt der [Autonomiegrad](README.de.md#autonomiegrad) deutlich, denn niemand liest mit, während der Agent arbeitet. Das Muster heißt deshalb Agent plus Trigger plus [Human-in-the-Loop](README.de.md#human-in-the-loop). Lass den Agenten vorbereiten und einen Menschen abschicken. Schritte mit Außenwirkung, etwa eine E-Mail an einen Kunden oder eine Änderung an Stammdaten, brauchen eine [Freigabe](README.de.md#freigabe).
 
-Drei Punkte sind in der Praxis wichtig. Erstens läuft ein autonomer Agent mit den Rechten der Person, die ihn gebaut hat, denn es gibt keinen angemeldeten Nutzer. Was du darfst, darf dann der Agent. Zweitens kostet jeder Lauf Copilot Credits, auch wenn das Ereignis belanglos war. Ein Zeitplan, der alle zehn Minuten feuert, erzeugt rund um die Uhr Verbrauch. Drittens lassen sich die Läufe in der Monitor-Ansicht von Copilot Studio nachvollziehen. Das solltest du nach dem Start regelmäßig tun.
+Drei Punkte sind in der Praxis wichtig, Stand Dezember 2026. Erstens arbeitet ein autonomer Agent im Standard-Harness mit den Verbindungen seines [Makers](#maker), weil es keinen angemeldeten Nutzer gibt. Was dein Konto darf, darf der Agent, also grenze ihn eng ein. Der neuere Microsoft-Copilot-Harness bietet Trigger als Vorschau, und dort kann ein geteilter Agent mit den Zugangsdaten des jeweiligen Nutzers laufen, siehe [Harness in Copilot Studio](#harness-in-copilot-studio). Zweitens verbraucht jeder Lauf [Copilot Credits](#copilot-credits), auch wenn alle Kolleginnen und Kollegen eine Microsoft 365 Copilot-Lizenz haben, denn die Lizenz deckt keinen Lauf ohne Nutzer ab. Drittens solltest du die Läufe nach dem Start prüfen. Die Seite „Activity“ zeigt jeden automatischen Lauf Schritt für Schritt, die Seite „Monitor“ zeigt Ergebnisse und Trigger-Nutzung über die Zeit.
 
-Deklarative Agenten in Microsoft Copilot können nicht autonom laufen. Autonomie gibt es in Copilot Studio oder bei Custom Engine Agents.
+Agenten aus dem Agent Builder können nicht autonom laufen. Sie sind deklarative Agenten und warten immer auf einen Nutzer.
 
-_Typischer Irrtum:_ Autonom heißt nicht unkontrolliert. Du legst mit Anweisungen, Werkzeugrechten und Freigabeschritten fest, wie weit der Agent allein gehen darf.
+_Typischer Irrtum:_ Autonom heißt nicht unkontrolliert. Mit Anweisungen, engen Berechtigungen und Freigabeschritten legst du fest, wie weit der Agent allein gehen darf.
 
 _Im Alltag:_
 
-> „Kann unser Rechnungs-Agent nicht einfach selbst loslegen, wenn eine Mail reinkommt?“
+> „Kann unser Rechnungs-Agent nicht einfach loslegen, wenn eine E-Mail reinkommt?“
 >
-> „Ja, dann wird er ein autonomer Agent mit einem Event Trigger auf das Postfach. Aber lass ihn Buchungen nur vorbereiten, die Freigabe bleibt bei dir. Und denk dran, er arbeitet mit deinen Rechten.“
+> „Ja, mit einem Trigger auf das Postfach wird er ein autonomer Agent. Lass ihn die Buchung aber nur vorbereiten, die Freigabe bleibt bei dir. Und denk dran: Er arbeitet mit deinen Rechten und verbraucht bei jedem Lauf Credits.“
 
 ### Event Trigger
 
-Ein Event Trigger (Ereignistrigger) ist ein Auslöser in [Copilot Studio](#copilot-studio), der einen ganzen Agenten durch ein Ereignis startet. Das Ereignis kommt von außen: eine neue E-Mail, eine neue Zeile in einer Tabelle oder Datenbank, eine hochgeladene Datei, ein abgeschicktes Formular oder ein Zeitplan, etwa jeden Morgen um sieben Uhr. Sobald ein Agent einen solchen Trigger hat, ist er ein [autonomer Agent](#autonomer-agent).
+Ein Event Trigger (Ereignistrigger) ist ein Auslöser in [Copilot Studio](#copilot-studio), mit dem ein Agent von selbst startet. Das Ereignis kommt von außerhalb des Chats: eine neue E-Mail, eine neu angelegte Datei in einer SharePoint-Bibliothek, ein neuer Eintrag in einer Liste oder ein Zeitplan, der Trigger „Recurrence“. Ein Agent mit einem solchen Trigger ist ein [autonomer Agent](#autonomer-agent).
 
-Verwechsle den Event Trigger nicht mit dem [Trigger](#trigger) eines Topics. Ein Topic-Trigger entscheidet innerhalb eines Gesprächs, welches Thema dran ist, zum Beispiel weil der Nutzer „Urlaub beantragen“ schreibt. Der Event Trigger steht eine Ebene höher: Er startet den Agenten überhaupt erst, ohne dass jemand im Chat etwas schreibt.
+Verwechsle ihn nicht mit dem [Trigger](#trigger) eines Topics. Ein Topic-Trigger entscheidet innerhalb eines Gesprächs, welches Topic als Nächstes dran ist. Der Event Trigger steht eine Ebene höher. Er startet den Agenten selbst.
 
-So funktioniert es. Die Event Trigger stammen aus derselben Bibliothek wie die Auslöser in Power Automate, also aus den [Power Platform Connectors](#power-platform-connectors). Du wählst im Agenten einen Trigger aus, etwa „Wenn eine neue E-Mail eintrifft“, und verbindest ihn mit dem Postfach. Tritt das Ereignis ein, baut Copilot Studio daraus eine Nachricht an den Agenten, die Trigger-Payload. Sie enthält die Daten des Ereignisses, zum Beispiel Betreff, Absender und Text der Mail. Du kannst der Payload eigene Anweisungen mitgeben, die nur für diesen Auslöser gelten. Allgemeine Regeln gehören in die [Instructions](#instructions) des Agenten. Der Agent liest die Payload und wählt dann selbst seine [Tools](#tools) und Topics, was [Generative Orchestration](#generative-orchestration) voraussetzt.
+So richtest du ihn im Standard-Harness ein. Auf der Seite „Overview“ des Agenten gehst du zu „Triggers“, wählst „Add trigger“, suchst das Ereignis aus, zum Beispiel „When a new email arrives (V3)“, und meldest dich an der Verbindung an. Dann grenzt du ihn ein, etwa auf einen Ordner, damit er nur bei den richtigen Ereignissen feuert. Die Trigger stammen aus den [Power Platform Connectors](#power-platform-connectors), wie in Power Automate. Tritt das Ereignis ein, erhält der Agent eine Nachricht mit den Daten des Ereignisses, die Trigger-Payload. Du kannst der Payload Anweisungen mitgeben, die nur für diesen Trigger gelten. Allgemeine Regeln gehören in die [Instructions](#instructions) des Agenten. Der Agent wählt dann selbst seine [Tools](#tools) und Topics, was [Generative Orchestration](#generative-orchestration) voraussetzt.
 
-Ein paar Stolperfallen. Event Trigger laufen mit den Zugangsdaten der Person, die den Agenten gebaut hat, nicht mit denen eines Nutzers. Copilot Studio zeigt vor dem Veröffentlichen einen Warnhinweis dazu. Die Tools, die der Agent in solchen Läufen nutzt, müssen deshalb ebenfalls mit Maker-Zugangsdaten arbeiten. Jede ausgelöste Nachricht zählt als Aktion und verbraucht Copilot Credits. Ein Wiederholungstrigger (Recurrence) alle zehn Minuten erzeugt also 144 Läufe am Tag, auch wenn es nichts zu tun gibt. Admins können bestimmte Trigger über Datenrichtlinien sperren, dann erscheinen sie ausgegraut. Und im Test-Panel lassen sich Ereignisse nur begrenzt nachstellen, teste also mit einem echten Testpostfach oder einer Testtabelle.
+Zum Testen löst du das Ereignis einmal aus, klickst auf das Testsymbol neben dem Trigger und wählst die Instanz. Automatisch reagiert der Agent erst, wenn er veröffentlicht ist.
 
-Microsoft empfiehlt, einen durch ein Ereignis gestarteten Lauf auf weniger als 15 Aktionen oder Topics in Folge zu begrenzen. Längere Ketten werden unzuverlässig und teuer.
+Ein paar Stolperfallen. Im Standard-Harness können Event Trigger nur die Zugangsdaten des [Makers](#maker) nutzen, also der Person, die den Agenten gebaut hat. Copilot Studio warnt dich vor dem Veröffentlichen. Nutzer des Agenten können dann über dein Konto an Daten gelangen, halte heikle Aktionen deshalb heraus. Admins können das Teilen von Agenten mit eingebetteten Maker-Zugangsdaten sperren, und sie können Event Trigger über Datenrichtlinien blockieren. Jede Trigger-Payload wird wie eine Nutzernachricht in [Copilot Credits](#copilot-credits) abgerechnet, mit oder ohne Microsoft 365 Copilot-Lizenz. Ein Recurrence-Trigger alle zehn Minuten erzeugt 144 Läufe am Tag.
 
-_Typischer Irrtum:_ Ein Event Trigger ist kein Power-Automate-Flow. Der Flow führt feste Schritte aus, der Agent entscheidet nach dem Auslösen selbst, was zu tun ist. Beides lässt sich kombinieren.
+Stand Dezember 2026 bietet auch der neuere Microsoft-Copilot-Harness Trigger, als Vorschau. Dort wählst du nach dem Veröffentlichen, ob der Agent nur für dich läuft oder so geteilt wird, dass jeder Nutzer sein eigenes Konto verbindet.
+
+_Typischer Irrtum:_ Ein Event Trigger ist kein Power-Automate-Flow. Ein Flow führt feste Schritte aus. Der Agent entscheidet nach dem Auslösen selbst, was zu tun ist.
 
 _Im Alltag:_
 
-> „Ich habe dem Agenten einen Trigger auf unser Bewerbungspostfach gegeben. Jetzt hat er Rechte, die ich gar nicht wollte.“
+> „Ich habe dem Agenten einen Trigger auf unser Bewerbungspostfach gegeben. Jetzt kommt er an Dinge, die ich gar nicht wollte.“
 >
-> „Event Trigger laufen immer mit den Rechten der Person, die den Agenten gebaut hat. Prüf, was dein Konto alles darf, und halte die Rechte des Agenten so klein wie möglich.“
+> „Trigger laufen mit den Rechten der Person, die den Agenten gebaut hat. Grenz den Trigger auf einen Ordner ein, lass den Agenten nur Entwürfe schreiben und prüf, was dein Konto alles darf.“
 
 ### Copilot Connectors
 
 Englisch: *Microsoft 365 Copilot connectors*
 
-Copilot Connectors sind Anbindungen, die Inhalte aus Systemen außerhalb von Microsoft 365 für Copilot auffindbar machen. Ohne sie kennt Copilot nur, was in Microsoft 365 liegt: Mails, Dateien, Chats, Kalender. Mit einem Copilot Connector kommen Daten aus ServiceNow, Salesforce, Confluence, einem Dateiserver oder einer eigenen Datenbank dazu. Bis 2025 hießen sie Microsoft Graph Connectors, der alte Name ist noch in vielen Oberflächen zu sehen.
+Copilot Connectors sind Anbindungen, die Inhalte aus Systemen außerhalb von Microsoft 365 für Copilot verfügbar machen. Ohne sie kennt Copilot nur, was in Microsoft 365 liegt. Mit einem Connector kommen Daten aus ServiceNow, Salesforce, Confluence oder einem Dateiserver dazu. Der volle Name lautet Microsoft 365 Copilot connectors. Bis 2025 hießen sie Microsoft Graph Connectors.
 
-Es gibt zwei Modelle. Ein synced Connector (synchronisiert) kopiert die Inhalte in den [Microsoft Graph](#microsoft-graph), wo sie in den [semantischen Index](#semantischer-index) aufgenommen werden. Copilot kann sie dann durchsuchen wie eine SharePoint-Bibliothek, mit den Zugriffsrechten des Quellsystems. Ein federated Connector (föderiert) kopiert nichts, sondern fragt das Quellsystem zur Laufzeit über [MCP](README.de.md#mcp) ab. Das passt für Daten, die sich ständig ändern oder die aus Compliance-Gründen nicht kopiert werden dürfen.
+Es gibt zwei Modelle. Ein Synced Connector (synchronisiert) kopiert die Inhalte in den [Microsoft Graph](#microsoft-graph), wo sie in den [semantischen Index](#semantischer-index) aufgenommen werden. Copilot durchsucht sie dann wie eine SharePoint-Bibliothek, mit den Zugriffsrechten des Quellsystems. Ein Federated Connector (föderiert) kopiert nichts. Er fragt das Quellsystem in dem Moment ab, in dem du fragst, über [MCP](README.de.md#mcp) und mit deiner eigenen Anmeldung. Das passt für Daten, die sich ständig ändern oder nicht kopiert werden dürfen.
 
-Das Einrichten ist Admin-Sache. In der Galerie stehen über hundert fertige Connectors, einige wie Salesforce, ServiceNow Knowledge und Zendesk sind vorkonfiguriert. Der Admin verbindet das Quellsystem, legt fest, welche Inhalte indiziert werden und wie Berechtigungen übernommen werden. Erst danach kannst du als Agent-Bauer den Connector im [Agent Builder in Copilot](#agent-builder-in-copilot) oder in [Copilot Studio](#copilot-studio) als [Knowledge](#knowledge) auswählen. Entwickler können eigene Connectors bauen.
+Wer richtet sie ein? Synced Connectors sind Admin-Sache im Microsoft 365 Admin Center. Der Admin verbindet die Quelle und legt fest, was indiziert wird. In der Galerie stehen über hundert fertige Connectors. Federated Connectors schaltet der Admin frei. Danach verbindet jeder Nutzer die Quelle in Copilot Chat unter „Settings“ und „Sources“ mit dem eigenen Konto, wofür eine Microsoft 365 Copilot-Lizenz nötig ist. Ist ein Connector verfügbar, kannst du ihn im [Agent Builder in Copilot](#agent-builder-in-copilot) oder in [Copilot Studio](#copilot-studio) als [Knowledge](#knowledge) auswählen.
 
-Wichtig ist die Abgrenzung zu [Power Platform Connectors](#power-platform-connectors). Die klingen ähnlich, machen aber etwas anderes: Sie sind die Bausteine, mit denen ein Agent oder ein Flow Aktionen ausführt, etwa eine Zeile in einer Datenbank anlegen oder eine Mail schicken. Copilot Connectors liefern Wissen zum Nachschlagen, Power Platform Connectors liefern Hände zum Handeln. Beide sind ein [Connector](README.de.md#connector) im Sinn des Hauptwörterbuchs, gehören aber zu unterschiedlichen Produktwelten.
+Eines hat sich Ende 2026 geändert. Ein Synced Connector liest und indiziert nur. Ein Federated Connector kann, Stand Dezember 2026, im Quellsystem auch Daten anlegen, ändern oder löschen, wenn er solche Werkzeuge mitbringt, in deinem Namen und mit deiner Zustimmung.
 
-Zwei Dinge zur Lizenz und zum Datenschutz. Wissen aus Copilot Connectors in Copilot Studio nutzt das „Tenant graph grounding“, das für Nutzer ohne Microsoft 365 Copilot-Lizenz Copilot Credits verbraucht. Und weil die Daten im Index liegen, gelten dieselben Fragen wie bei SharePoint: Wer darf was sehen, und sind die Berechtigungen im Quellsystem sauber gepflegt? Ein Connector auf ein schlecht berechtigtes Wiki macht dessen Inhalte für alle findbar, die im Wiki Zugriff haben, auch wenn vorher niemand hingeschaut hat.
+Verwechsle sie nicht mit [Power Platform Connectors](#power-platform-connectors). Das sind die Bausteine, mit denen ein Agent oder ein Flow in Copilot Studio Aktionen ausführt, etwa eine E-Mail schicken. Beide sind ein [Connector](README.de.md#connector) im allgemeinen Sinn, gehören aber zu unterschiedlichen Produktwelten.
 
-_Typischer Irrtum:_ Ein Copilot Connector schreibt nichts ins Quellsystem. Er liest und indiziert. Wer Daten ändern will, braucht ein Tool mit einem Power Platform Connector oder ein [API-Plugin](#api-plugin).
+Zwei Punkte zu Kosten und Datenschutz. In Copilot Studio nutzt Wissen aus dem Graph-Index das „Tenant graph grounding“, das für Nutzer ohne Microsoft 365 Copilot-Lizenz [Copilot Credits](#copilot-credits) verbraucht. Und es gilt die übliche Frage: Sind die Berechtigungen im Quellsystem sauber gepflegt? Ein Connector auf ein schlecht berechtigtes Wiki macht dessen Inhalte für alle leicht auffindbar, die dort Zugriff haben, siehe [Oversharing](#oversharing).
+
+_Typischer Irrtum:_ Ein Connector gibt Copilot nicht mehr Rechte, als du hast. Copilot zeigt nur, und ändert bei einem Federated Connector nur, was dein Konto im Quellsystem erlaubt.
 
 _Im Alltag:_
 
 > „Copilot findet unsere ServiceNow-Tickets nicht. Muss ich die exportieren?“
 >
-> „Nein, dafür gibt es einen Copilot Connector. Den muss die IT einmal einrichten, dann sucht Copilot in den Tickets wie in SharePoint, mit denselben Rechten wie in ServiceNow.“
+> „Nein, dafür gibt es einen Copilot Connector. Bitte die IT, ihn freizuschalten. Je nach Typ indiziert sie die Tickets einmal, oder du meldest dich in Copilot Chat unter ‚Sources‘ selbst bei ServiceNow an.“
 
 ### API-Plugin
 
 Englisch: *API Plugin*
 
-Ein API-Plugin verbindet einen deklarativen Agenten mit einem externen System, damit der Agent dort nicht nur nachlesen, sondern handeln kann. Grundlage ist eine API (Programmierschnittstelle) des Systems und eine Beschreibung davon im Format OpenAPI. Diese Beschreibung sagt dem Agenten, welche Funktionen es gibt, welche Angaben sie brauchen und was zurückkommt.
+Ein API-Plugin verbindet einen [deklarativen Agenten](#deklarativer-agent) mit einem externen System, damit der Agent dort nicht nur nachlesen, sondern handeln kann. Grundlage ist eine API (Programmierschnittstelle) des Systems und eine Beschreibung davon im Format OpenAPI, die dem Agenten sagt, welche Funktionen es gibt und welche Angaben sie brauchen.
 
-So läuft es ab. Das Ticketsystem deines Unternehmens hat eine API mit der Funktion „Ticket anlegen“, die Titel, Beschreibung und Priorität erwartet. Das API-Plugin bringt diese Funktion in den Agenten. Schreibt eine Kollegin im Chat „Leg ein Ticket an, der Drucker im dritten Stock druckt nicht“, erkennt das Modell, dass die Funktion passt, füllt die Felder aus der Nachricht und ruft sie auf. Das ist [Tool Use](README.de.md#tool-use) in der Copilot-Welt. Je besser die Funktion beschrieben ist, desto treffsicherer wählt der Agent sie aus.
+Ein Beispiel: Das Ticketsystem deiner Organisation hat eine Funktion „Ticket anlegen“, die Titel, Beschreibung und Priorität erwartet. Das API-Plugin bringt diese Funktion in den Agenten. Schreibt eine Kollegin „Leg ein Ticket an, der Drucker im dritten Stock druckt nicht“, erkennt das Modell, dass die Funktion passt, füllt die Felder aus und ruft sie auf. Das ist [Tool Use](README.de.md#tool-use).
 
-Die Namen haben sich mehrfach geändert, was im Alltag verwirrt. 2023 bis 2025 hieß so gut wie jede Erweiterung von Copilot „Plugin“, vor allem API-Plugins und Plugins auf Basis von Teams-Nachrichtenerweiterungen. Dann sprach Microsoft von „Actions“ (Aktionen). In [Copilot Studio](#copilot-studio) heißt derselbe Baustein heute [Tools](#tools), dort als Tool vom Typ „REST API“. Und seit 2026 ist „Plugin“ der Oberbegriff für ein ganzes Paket, das Agenten, Skills, Connectors und MCP-Server bündeln kann. Wenn jemand „Plugin“ sagt, frag nach, was gemeint ist.
+Stand Dezember 2026 beschreibt Microsoft API-Plugins gemeinsam mit MCP-Plugins, als die zwei Arten eigener Aktionen („custom actions“) für deklarative Agenten. Ein MCP-Plugin erledigt dieselbe Aufgabe über einen [MCP](README.de.md#mcp)-Server, der seine Werkzeuge selbst veröffentlicht, sodass der Agent die aktuelle Liste sieht.
 
-Für neue Anbindungen empfiehlt Microsoft seit 2026 bevorzugt einen MCP-Server statt einer OpenAPI-Beschreibung, siehe [MCP](README.de.md#mcp). Ein MCP-Server beschreibt seine Werkzeuge selbst und funktioniert auch mit anderen KI-Produkten. API-Plugins bleiben nützlich, wenn ein System bereits eine gepflegte OpenAPI-Beschreibung hat.
+Beim Wort „Plugin“ ist Vorsicht nötig. 2023 bis 2025 hieß so gut wie jede Erweiterung von Copilot Plugin. Dann sprach Microsoft von „Actions“. Seit 2026 meint „Plugin“ vor allem ein installierbares Paket, das Skills, Connectors, MCP-Server und Agenten bündeln kann und das du im Plugin-Store der Copilot-App findest. Ein API-Plugin ist kein solches Paket. Es ist eine Aktion in einem Agenten. Wenn jemand „Plugin“ sagt, frag nach, was gemeint ist.
 
-Zwei Punkte sind heikel. Erstens die Anmeldung: Das Plugin muss sich am Zielsystem ausweisen, möglichst im Namen des Nutzers, damit der Agent nicht mehr darf als die Person im Chat. Das wird gesondert konfiguriert und unterscheidet sich von der Einrichtung von [Copilot Connectors](#copilot-connectors). Zweitens die Sicherheit: Was aus der API zurückkommt, landet im Kontext des Modells. Enthält ein Datensatz eingeschleusten Text, kann das zu einer [Prompt Injection](README.de.md#prompt-injection) führen. Aktionen mit Außenwirkung sollten deshalb vom Nutzer bestätigt werden müssen.
+Für dich als Maker ist das vor allem Hintergrund. Der [Agent Builder in Copilot](#agent-builder-in-copilot) kann keine Aktionen in externen Systemen hinzufügen. API- und MCP-Plugins bauen Entwickler. In [Copilot Studio](#copilot-studio) erreichst du dasselbe Ziel mit [Tools](#tools): einer Connector-Aktion, einem MCP-Server oder einem REST-API-Tool, Letzteres als Vorschau.
 
-Bauen können API-Plugins in der Regel Entwickler, zum Beispiel mit dem Microsoft 365 Agents Toolkit. Als Fachanwender formulierst du, welche Funktionen der Agent braucht, und testest, ob er sie richtig auswählt.
+Zwei Punkte sind heikel. Erstens die Anmeldung: Das Plugin muss sich am Zielsystem ausweisen, möglichst im Namen des Nutzers, damit der Agent nicht mehr darf als die Person im Chat. Zweitens die Sicherheit: Copilot fragt, bevor es zum ersten Mal Daten an ein Plugin schickt, und standardmäßig noch einmal vor einem Aufruf, der Daten ändert. Entwickler können diese Vorgaben ändern. Was die API zurückgibt, landet außerdem im Kontext des Modells, und eingeschleuster Text in einem Datensatz kann zu einer [Prompt Injection](README.de.md#prompt-injection) führen.
 
-_Typischer Irrtum:_ Ein API-Plugin ist kein Copilot Connector. Der Connector holt Inhalte zum Nachschlagen in den Index, das Plugin ruft Funktionen auf und verändert etwas.
+_Typischer Irrtum:_ Ein API-Plugin ist kein [Copilot Connector](#copilot-connectors). Ein Synced Connector holt Inhalte zum Nachschlagen in den Index. Das Plugin ruft Funktionen direkt im System auf.
 
 _Im Alltag:_
 
 > „Unser Agent kennt die Tickets, kann aber keins anlegen. Woran liegt das?“
 >
-> „Lesen geht über den Connector, Anlegen braucht ein API-Plugin oder einen MCP-Server für euer Ticketsystem. Das muss die Entwicklung anbinden, du kannst dann im Chat testen.“
+> „Lesen geht über den Connector. Anlegen braucht eine Aktion: ein API- oder MCP-Plugin von der Entwicklung, oder wir bauen den Agenten in Copilot Studio nach und binden das Ticketsystem als Tool an.“
 
 ### SharePoint-Agent
 
 Englisch: *SharePoint Agent*
 
-Ein SharePoint-Agent ist ein [Agent](README.de.md#agent), der direkt auf einer SharePoint-Site, einer Seite oder einer Dokumentbibliothek sitzt und Fragen zu genau diesen Inhalten beantwortet. Du brauchst dafür weder Copilot Studio noch die IT. Auf jeder Site, für die du berechtigt bist, gibt es bereits einen vorgefertigten Agenten, der die ganze Site kennt. Eigene Agenten erstellst du mit wenigen Klicks.
+Ein SharePoint-Agent ist ein [Agent](README.de.md#agent), der Fragen zu den Inhalten einer SharePoint-Site, einer Seite oder einer Dokumentbibliothek beantwortet. Microsoft spricht von „agents in SharePoint“. Der Agent antwortet nur aus den Quellen, die du ihm gegeben hast, mit Verweisen auf die Dateien. Das ist [Grounding](README.de.md#grounding) auf eine klar umrissene Quelle.
 
-So geht es: Du öffnest eine Bibliothek, wählst „Agent erstellen“, gibst ihm einen Namen, legst fest, welche Ordner oder Dateien er kennen soll, und schreibst ein paar Sätze Anweisung, etwa „Beantworte Fragen zur Reisekostenrichtlinie und verweise bei Zweifeln an das Reisebüro.“ Fertig ist eine `.agent`-Datei in der Bibliothek. Kolleginnen und Kollegen öffnen sie und stellen Fragen, die Antworten kommen mit Verweisen auf die Quelldokumente. Den Agenten kannst du auch in einen Teams-Chat teilen und dort gemeinsam befragen.
+Wie diese Agenten gebaut werden, ändert sich gerade, Stand Dezember 2026. Bis Herbst 2026 entstand beim Erstellen eine `.agent`-Datei in der Bibliothek, und jede Site hatte einen vorgefertigten Agenten. Beides wird abgelöst.
 
-Der große Vorteil ist die Nähe zu den Daten. Der Agent antwortet nur aus den Inhalten, die du ihm zugewiesen hast, und nur Personen, die diese Inhalte ohnehin sehen dürfen. Das ist [Grounding](README.de.md#grounding) auf eine klar umrissene Quelle. Eine Projektsite bekommt so ihren Projekt-Agenten, die HR-Bibliothek ihren Richtlinien-Agenten, der Vertriebsordner seinen Agenten für Produktblätter.
+Der vorgefertigte Site-Agent heißt jetzt Copilot in SharePoint. Mit einer Microsoft 365 Copilot-Lizenz öffnest du ihn auf einer Site und fragst nach den Inhalten dort. Für einfache Fragen zu einer Site brauchst du oft keinen eigenen Agenten.
 
-Dafür ist der Funktionsumfang bewusst klein. Ein SharePoint-Agent beantwortet Fragen. Er legt keine Tickets an, schickt keine Mails und kennt keine Systeme außerhalb von SharePoint. Wer mehr will, nimmt den [Agent Builder in Copilot](#agent-builder-in-copilot) oder [Copilot Studio](#copilot-studio). Copilot Studio hat umgekehrt einen eigenen Kanal „SharePoint“, über den du einen vollwertigen Agenten auf einer Site veröffentlichst.
+Eigene Agenten entstehen jetzt im [Agent Builder in Copilot](#agent-builder-in-copilot). Du startest weiterhin in SharePoint: Bibliothek öffnen, „Copilot“ und dann „Create an agent“ wählen, oder vorher Dateien markieren. Der Agent Builder öffnet sich mit diesen Inhalten als [Knowledge](#knowledge), und du ergänzt einen Namen und [Instructions](#instructions). Laut Microsoft wird seit Mitte November 2026 keine `.agent`-Datei mehr gespeichert. Das Ergebnis ist ein [deklarativer Agent](#deklarativer-agent), den du in der Copilot-App findest, bearbeitest und teilst.
 
-Zur Nutzung brauchst du eine Microsoft 365 Copilot-Lizenz, oder dein Unternehmen hat Pay-as-you-go für SharePoint-Agenten eingerichtet. Erstellen darf, wer eine Lizenz und Schreibrechte auf der Site hat. Site-Besitzer können Agenten für die ganze Site freigeben oder entfernen.
+Bestehende `.agent`-Dateien funktionieren bis Ende März 2027. Danach antworten sie nicht mehr. Microsoft stellt sie nicht automatisch um. Der Besitzer entscheidet für jede einzelne: stattdessen Copilot in SharePoint nutzen, den Agenten über die Schaltfläche „Upgrade to Microsoft 365 agent“ umstellen oder ihn in einen [Skill](README.de.md#skill) umwandeln, wenn er eine wiederkehrende Aufgabe erledigt, statt Fragen zu beantworten. Zwei Dinge ändern sich mit der Umstellung. Das Teilen folgt nicht mehr den Berechtigungen der Site. Du teilst den Agenten selbst, und die Nutzer brauchen weiterhin Zugriff auf die Dokumente dahinter. Und ein umgestellter Agent sitzt nicht mehr im Chatbereich der Site. Microsoft hat einen Webpart angekündigt, der Agenten auf einer Seite platziert.
 
-Stand Oktober 2026 stellt Microsoft die `.agent`-Dateien auf das allgemeine Agentenmodell von Copilot um. Ziel ist, dass SharePoint-Agenten auch in der Copilot-App auftauchen und zentral verwaltet werden. Bestehende Agenten funktionieren vorerst weiter, achte aber auf Hinweise im Admin Center und im Message Center.
+Der Umfang bleibt gleich. Ein solcher Agent beantwortet Fragen. Soll er Tickets anlegen, E-Mails schicken oder von selbst starten, nimm [Copilot Studio](#copilot-studio).
 
-Ein Fehler, den du vermeiden solltest: ein Agent auf einer Bibliothek, in der alte und neue Fassungen eines Dokuments nebeneinander liegen. Der Agent mischt dann Versionen. Räum die Quelle auf oder schränke ihn auf den Ordner mit den gültigen Dokumenten ein.
+Ein Fehler, den du vermeiden solltest: ein Agent auf einer Bibliothek, in der alte und neue Fassungen eines Dokuments nebeneinander liegen. Schränke ihn auf den Ordner mit den gültigen Dokumenten ein.
 
-_Typischer Irrtum:_ Ein SharePoint-Agent macht keine Inhalte sichtbar, die vorher geschützt waren. Er macht aber schlecht gepflegte Berechtigungen schneller auffindbar, siehe Oversharing.
+_Typischer Irrtum:_ Ein SharePoint-Agent macht keine Inhalte sichtbar, die vorher geschützt waren. Er macht aber schlecht gepflegte Berechtigungen leichter auffindbar, siehe [Oversharing](#oversharing).
 
 _Im Alltag:_
 
-> „Das Projektteam fragt mich dauernd dasselbe zu den Unterlagen auf unserer Site. Lohnt sich dafür ein Agent?“
+> „Ich habe im Frühjahr einen Agenten auf unsere Projektbibliothek gebaut. Muss ich etwas tun?“
 >
-> „Mach einen SharePoint-Agenten auf die Bibliothek mit den freigegebenen Dokumenten. Das dauert fünf Minuten, und das Team fragt den Agenten statt dich.“
+> „Ja, bis Ende März 2027. Öffne die .agent-Datei und stell sie um, oder prüf, ob Copilot in SharePoint die Fragen des Teams schon beantwortet. Danach teilst du den umgestellten Agenten wieder mit dem Team.“
 
 ## Kapitel 3: Copilot Studio: Grundlagen
 
@@ -413,57 +488,59 @@ _Im Alltag:_
 
 Englisch: *Harness in Copilot Studio*
 
-Der Harness in [Copilot Studio](#copilot-studio) ist die Laufzeit, auf der dein Agent läuft, und du wählst ihn beim Anlegen des Agenten. Ein [Harness](README.de.md#harness) allgemein ist die Software um das Modell herum, die entscheidet, wann das Modell aufgerufen wird, was es zu sehen bekommt und welche Werkzeuge es nutzen darf. Seit 2026 ist das in Copilot Studio eine Entscheidung, die du vor dem ersten Klick triffst.
+Der Harness in [Copilot Studio](#copilot-studio) ist die Laufzeit, auf der dein Agent läuft. Du wählst ihn beim Anlegen des Agenten. Ein [Harness](README.de.md#harness) ist die Software um das Modell herum, die entscheidet, wann das Modell aufgerufen wird, was es zu sehen bekommt und welche Werkzeuge es nutzen darf.
 
-Stand November 2026 nennt Microsoft drei Harnesses. Der Standard-Harness ist die klassische Laufzeit mit Topics, Trigger Phrases und Agent Flows. Er passt für klar umrissene Fälle mit vorhersehbaren Antworten, etwa einen internen Helpdesk-Agenten. Der GitHub Copilot Harness ist die neuere Laufzeit für lange, mehrstufige Aufgaben. Der Agent nimmt ein Ziel, zerlegt es in Schritte, ruft Werkzeuge auf und versucht bei einem Fehler einen anderen Weg. Er kann Word-, Excel-, PowerPoint- und PDF-Dateien anlegen und bearbeiten, unterstützt Skills und ein Gedächtnis und arbeitet in einer Sandbox. Microsoft betont, dass trotz des Namens keine Daten an den GitHub-Copilot-Dienst gehen. Der Customer Conversation Harness ist für Kundengespräche über Chat und Telefon gedacht, mit mehreren Teilagenten und einem festen Weg zur Übergabe an einen Menschen.
+Stand Dezember 2026 nennt Microsoft drei Harnesses. Der Standard-Harness ist die bewährte Laufzeit, in der Oberfläche heißt sie „classic experience“. Du setzt den Agenten aus Bausteinen zusammen: [Instructions](#instructions), [Knowledge](#knowledge), [Tools](#tools), [Topics](#topics) und Trigger. Dazu wählst du zwischen [Generative Orchestration](#generative-orchestration) und klassischer Orchestrierung. Der Microsoft Copilot Harness ist die neuere Laufzeit für lange Aufgaben mit vielen Schritten. Bis Herbst 2026 hieß er GitHub Copilot Harness, und ältere Anleitungen und manche Bildschirme zeigen noch diesen Namen. Du beschreibst ein Ziel, der Agent plant die Schritte, erstellt und bearbeitet Word-, Excel-, PowerPoint- und PDF-Dateien und nutzt Skills und ein Gedächtnis. Der Customer Conversation Harness ist für den Kundenservice über Chat und Telefon gedacht.
 
-Die Unterschiede merkst du beim Bauen. Im Standard-Harness steuerst du mit [generativer Orchestration](#generative-orchestration) oder klassisch über Topics, und das [Prompt Tool](#prompt-tool) steht zur Verfügung. Im GitHub Copilot Harness beschreibst du den Agenten vor allem in natürlicher Sprache über die [Instructions](#instructions), Topics werden durch Skills und Hooks ersetzt, das Prompt Tool entfällt, und einige Kanäle wie SharePoint oder WhatsApp fehlen noch. Auch die [Model Selection](#model-selection) bietet je Harness eine eigene Liste. Und die Abrechnung ist anders: Der GitHub Copilot Harness und der Customer Conversation Harness rechnen nach Verbrauch in Copilot Credits ab, schon beim Bauen und Testen. Beim Standard-Harness gilt die bisherige Lizenzlogik.
+Der Microsoft Copilot Harness hat keine Topics. An ihre Stelle treten Skills, Workflows und Hooks. Es gibt dort kein [Prompt Tool](#prompt-tool) und weniger [Channels](#channels): Teams, Microsoft Copilot und Websites gehen, SharePoint und WhatsApp nicht. Trigger, die den Agenten nach einem Ereignis starten, sind dort in der Vorschau.
 
-Wie wählst du? Soll der Agent Fragen aus einem Handbuch beantworten und einfache Anfragen weiterleiten, reicht der Standard-Harness. Soll er einen Geschäftsprozess von Anfang bis Ende abarbeiten, etwa Rechnungen lesen, mit Bestellungen abgleichen und Abweichungen zur Freigabe weitergeben, ist der GitHub Copilot Harness gedacht. Soll er Kunden am Telefon oder auf der Website bedienen, der Customer Conversation Harness. Die Wahl ist nicht einfach umkehrbar: Ein Agent lässt sich nicht zwischen Harnesses verschieben. Eine Vorschaufunktion kopiert einen Standard-Agenten auf den GitHub Copilot Harness, lässt dabei aber Wissensquellen und Child Agents zurück.
+Am stärksten unterscheidet sich die Abrechnung. Im Standard-Harness kosten Bauen und Testen nichts. [Copilot Credits](#copilot-credits) werden erst gezählt, wenn der Agent veröffentlicht ist, und in der Regel nicht für Nutzer mit Microsoft-365-Copilot-Lizenz, die in Teams oder Copilot mit ihm chatten. In den beiden anderen Harnesses fallen Credits schon beim Bauen, Testen und Auswerten an, und die Copilot-Lizenz deckt diesen Verbrauch nicht ab.
 
-_Typischer Irrtum:_ Der neuere Harness ist nicht automatisch der bessere. Für einen Nachschlage-Agenten mit klaren Regeln ist der Standard-Harness vorhersehbarer und günstiger.
+Einen Agenten kannst du nicht von einem Harness in den anderen verschieben. Eine Vorschaufunktion kopiert einen Standard-Agenten auf den Microsoft Copilot Harness, lässt dabei aber Wissensquellen und Child Agents zurück und verbraucht Credits.
+
+Die Startseite öffnet sich in der neuen Ansicht. Zum Standard-Harness kommst du über „Other ways to build“, wo du den Agenten mit der Kennzeichnung Standard wählst, oder über die drei Punkte unten in der linken Leiste und „Open classic experience“. Das gilt nur für die laufende Sitzung. Manche Mandanten zeigen zusätzlich den Schalter „New experience“, den du ausschaltest. Ältere Anleitungen nennen diesen Schritt „New classic agent“.
+
+_Typischer Irrtum:_ Der neuere Harness ist nicht automatisch der bessere. Für einen Agenten, der aus Dokumenten antwortet und klaren Regeln folgt, ist der Standard-Harness vorhersehbarer und günstiger.
 
 _Im Alltag:_
 
-> „Beim Anlegen des Agenten soll ich einen Harness wählen. Nehme ich einfach den neuen?“
+> „Copilot Studio bietet mir eine neue Art an, Agenten zu bauen. Soll ich die für meinen Agenten zur Audit-Checkliste nehmen?“
 >
-> „Kommt drauf an. Soll er nur Fragen aus dem HR-Handbuch beantworten, nimm den Standard-Harness. Soll er Rechnungen prüfen und Dateien erzeugen, dann den GitHub Copilot Harness, aber rechne mit Credits.“
+> „Nein, nimm den Standard-Harness. Öffne ‚Other ways to build‘ und wähl den Standard-Agenten. Dann hast du Topics und Trigger, und das Testen kostet keine Credits.“
 
 ### Topics
 
-Ein Topic (in der deutschen Oberfläche „Thema“) ist ein vorgezeichneter Gesprächsabschnitt in [Copilot Studio](#copilot-studio). Du legst damit fest, was der [Agent](README.de.md#agent) in einer bestimmten Situation Schritt für Schritt sagt, fragt und tut.
+Ein Topic ist ein vorgezeichneter Weg durch einen Teil der Unterhaltung in [Copilot Studio](#copilot-studio). Du legst damit Schritt für Schritt fest, was der [Agent](README.de.md#agent) in einer bestimmten Situation sagt, fragt und tut. In der deutschen Oberfläche heißt es „Thema“.
 
-Ein Topic baust du auf der Authoring-Leinwand (authoring canvas) aus Knoten (nodes). Es gibt Knoten für eine Nachricht, eine Frage mit Antwortoptionen, eine Bedingung, das Setzen einer Variablen, den Aufruf eines [Tools](#tools) und für den Wechsel in ein anderes Topic. Verbunden ergeben sie einen Ablauf, ähnlich einem Flussdiagramm. Ein Topic „Urlaubsantrag“ fragt zum Beispiel nach Zeitraum und Vertretung, prüft, ob der Zeitraum plausibel ist, und legt dann über ein Tool den Antrag im HR-System an.
+Ein Topic baust du auf der Authoring-Leinwand (authoring canvas) aus Knoten (nodes). Es gibt Knoten für eine Nachricht, eine Frage, eine Adaptive Card, eine Bedingung, das Setzen einer Variablen, den Aufruf eines [Tools](#tools), den Wechsel in ein anderes Topic und unter „Advanced“ für [Generative Answers](#generative-answers). Verbunden ergeben sie ein Flussdiagramm. Ein Topic „Abweichung melden“ fragt zum Beispiel nach Standort, Normabschnitt und Schweregrad und legt dann über ein Tool den Eintrag an.
 
-Jedes Topic beginnt mit einem [Trigger](#trigger). Er bestimmt, wann das Topic startet: durch bestimmte Phrasen der Nutzerin, durch die Entscheidung des Agenten bei [Generative Orchestration](#generative-orchestration) oder durch ein Ereignis in der Unterhaltung. Topics können Eingaben annehmen und Ergebnisse zurückgeben. Bei generativer Orchestrierung füllt der Agent fehlende Eingaben aus dem Gesprächsverlauf oder fragt nach.
+Jedes Topic beginnt mit einem Knoten für den [Trigger](#trigger), der bestimmt, wann es startet. Bei [Generative Orchestration](#generative-orchestration) wählt der Agent das Topic nach Name und Beschreibung. Bei klassischer Orchestrierung startet es, wenn eine Nachricht den hinterlegten Trigger Phrases ähnelt. Topics können Eingaben annehmen und Ergebnisse zurückgeben. Bei generativer Orchestrierung füllt der Agent fehlende Eingaben aus dem Gespräch oder fragt nach.
 
-Copilot Studio unterscheidet zwei Arten. Custom Topics legst du selbst an. System Topics bringt jeder Agent mit, etwa „Conversation Start“ für die Begrüßung, „Fallback“, wenn nichts passt, „Escalate“ für die Übergabe an einen Menschen oder „End of Conversation“ für den Abschluss. System Topics kannst du anpassen und abschalten, aber nicht löschen.
+Es gibt zwei Arten. Custom Topics legst du selbst an, leer oder über „Add a topic“ und „Add from description with Copilot“. Dabei beschreibst du den Ablauf, und Copilot baut die Knoten. System Topics bringt jeder Agent mit: „Conversation Start“ für die Begrüßung, „Fallback“, wenn nichts passt, „Escalate“ für die Übergabe an einen Menschen und weitere. System Topics kannst du anpassen und abschalten, aber nicht löschen. Zwei Änderungen lohnen sich früh: Schreib in Conversation Start, für wen der Agent da ist, und ersetze den Standardsatz im Fallback durch einen Ansprechpartner.
 
-Im Alltag brauchst du Topics vor allem dort, wo der Ablauf verbindlich sein muss: Pflichtfragen in fester Reihenfolge, eine Prüfung vor einer Buchung, eine Übergabe an den Support. Für reine Wissensfragen reichen meist [Knowledge](#knowledge) und [Generative Answers](#generative-answers), ohne dass du je ein Topic anfassen musst. Wer alles in Topics gießt, baut den starren Chatbot von früher nach.
+Ein Topic brauchst du, wenn eine Antwort Wort für Wort gleich sein muss, wenn ein Thema gesperrt werden soll oder wenn Angaben in fester Reihenfolge abgefragt werden müssen. Für einfache Fragen zu Dokumenten reichen [Knowledge](#knowledge) und gute [Instructions](#instructions).
 
-Ein paar Stolperfallen: Topic-Namen dürfen keine Punkte enthalten, sonst gibt es Probleme beim Export in Solutions. Zwei Topics mit sehr ähnlichen Triggern führen dazu, dass der Agent nachfragt, welches gemeint ist. Im Code-Editor siehst du jedes Topic als YAML, was sich zum Kopieren zwischen Agenten eignet. Seit Juni 2026 gehören Topics zum Standard [Harness](README.de.md#harness) von Copilot Studio; der neuere GitHub Copilot Harness arbeitet ohne sie.
+Ein paar Stolperfallen: Vermeide Punkte in Topic-Namen, sonst lässt sich eine Solution mit diesem Topic nicht exportieren. Bei klassischer Orchestrierung fragt der Agent bei zwei Topics mit ähnlichen Trigger Phrases nach, welches gemeint ist. Bei generativer Orchestrierung wählt er eines aus, und überlappende Beschreibungen machen diese Wahl unvorhersehbar. Topics gehören zum Standard-[Harness](#harness-in-copilot-studio). Der neuere Microsoft Copilot Harness arbeitet Stand Dezember 2026 ohne sie.
 
-_Typischer Irrtum:_ Viele denken, ein Copilot-Studio-Agent besteht aus Topics. Mit generativer Orchestrierung sind Topics nur ein Baustein neben [Instructions](#instructions), Knowledge und Tools und oft gar nicht nötig.
+_Typischer Irrtum:_ Ein Copilot-Studio-Agent besteht nicht aus Topics. Bei generativer Orchestrierung sind Topics ein Baustein neben Instructions, Knowledge und Tools, und vielen Agenten reichen die System Topics.
 
 _Im Alltag:_
 
 > „Unser Agent soll bei Störungsmeldungen immer erst nach Standort, Gerät und Dringlichkeit fragen. Reicht dafür eine Anweisung?“
 >
-> „Dafür würde ich ein Topic bauen. Drei Frageknoten in fester Reihenfolge, dann ein Tool, das das Ticket anlegt. So fragt er garantiert alles ab.“
+> „Dafür würde ich ein Topic bauen. Drei Frageknoten in fester Reihenfolge, dann ein Tool, das das Ticket anlegt. So fragt er jedes Mal alles ab.“
 
 ### Trigger
 
-Ein Trigger (deutsch: Auslöser) legt in [Copilot Studio](#copilot-studio) fest, wann ein [Topic](#topics) startet. Jedes Topic beginnt mit genau einem Trigger-Knoten. Ohne passenden Trigger bleibt das Topic unbenutzt, egal wie gut der Ablauf dahinter gebaut ist.
+Ein Trigger (deutsch: Auslöser) ist das, was in [Copilot Studio](#copilot-studio) etwas startet. Das Wort steht für zwei verschiedene Dinge, und die Verwechslung sorgt für die meiste Verwirrung. Ein Topic-Trigger startet ein [Topic](#topics) innerhalb einer laufenden Unterhaltung. Ein [Event Trigger](#event-trigger) startet den ganzen Agenten von außen, ohne dass jemand chattet, etwa wenn eine E-Mail eintrifft, eine Datei angelegt wird oder ein Zeitplan auslöst. Der Abschnitt „Triggers“ auf der Overview-Seite eines Agenten mit der Schaltfläche „Add trigger“ meint Event Trigger. Sie setzen generative Orchestrierung voraus, laufen mit den Zugangsdaten des Makers, und ihre Läufe zählen für die [Copilot Credits](#copilot-credits). Dazu gibt es einen eigenen Eintrag. Hier geht es um Topic-Trigger.
 
-Die beiden wichtigsten Trigger-Arten hängen von der Orchestrierung ab. Bei klassischer Orchestrierung heißt der Trigger „User says a phrase“. Du hinterlegst Trigger Phrases (Triggerausdrücke), also fünf bis zehn Beispielsätze wie „Ich möchte Urlaub beantragen“ oder „Urlaub eintragen“. Schreibt jemand etwas Ähnliches, erkennt die Sprachverarbeitung das Topic. Bei [Generative Orchestration](#generative-orchestration) heißt der Trigger „The agent chooses“. Statt Beispielsätzen schreibst du eine Beschreibung, was das Topic kann, und das [Sprachmodell](README.de.md#sprachmodell) entscheidet anhand von Beschreibung und Gesprächskontext, ob es das Topic aufruft. Beim Umschalten erzeugt Copilot Studio aus deinen Trigger Phrases automatisch eine erste Beschreibung.
+Jedes Topic beginnt mit genau einem Trigger-Knoten. Welche Art du siehst, hängt von der Orchestrierung ab. Bei [Generative Orchestration](#generative-orchestration), der Voreinstellung für neue Agenten, heißt der Trigger „The agent chooses“. Du beschreibst, wofür das Topic da ist, und das [Sprachmodell](README.de.md#sprachmodell) entscheidet anhand von Name, Beschreibung und Gespräch, ob es das Topic startet. Bei klassischer Orchestrierung heißt der Trigger „User says a phrase“. Du hinterlegst Trigger Phrases, also fünf bis zehn kurze Beispiele wie „Mangel melden“ oder „Reklamation erfassen“. Schreibt jemand etwas Ähnliches, erkennt die Sprachverarbeitung das Topic. Schaltest du einen Agenten von klassisch auf generativ um, entwirft Copilot Studio aus deinen Phrasen eine Beschreibung.
 
-Daneben gibt es Trigger für Ereignisse innerhalb der Unterhaltung: eine Nachricht geht ein, der Nutzer ist eine Weile inaktiv, ein anderes Topic leitet weiter, ein Plan der generativen Orchestrierung ist abgeschlossen oder eine KI-Antwort steht kurz vor dem Versand. Mit den letzten beiden kannst du Antworten des Agenten abfangen und prüfen, bevor sie rausgehen. [Child Agents](#child-agents-und-connected-agents) nutzen dieselben Trigger-Arten, ergänzt um Bedingung und Priorität.
+Daneben gibt es Trigger für das, was im Gespräch passiert: Eine Nachricht geht ein, der Nutzer ist eine Weile inaktiv, ein anderes Topic leitet hierher weiter, ein Plan ist abgeschlossen oder eine KI-Antwort steht kurz vor dem Versand. Die letzten beiden gibt es nur bei generativer Orchestrierung. Mit ihnen kannst du eine Antwort prüfen oder ersetzen, bevor sie rausgeht. In den Eigenschaften des Triggers kannst du eine Bedingung ergänzen, etwa „nur in Teams“, und eine Priorität für den Fall, dass mehrere Trigger gleichzeitig auslösen.
 
-Wichtig ist die Abgrenzung zum [Event Trigger](#event-trigger). Ein Topic-Trigger wirkt innerhalb einer laufenden Unterhaltung. Ein Event Trigger startet den ganzen Agenten von außen, ohne dass jemand chattet, etwa bei einer neuen E-Mail oder nach Zeitplan. Das ist die Grundlage autonomer Agenten und ein eigener Eintrag.
+Typische Stolperfallen: Bei klassischer Orchestrierung führen Phrasen, die sich zwischen zwei Topics überschneiden, zur Rückfrage „Multiple Topics Matched“. Bei generativer Orchestrierung sollte die Beschreibung sagen, was das Topic tut und wofür es nicht gedacht ist, sonst greift der Agent es bei unpassenden Anfragen auf. Und der Agent kann nur wählen, was er unterscheiden kann: Ein Topic namens „Topic 3“ ohne Beschreibung hat kaum eine Chance.
 
-Typische Stolperfallen: Trigger Phrases, die sich zwischen zwei Topics überschneiden, führen zur Rückfrage „Multiple Topics Matched“. Beschreibungen für „The agent chooses“ sollten sagen, was das Topic tut und wofür es nicht gedacht ist, sonst greift der Agent es bei unpassenden Anfragen auf. Und der Inaktivitäts-Trigger feuert im [Test Panel](#test-panel-und-activity-map) nicht zuverlässig; solche Fälle testest du besser im echten Kanal.
-
-_Typischer Irrtum:_ Trigger Phrases sind keine Schlüsselwörter, die exakt vorkommen müssen. Sie sind Beispiele, aus denen das System die Absicht lernt. Zehn unterschiedliche Formulierungen helfen mehr als zwanzig fast gleiche.
+_Typischer Irrtum:_ Trigger Phrases sind keine Schlüsselwörter, die wörtlich vorkommen müssen. Sie sind Beispiele, an denen das System die Absicht erkennt. Bei generativer Orchestrierung spielen sie gar keine Rolle, dort zählt die Beschreibung.
 
 _Im Alltag:_
 
@@ -473,135 +550,131 @@ _Im Alltag:_
 
 ### Tools
 
-Tools sind in [Copilot Studio](#copilot-studio) die Bausteine, mit denen ein [Agent](README.de.md#agent) über das Antworten hinaus etwas tut: Daten abfragen, einen Datensatz anlegen, eine E-Mail schicken, einen Ablauf starten. Das allgemeine Prinzip dahinter beschreibt der Eintrag [Tool Use](README.de.md#tool-use). Hier geht es darum, wie es in Copilot Studio konkret aussieht.
+Tools sind in [Copilot Studio](#copilot-studio) die Bausteine, mit denen ein [Agent](README.de.md#agent) über das Antworten hinaus etwas tut: Daten abfragen, einen Datensatz anlegen, eine E-Mail schicken, einen Ablauf starten. Das allgemeine Prinzip beschreibt der Eintrag [Tool Use](README.de.md#tool-use).
 
-Der Name hat sich mehrfach geändert. Anfangs hießen diese Bausteine Plugins, dann Actions (Aktionen), seit 2025 Tools. In Menüs steht heute „Tool hinzufügen“, der Knoten in einem [Topic](#topics) heißt aber teils noch Aktionsknoten. Ältere Anleitungen und Schulungsvideos verwenden die alten Namen, gemeint ist dasselbe.
+Auf der Seite Tools eines Agenten wählst du „Add a tool“. Stand Dezember 2026 nennt Microsoft sieben Arten: einen fertigen [Power Platform Connector](#power-platform-connectors) mit Aktionen wie „Send an email (V2)“, einen Custom Connector, einen [Agent Flow](#agent-flows) für mehrere Schritte in fester Reihenfolge, einen [Prompt](#prompt-tool) für eine wiederkehrende Textaufgabe, eine REST-API, einen MCP-Server (siehe [MCP in Copilot Studio](#mcp-in-copilot-studio)) und [Computer Use](#computer-use-in-copilot-studio). Im selben Dialog wählst du ein vorhandenes Tool aus oder legst ein neues an.
 
-Ein Tool kann verschiedene Dinge sein: ein [Power Platform Connector](#power-platform-connectors) zu Outlook, SharePoint, Dataverse, SAP oder ServiceNow, ein [Agent Flow](#agent-flows) für mehrstufige Automatisierung, ein [Prompt Tool](#prompt-tool), das einen eigenen Modellaufruf kapselt, eine REST-API, ein MCP-Server (siehe [MCP in Copilot Studio](#mcp-in-copilot-studio)) oder [Computer Use](#computer-use-in-copilot-studio). Jedes Tool hat einen Namen, eine Beschreibung, Eingaben und ein Verhalten nach dem Aufruf.
+Jedes Tool hat eine Konfigurationsseite. Unter Details vergibst du Name und Beschreibung. Die Beschreibung ist wichtig: Bei [Generative Orchestration](#generative-orchestration) entscheidet der Agent anhand von Name, Beschreibung und Gespräch, ob er das Tool aufruft. „Hilft bei Bestellungen“ führt zu falschen Aufrufen. Besser: „Legt eine Bestellanforderung an. Nicht für Statusabfragen.“ Mit „Allow agent to decide dynamically when to use the tool“ darf der Agent das Tool selbst wählen. Ohne diese Option ruft es nur ein [Topic](#topics) auf. „Ask the end user before running“ holt vorher eine Bestätigung ein und ist standardmäßig aus. Schalte es für alles ein, was etwas versendet oder ändert. Das ist deine [Freigabe](README.de.md#freigabe). Unter Authentication legst du fest, ob das Tool mit den Zugangsdaten der Nutzerin läuft, das ist die Voreinstellung, oder mit deinen eigenen als Maker.
 
-Die Beschreibung ist wichtiger, als sie aussieht. Bei [Generative Orchestration](#generative-orchestration) entscheidet der Agent anhand von Beschreibung und Gesprächskontext, ob und wann er ein Tool nutzt. Eine vage Beschreibung wie „Hilft bei Bestellungen“ führt zu falschen Aufrufen. Besser: „Legt eine Bestellanforderung im Einkaufssystem an. Nicht für Statusabfragen.“ Bei klassischer Orchestrierung ruft nur ein Topic ein Tool explizit auf.
+Eingaben füllt das Modell standardmäßig aus dem Gespräch, und der Agent fragt nach, was fehlt. Unter Completion legst du fest, was danach passiert: Der Agent verwendet das Ergebnis in seiner eigenen Antwort, schreibt eine Antwort mit generativer KI oder sendet einen festen Text oder eine Adaptive Card.
 
-In den Einstellungen eines Tools legst du fest, ob der Agent es selbst wählen darf, ob er den Nutzer vorher um [Freigabe](README.de.md#freigabe) fragen soll, ob Eingaben vom Modell gefüllt oder fest vorgegeben werden, und ob das Tool mit den Rechten der Nutzerin oder des Erstellers läuft. Außerdem, was nach dem Aufruf passiert: nichts antworten, eine KI-formulierte Antwort schreiben oder eine feste Nachricht beziehungsweise Adaptive Card ausgeben.
+Grenzen: Ein Agent darf bis zu 128 Tools haben, Microsoft empfiehlt aber 25 bis 30, weil die Auswahl mit mehr Tools ungenauer wird. Tools, die eine Datenrichtlinie blockiert, erscheinen als nicht verfügbar, und ein Info-Symbol nennt die Richtlinie.
 
-Grenzen: Ein Agent darf bis zu 128 Tools haben, Microsoft empfiehlt deutlich weniger, etwa 25 bis 30, weil die Auswahl sonst ungenau wird. Tools, die eine DLP-Richtlinie blockiert, erscheinen ausgegraut. Im GitHub Copilot [Harness](README.de.md#harness) findest du Tools im Build-Tab, mit Work IQ als vorinstalliertem Standard-Tool.
+Ältere Unterlagen nennen Tools „Actions“ oder „Plugins“. Stand Dezember 2026 meint Microsoft mit „Plugin“ etwas anderes: ein Paket aus Skills, Tools und Agenten, das Admins in Microsoft Copilot bereitstellen.
 
-_Typischer Irrtum:_ Ein Tool ist kein Zugriff auf alles in einem System. Es ist eine konkrete Fähigkeit, etwa „E-Mail senden“, mit genau den Rechten, die die hinterlegte Verbindung hat.
+_Typischer Irrtum:_ Ein Tool ist kein Zugriff auf alles in einem System. Es ist eine konkrete Fähigkeit, etwa „E-Mail senden“, mit genau den Rechten der hinterlegten Verbindung.
 
 _Im Alltag:_
 
-> „Ich habe den SharePoint-Connector als Tool hinzugefügt, aber der Agent legt keine Dateien ab.“
+> „Ich habe ‚Send an email‘ als Tool hinzugefügt, aber der Agent nutzt es nie.“
 >
-> „Schau auf die Beschreibung und auf die Verbindung. Steht da, dass das Tool Dateien speichert? Und läuft es mit deinen Rechten oder denen des Nutzers?“
+> „Benenn es nach dem, was es tut, zum Beispiel ‚Entwurf an Lead-Auditor senden‘, und beschreib, wann es dran ist. Der Agent wählt nach Name und Beschreibung. Und schalte die Bestätigung vor dem Senden ein.“
 
 ### Power Platform Connectors
 
-Power Platform Connectors sind vorgefertigte Verbindungen zu Diensten wie Outlook, SharePoint, Dataverse, Salesforce, SAP oder ServiceNow. Sie gehören zur Microsoft Power Platform und sind dieselben Connectors, die auch Power Automate und Power Apps nutzen. In [Copilot Studio](#copilot-studio) bindest du sie als [Tools](#tools) ein, damit dein [Agent](README.de.md#agent) Daten lesen oder Aktionen auslösen kann. Was ein Connector grundsätzlich ist, erklärt der Eintrag [Connector](README.de.md#connector).
+Power Platform Connectors sind vorgefertigte Verbindungen zu Diensten wie Outlook, Teams, SharePoint, Dataverse, SAP oder ServiceNow. Sie gehören zur Microsoft Power Platform und sind dieselben Connectors, die auch [Power Automate](#power-automate) und Power Apps nutzen. In [Copilot Studio](#copilot-studio) bindest du ihre Aktionen als [Tools](#tools) ein, damit dein [Agent](README.de.md#agent) Daten lesen oder etwas tun kann. Sie liefern auch die Ereignisse für einen [Event Trigger](#event-trigger). Siehe auch [Connector](README.de.md#connector).
 
-Es gibt drei Klassen. Standard-Connectors decken die Microsoft-365-Welt ab, etwa Outlook, Teams, SharePoint und OneDrive. Premium-Connectors verbinden mit Geschäftssystemen außerhalb, zum Beispiel SQL-Datenbanken, Salesforce, SAP oder Dynamics 365. Sie setzen eine passende Lizenz voraus; die eigenständige Copilot-Studio-Lizenz schließt Premium-Connectors ein. Custom Connectors (benutzerdefinierte Connectors) baut eure IT selbst für eine interne API, die kein fertiger Connector abdeckt. Damit Agent-Bauer sie nutzen können, müssen sie in der Organisation freigegeben sein.
+Es gibt weit über tausend Connectors in drei Klassen. Standard-Connectors decken die Microsoft-365-Welt ab und sind in jedem Copilot-Studio-Plan enthalten. Premium-Connectors verbinden mit Geschäftssystemen außerhalb, zum Beispiel SQL-Datenbanken, SAP oder Salesforce, und setzen eine passende Lizenz voraus. Custom Connectors baut eure IT selbst für ein internes System, das kein fertiger Connector abdeckt, etwa eine Labor- oder Zertifizierungsdatenbank. Bevor Maker einen nutzen können, muss er in der Organisation freigegeben sein.
 
-Jeder Connector braucht eine Verbindung, also Zugangsdaten. Du entscheidest pro Tool, ob sie mit den Rechten der Person läuft, die mit dem Agenten chattet, oder mit deinen eigenen als Ersteller. Der Unterschied ist groß: Mit Nutzerrechten sieht jeder nur, was er auch sonst sehen darf. Mit Ersteller-Rechten sehen alle Nutzer das, was du siehst. Mehr dazu im Eintrag [Authentication](#authentication).
+Jeder Connector braucht eine Verbindung, also Zugangsdaten. Standardmäßig läuft ein Tool mit den Zugangsdaten der Person, die mit dem Agenten chattet. So sieht jeder nur, was er auch sonst sehen darf. Du kannst ein Tool auf „Maker-provided credentials“ umstellen. Dann handeln alle Nutzer über dein Konto und sehen, was du siehst. Nimm das nur für reine Leseabfragen von Daten, die alle kennen dürfen. Mehr dazu unter [Authentication](#authentication).
 
-Seit einiger Zeit gibt es Connectors auch als Wissensquelle, Stand Oktober 2026 in der Vorschau: Salesforce, ServiceNow, Azure SQL, Snowflake, Confluence, SAP OData, Google Sheets und weitere. Dabei wird nichts indiziert, der Agent fragt das System zur Laufzeit mit dem Token der Nutzerin ab. Siehe [Knowledge](#knowledge).
+Einige Connectors gibt es auch als Wissensquelle, Stand Dezember 2026 in der Vorschau, darunter Salesforce, ServiceNow, Azure SQL, Snowflake, Confluence, SAP OData und Google Sheets. Indiziert werden nur Metadaten wie Tabellen- und Spaltennamen. Die Daten bleiben im System, und der Agent fragt sie zur Laufzeit mit der Anmeldung der Nutzerin ab. Siehe [Knowledge](#knowledge).
 
-Die wichtigste Abgrenzung: Power Platform Connectors sind nicht dasselbe wie [Copilot Connectors](#copilot-connectors), die früher Graph Connectors hießen. Copilot Connectors bringen externe Inhalte in den [Microsoft Graph](#microsoft-graph), damit Microsoft Copilot sie als Wissen durchsuchen kann. Power Platform Connectors lassen einen Agenten handeln. Beide heißen „Connector“, werden aber an anderer Stelle eingerichtet und anders verwaltet.
+Die wichtigste Abgrenzung: Power Platform Connectors sind nicht [Copilot Connectors](#copilot-connectors), die früher Microsoft Graph Connectors hießen. Copilot Connectors kopieren externe Inhalte in den Index von [Microsoft Graph](#microsoft-graph), damit Microsoft Copilot und Agenten sie durchsuchen können. Power Platform Connectors rufen ein System live auf, um zu lesen, zu schreiben oder etwas auszulösen. Beide heißen „Connector“, werden aber an verschiedenen Stellen eingerichtet.
 
-Für Admins sind Connectors ein zentraler Hebel. Über Data Policies (DLP) im Power Platform Admin Center stufen sie Connectors als Business, Non-Business oder Blocked ein. Ein blockierter Connector erscheint in Copilot Studio ausgegraut. Die Berechtigungen eines Agenten über Connectors tauchen außerdem in seiner Microsoft Entra Agent ID als API-Berechtigungen auf.
+Über Datenrichtlinien im Power Platform Admin Center stufen Admins Connectors als Business, Non-Business oder Blocked ein. Ein blockierter Connector erscheint in Copilot Studio als nicht verfügbar, und ein Info-Symbol nennt die Richtlinie. Siehe [DLP](#dlp).
 
-_Typischer Irrtum:_ „Wir haben den Salesforce-Connector“ heißt nicht, dass der Agent Salesforce-Wissen hat. Als Tool kann er dort gezielt suchen und schreiben; als Wissensquelle musst du ihn gesondert anbinden.
+_Typischer Irrtum:_ „Wir haben den ServiceNow-Connector“ heißt nicht, dass der Agent weiß, was in ServiceNow steht. Als Tool schlägt er dort auf Anfrage etwas nach oder schreibt etwas. Als Wissensquelle musst du ihn gesondert hinzufügen.
 
 _Im Alltag:_
 
 > „Kann ich den Agenten einfach an unser Ticketsystem hängen?“
 >
-> „Wenn es einen fertigen Connector gibt, ja. Bei ServiceNow ist das zum Beispiel ein Premium-Connector. Gibt es keinen, muss die IT einen Custom Connector bauen und freigeben.“
+> „Wenn es einen fertigen Connector gibt, ja. Bei ServiceNow ist das ein Premium-Connector, klär also zuerst die Lizenz. Gibt es keinen, muss die IT einen Custom Connector bauen und freigeben.“
 
 ### Knowledge
 
-Knowledge (in der deutschen Oberfläche „Wissen“) ist der Bereich in [Copilot Studio](#copilot-studio), in dem du festlegst, woraus dein [Agent](README.de.md#agent) seine Antworten holt. Die einzelnen Quellen heißen Wissensquellen (knowledge sources). Technisch ist das [Grounding](README.de.md#grounding): Der Agent sucht in den Quellen und formuliert aus den Treffern eine Antwort mit Quellenangaben, statt aus dem Trainingswissen des Modells zu antworten. Das Verfahren dahinter ist [RAG](README.de.md#rag).
+Knowledge (in der deutschen Oberfläche „Wissen“) ist der Bereich in [Copilot Studio](#copilot-studio), in dem du festlegst, woraus dein [Agent](README.de.md#agent) seine Antworten holt. Technisch ist das [Grounding](README.de.md#grounding): Der Agent durchsucht die Quellen, wählt die besten Textstellen aus und schreibt daraus eine Antwort mit Quellenangaben. Das Verfahren dahinter ist [RAG](README.de.md#rag). Es eignet sich gut für „Was sagt die Verfahrensanweisung dazu“ und weniger gut, um zwei lange Dokumente zu vergleichen.
 
-Als Wissensquellen kannst du anbinden: öffentliche Websites (durchsucht per Bing, auf deine Domains begrenzt), hochgeladene Dateien, SharePoint-Seiten und OneDrive-Ordner, Dataverse-Tabellen, Unternehmensdaten über [Copilot Connectors](#copilot-connectors) im [Microsoft Graph](#microsoft-graph), Azure AI Search sowie in der Vorschau Geschäftssysteme über [Power Platform Connectors](#power-platform-connectors). Welche Quellen es gibt, hängt vom [Harness](README.de.md#harness) ab.
+Über „Add knowledge“ kannst du im Standard-[Harness](#harness-in-copilot-studio) anbinden: hochgeladene Dateien, SharePoint-Sites, Dateien und Ordner, OneDrive, öffentliche Websites, Dataverse-Tabellen, Azure AI Search, Unternehmensdaten über [Copilot Connectors](#copilot-connectors) und in der Vorschau Geschäftssysteme über [Power Platform Connectors](#power-platform-connectors). Jede Quelle bekommt einen Namen und eine Beschreibung. Bei [Generative Orchestration](#generative-orchestration) entscheidet die Beschreibung, wann der Agent dort sucht. „Audit-Checkliste: unsere Fragen je Normabschnitt“ ist deshalb besser als „Checkliste“.
 
-Rechte bleiben erhalten. Bei SharePoint, Dataverse und Connectors muss sich die Nutzerin anmelden, und der Agent antwortet nur aus Inhalten, die sie selbst öffnen dürfte. Hochgeladene Dateien dagegen liegen beim Agenten und sind für alle sichtbar, die ihn nutzen dürfen. Das ist der häufigste Grund für ungewollte Weitergabe: Jemand lädt ein internes Dokument hoch und teilt den Agenten mit der ganzen Firma.
+Grenzen, Stand Dezember 2026: Eine hochgeladene Datei darf bis zu 512 MB groß sein, ein Agent kann bis zu 500 Dateien halten. Dateien mit [Sensitivity Label](#sensitivity-labels) oder Kennwortschutz werden nicht unterstützt. Aus SharePoint oder OneDrive hinzugefügt, können sie den Status „Ready“ zeigen und trotzdem keine Antworten liefern. Eine öffentliche Website muss von Bing indiziert sein, und ihre URL darf höchstens zwei Ebenen tief sein. Auf einer SharePoint-Site werden nur Dateien unter 7 MB genutzt, solange es im Mandanten keine Microsoft-365-Copilot-Lizenz gibt.
 
-Ein paar Einstellungen entscheiden über die Qualität. „Allow ungrounded responses“ erlaubt dem Agenten, ohne Treffer in den Quellen aus dem allgemeinen Modellwissen zu antworten. Für einen HR-Agenten, der nur aus dem Handbuch antworten soll, schaltest du das aus. „Web search“ ergänzt eine Bing-Suche. „Tenant graph grounding with semantic search“ nutzt den [Semantischen Index](#semantischer-index) von Microsoft Copilot, setzt die Anmeldung mit Microsoft voraus und kostet für Nutzer ohne Copilot-Lizenz Copilot Credits. Dazu kommt eine Inhaltsmoderation in mehreren Stufen, die bei strenger Einstellung öfter „keine Antwort gefunden“ liefert.
+Die Rechte unterscheiden sich je Quelle. Bei SharePoint, OneDrive, Dataverse und Connectors meldet sich die Nutzerin an, und der Agent antwortet nur aus Inhalten, die sie selbst öffnen darf. Hochgeladene Dateien werden zum Agenten kopiert und antworten allen, die ihn nutzen dürfen. Das ist der häufigste Grund für ungewollte Weitergabe. Klär mit der IT, bevor du etwas Vertrauliches hochlädst.
 
-Limits bei generativer Orchestrierung, Stand Oktober 2026: je 25 Websites und SharePoint-Adressen, Dataverse und Connectors unbegrenzt. Ab 25 Quellen filtert ein Modell vor, welche durchsucht werden. Viele Quellen machen Antworten nicht besser; veraltete Dokumente neben aktuellen führen zu Widersprüchen. Nimm lieber wenige, gepflegte Quellen und benenne eine Person, die sie aktuell hält.
+Zwei Einstellungen unter Settings, Generative AI entscheiden viel. Ist „Allow ungrounded responses“ aus, blockiert der Agent jede Antwort, für die er weder eine Wissensquelle noch ein Tool genutzt hat, und das Fallback-Topic antwortet stattdessen. Das kann auch eine harmlose Folgefrage treffen. „Use information from the web“, auf der Overview-Seite als „Web Search“ zu sehen, durchsucht über Bing alle öffentlichen Websites. Schalte es aus, wenn der Agent nicht im offenen Web recherchieren soll. Beide Einstellungen setzen generative Orchestrierung voraus. Bei klassischer Orchestrierung greift Wissen nur als Rückfallebene über [Generative Answers](#generative-answers), wenn kein [Topic](#topics) passt.
 
-Bei klassischer Orchestrierung greifen Wissensquellen nur, wenn kein [Topic](#topics) passt, über [Generative Answers](#generative-answers). Bei generativer Orchestrierung durchsucht der Agent das Wissen direkt als eingebautes Werkzeug.
-
-_Typischer Irrtum:_ Wissen wird nicht ins Modell „eingelernt“. Der Agent liest zur Laufzeit in den Quellen nach. Änderst du das Dokument, ändert sich die Antwort, ohne dass du den Agenten neu bauen musst.
+_Typischer Irrtum:_ Wissen wird nicht ins Modell „eingelernt“. Der Agent schlägt zur Laufzeit nach. Änderst du ein SharePoint-Dokument, ändert sich die Antwort. Eine hochgeladene Datei lädst du neu hoch.
 
 _Im Alltag:_
 
 > „Der Agent erfindet Fristen, die so nicht in unserer Reiserichtlinie stehen.“
 >
-> „Prüf, ob ‚Allow ungrounded responses‘ an ist. Schalt es aus, dann sagt er bei fehlenden Treffern, dass er nichts findet, statt aus dem Modellwissen zu raten.“
+> „Prüf, ob ‚Allow ungrounded responses‘ und ‚Web Search‘ an sind. Schalte beides aus. Dann antwortet er nur, wenn er in deinen Quellen etwas gefunden hat.“
 
 ### Generative Answers
 
-Generative Answers (generative Antworten) sind in [Copilot Studio](#copilot-studio) die Fähigkeit eines [Agenten](README.de.md#agent), eine Frage direkt aus seinen Wissensquellen zu beantworten, auch wenn niemand ein [Topic](#topics) dafür gebaut hat. Der Agent durchsucht die unter [Knowledge](#knowledge) angebundenen Quellen, fasst die Treffer zu einer Antwort zusammen und hängt Quellenangaben an.
+Generative Answers (generative Antworten) sind die Fähigkeit eines [Agenten](README.de.md#agent) in [Copilot Studio](#copilot-studio), eine Frage direkt aus seinen Wissensquellen zu beantworten, auch wenn niemand ein [Topic](#topics) dafür gebaut hat. Der Agent durchsucht die unter [Knowledge](#knowledge) angebundenen Quellen, fasst die Treffer zu einer Antwort zusammen und hängt Quellenangaben an. Stand Dezember 2026 verwendet Microsoft den Namen für die Fähigkeit, für einen Knoten in Topics und für eine Zeile in der Abrechnung.
 
-Früher hieß die Funktion Boost Conversations, später Conversational Boosting; in der deutschen Doku taucht auch „Konversationsoptimierung“ auf. Der Name steckt noch im System Topic „Conversational boosting“, das jeder Agent mitbringt. Dort sitzt ein Knoten „Create generative answers“, der bei klassischer Orchestrierung automatisch greift, wenn kein Topic passt. Erst wenn auch die Wissenssuche nichts findet, landet die Nutzerin im Fallback-Topic.
+Wie sie ins Spiel kommen, hängt von der Orchestrierung ab. Bei klassischer Orchestrierung sind generative Antworten die Rückfallebene. Jeder Agent hat ein System Topic namens „Conversational boosting“, benannt nach einem früheren Namen der Funktion. Darin sitzt ein Knoten „Create generative answers“, der läuft, wenn kein Topic zur Frage passt. Erst wenn auch die Suche nichts findet, landet die Nutzerin im Fallback-Topic. Bei [Generative Orchestration](#generative-orchestration), der Voreinstellung für neue Agenten, wird dieses System Topic nicht verwendet. Der Agent durchsucht das Wissen selbst, sobald er meint, dass eine Frage es braucht. Änderungen an „Conversational boosting“ wirken dann nicht.
 
-Du kannst den Knoten für generative Antworten auch gezielt in eigene Topics setzen. Dann bestimmst du, welche Quellen er durchsucht („Search only selected sources“), und kannst die Antwort in einer Variablen speichern, zum Beispiel um sie zu prüfen oder in einer Adaptive Card auszugeben. Ein Beispiel: Ein Topic „Produktfrage“ fragt erst die Produktnummer ab, schränkt die Suche dann auf das passende SharePoint-Verzeichnis ein und lässt generative Antworten den Rest erledigen. Neben den normalen Wissensquellen akzeptiert der Knoten auch Bing Custom Search, Azure OpenAI on your data oder eine Variable mit eigenem Text als Quelle.
+Du kannst den Knoten auch in eigene Topics setzen, unter „Advanced“ und dann „Generative answers“. Mit „Search only selected sources“ beschränkst du ihn auf die Quellen, die du anhakst. Ein Topic zu einer bestimmten Norm durchsucht dann zum Beispiel nur die freigegebene SharePoint-Bibliothek dazu. Liefern diese Quellen nichts, greift der Knoten nicht auf die übrigen Quellen des Agenten zurück. Du kannst die Antwort auch in einer Variablen speichern, statt sie zu senden, etwa um sie in einer Adaptive Card zu zeigen.
 
-Bei [Generative Orchestration](#generative-orchestration) spielt das System Topic „Conversational boosting“ keine Rolle. Der Orchestrator durchsucht das Wissen direkt als eingebautes Werkzeug, bevor er antwortet. Das Ergebnis sieht für Nutzer gleich aus: eine Antwort mit Zitaten. Der Unterschied liegt darin, wer entscheidet, wann gesucht wird.
+Die Qualität hängt an denselben Dingen wie beim [Grounding](README.de.md#grounding): gepflegte Quellen, [Instructions](#instructions), die Quellenangaben verlangen, und die Entscheidung, ob der Agent ohne Quelle antworten darf. In Teams zeigt eine Antwort höchstens 20 Zitate. Gibst du die Antwort über eine eigene Karte aus, musst du die Zitate selbst darstellen. Quellenangaben verringern [Halluzinationen](README.de.md#halluzination), schließen sie aber nicht aus. Was Folgen hat, prüft deshalb ein Mensch.
 
-Die Qualität hängt an denselben Dingen wie beim [Grounding](README.de.md#grounding) allgemein: gepflegte Quellen, klare [Instructions](#instructions) zum Zitieren und die Entscheidung, ob der Agent bei fehlenden Treffern aus dem Modellwissen antworten darf. In Teams zeigt der Agent höchstens 20 Zitate pro Antwort. Gibst du die Antwort über eine Adaptive Card aus, musst du die Zitate selbst darstellen.
+In der Abrechnung zählt im Standard-[Harness](#harness-in-copilot-studio) eine generative Antwort zwei [Copilot Credits](#copilot-credits), eine klassische, vorformulierte Antwort einen. In der Regel fällt nichts an für Nutzer mit Microsoft-365-Copilot-Lizenz, die den Agenten in Teams oder Copilot verwenden, und für Tests im Testbereich.
 
-Für die Abrechnung zählt jede generative Antwort im Standard [Harness](README.de.md#harness) mit zwei Copilot Credits. Für Nutzer mit Microsoft-365-Copilot-Lizenz fallen keine Credits an.
-
-_Typischer Irrtum:_ Generative Antworten sind kein freies Chatten mit dem Modell. Sie sind an die Quellen gebunden. Antwortet der Agent trotzdem zu allgemein, ist meist „Allow ungrounded responses“ aktiv.
+_Typischer Irrtum:_ Generative Antworten sind kein freies Chatten mit dem Modell. Sie sind an die Quellen gebunden. Antwortet der Agent trotzdem zu allgemein, ist meist „Allow ungrounded responses“ oder die Websuche aktiv.
 
 _Im Alltag:_
 
-> „Muss ich für jede Frage aus dem Mitarbeiterhandbuch ein eigenes Topic anlegen?“
+> „Muss ich für jede Frage zu unserem Auditverfahren ein eigenes Topic anlegen?“
 >
-> „Nein. Häng das Handbuch als Wissensquelle an, dann beantwortet der Agent die Fragen über generative Antworten. Topics brauchst du nur für feste Abläufe wie den Urlaubsantrag.“
+> „Nein. Füg das Verfahren als Wissensquelle hinzu, dann beantwortet der Agent diese Fragen mit generativen Antworten, samt Quellenangabe. Topics brauchst du nur für feste Abläufe.“
 
 ### Generative Orchestration
 
 Englisch: *Generative orchestration*
 
-Generative Orchestration ist der Modus in [Copilot Studio](#copilot-studio), in dem der Agent selbst entscheidet, wie er eine Anfrage beantwortet. Ein Sprachmodell liest die Nachricht, schaut sich die Beschreibungen aller [Topics](#topics), [Tools](#tools), Wissensquellen und verbundenen Agenten an und stellt daraus einen Plan zusammen. Fehlen Angaben, fragt der Agent nach. Am Ende formuliert er die Antwort aus den Ergebnissen. Beide Orchestrierungsarten gehören zum Standard [Harness](README.de.md#harness) von Copilot Studio.
+Generative Orchestration ist der Modus in [Copilot Studio](#copilot-studio), in dem der Agent selbst herausfindet, wie er eine Anfrage bearbeitet. Ein Sprachmodell, oft Orchestrator genannt, liest die Nachricht und schaut sich Namen und Beschreibungen aller [Topics](#topics), [Tools](#tools), Wissensquellen und weiteren Agenten an. Es wählt eines oder mehrere aus, ruft sie nacheinander auf, fragt nach fehlenden Angaben und formuliert aus den Ergebnissen die Antwort. Stand Dezember 2026 verwendet Microsoft beide Namen, generative und klassische Orchestrierung. Beide gehören zum Standard-[Harness](#harness-in-copilot-studio). Der neuere Microsoft Copilot Harness nutzt immer seine eigene Orchestrierung und lässt keine Wahl.
 
-Das Gegenstück heißt Classic Orchestration (klassische Orchestrierung). Dort vergleicht Copilot Studio deine Nachricht mit den Trigger Phrases der Topics und startet genau das eine Topic, das am besten passt. Tools laufen nur, wenn ein Topic sie ausdrücklich aufruft. Wissen kommt erst zum Zug, wenn kein Topic greift. Dieser Modus ist vorhersehbar, aber starr: Was kein Topic abdeckt, kann der Agent nicht.
+Das Gegenstück ist die klassische Orchestrierung (classic orchestration). Dort startet der Agent das eine Topic, dessen Trigger Phrases am besten zur Nachricht passen. Tools laufen nur, wenn ein Topic sie aufruft. [Knowledge](#knowledge) kommt nur als Rückfallebene zum Zug, wenn kein Topic passt. Das ist vorhersehbar, aber starr: Was kein Topic abdeckt, kann der Agent nicht.
 
-Mit generativer Orchestration ändert sich die Arbeit beim Bauen. Statt Trigger Phrases zu sammeln, schreibst du gute Beschreibungen: Wofür ist dieses Topic da, was kann dieses Tool, was steht in dieser Wissensquelle. Danach richtet sich der Planer. Dazu kommen die [Instructions](#instructions), die Ton, Grenzen und Vorgehen vorgeben. Eine schwammige Beschreibung führt dazu, dass der Agent ein Tool zur falschen Zeit oder gar nicht nutzt. Beim Umschalten von klassisch auf generativ erzeugt Copilot Studio erste Beschreibungen aus den vorhandenen Trigger Phrases, die du dann nachschärfst.
+Statt Trigger Phrases zu sammeln, schreibst du gute Namen und Beschreibungen: Wofür ist dieses Topic da, was tut dieses Tool, was steht in dieser Quelle. Danach wählt der Agent aus, nicht nach deinen [Instructions](#instructions), die Rolle, Ton, Grenzen und Vorgehen vorgeben. Ignoriert der Agent ein Tool, verbessere deshalb zuerst Name und Beschreibung. „Create IT ticket: verwenden, wenn jemand ein technisches Problem meldet“ wird gewählt, „Flow1“ nicht. Die [Activity Map](#test-panel-und-activity-map) zeigt bei jedem Test, welche Bausteine der Agent gewählt hat.
 
-Für neue Agenten ist generative Orchestration die Voreinstellung. Viele neuere Funktionen setzen sie voraus, zum Beispiel [Event Trigger](#event-trigger), [MCP in Copilot Studio](#mcp-in-copilot-studio), Computer Use, Websuche, Deep Reasoning und verbundene Agenten. Administratoren können den Modus pro Umgebung abschalten. Wer einen älteren Agenten mit vielen Topics betreibt, sollte vor dem Umschalten testen, weil sich das Verhalten spürbar ändert.
+Neue Agenten nutzen standardmäßig generative Orchestrierung. Umschalten kannst du unter Settings, Generative AI, Orchestration. Admins können den Modus für eine Umgebung abschalten. Viele Funktionen setzen ihn voraus: [Event Trigger](#event-trigger), die Websuche, die Einstellung „Allow ungrounded responses“ und weitere Agenten als Helfer. Stellst du einen älteren Agenten mit vielen Topics um, entwirft Copilot Studio Beschreibungen aus den Trigger Phrases. Teste, bevor du veröffentlichst.
 
-Einige Grenzen gibt es, Stand Oktober 2026: Eigene Entities funktionieren nicht als Eingaben für Tools und Topics, mehrdeutige Anfragen werden nicht automatisch nachgefragt, und der Agent berücksichtigt nur einen begrenzten Teil des Gesprächsverlaufs. In der Abrechnung zählt ein Werkzeugaufruf aus dem Planer als Agent Action und kostet mehr Copilot Credits als eine klassische Antwort.
+Bekannte Grenzen, Stand Dezember 2026: Eigene Entities funktionieren nicht als Eingaben für Tools und Topics. Passen zwei Topics, fragt der Agent nicht nach, welches gemeint ist, sondern wählt eines. Und er sieht nur einen begrenzten Teil des Gesprächsverlaufs. In der Abrechnung zählen Schritte auf der Activity Map wie Tool-Aufrufe und Topic-Wechsel als Agent Actions und kosten mehr Copilot Credits als eine klassische Antwort.
 
-_Typischer Irrtum:_ Generative Orchestration macht Topics nicht überflüssig. Für feste Abläufe wie eine Schadensmeldung mit Pflichtfeldern bleibt ein Topic das richtige Mittel, der Planer entscheidet nur, wann es startet.
+_Typischer Irrtum:_ Generative Orchestrierung macht Topics nicht überflüssig. Für feste Abläufe mit Pflichtfragen bleibt ein Topic das richtige Mittel. Der Agent entscheidet nur, wann es startet.
 
 _Im Alltag:_
 
-> „Unser Agent hat auf die Frage nach dem Urlaubsantrag plötzlich das Reisekosten-Topic gestartet. Woran liegt das?“
+> „Unser Agent hat auf die Frage nach dem Urlaubsantrag das Reisekosten-Topic gestartet. Woran liegt das?“
 >
-> „Schau dir die Beschreibungen der beiden Topics an. Bei generativer Orchestration wählt der Agent danach aus, nicht mehr nach Trigger Phrases. Wenn beide nur ‚Anträge‘ erwähnen, verwechselt er sie.“
+> „Schau dir die Beschreibungen der beiden Topics an. Bei generativer Orchestrierung wählt der Agent nach der Beschreibung, nicht nach Trigger Phrases. Wenn beide nur ‚Anträge‘ erwähnen, verwechselt er sie.“
 
 ### Instructions
 
 Englisch: *Instructions*
 
-Instructions (Anweisungen) sind der Text, mit dem du einem Agenten in [Copilot Studio](#copilot-studio) sagst, wer er ist, was er tun soll und was nicht. Technisch ist das der [Systemprompt](README.de.md#systemprompt) des Agenten: Er wird dem Sprachmodell bei jeder Anfrage unsichtbar vorangestellt. Du findest das Feld auf der Übersichtsseite des Agenten.
+Instructions (Anweisungen) sind der Text, mit dem du einem Agenten in [Copilot Studio](#copilot-studio) sagst, wer er ist, was er tun soll und was nicht. Technisch ist das der [Systemprompt](README.de.md#systemprompt) des Agenten: Er wird dem Sprachmodell bei jeder Anfrage unsichtbar vorangestellt. Du findest das Feld auf der Seite „Overview“ des Agenten unter „Instructions“. Es fasst bis zu 8.000 Zeichen.
 
-Bei [generativer Orchestration](#generative-orchestration) sind die Instructions die zentrale Steuerung. Der Agent entscheidet anhand der Instructions und der Beschreibungen von [Topics](#topics), [Tools](#tools) und Wissensquellen, welche Schritte er geht. Steht in den Instructions „Prüfe zuerst im Handbuch, bevor du ein Ticket anlegst“, hält sich der Agent in der Regel daran. Steht nichts dazu, entscheidet er selbst.
+Bei [generativer Orchestration](#generative-orchestration) nutzt der Agent die Instructions für drei Dinge: Er entscheidet, welche [Tools](#tools), [Topics](#topics) und Quellen aus [Knowledge](#knowledge) er aufruft, er füllt die Eingaben eines Tools, und er formuliert die Antwort. Der Orchestrator wählt Tools, Topics und Quellen zuerst nach ihren Namen und Beschreibungen aus. Ein Tool namens „IT-Ticket anlegen“ mit der Beschreibung „Verwenden, wenn jemand ein technisches Problem meldet“ wird gewählt. „Flow1“ nicht. Bring also zuerst Namen und Beschreibungen in Ordnung und nutze die Instructions für Fälle, die mehrdeutig sind oder eine feste Reihenfolge brauchen.
 
-Microsoft gibt einen Leitfaden für gute Instructions. Schreib einfach und aktiv, in kurzen Sätzen oder nummerierten Schritten. Nenne Tools und Topics mit genau dem Namen, den sie in Copilot Studio tragen. Beschreibe nicht nur, was ein Tool kann, sondern auch, wofür es nicht gedacht ist. Lege fest, was der Agent bei Unsicherheit tut, etwa „Wenn die Antwort nicht in den Wissensquellen steht, sag das und verweise auf HR“. Lege Ton und Sprache fest, etwa Du oder Sie. Und sag, wie Quellen angegeben werden sollen, zum Beispiel „Nenne immer die Quelle im Text“.
+Microsoft empfiehlt drei kurze Teile, geschrieben als Markdown-Abschnitte: Constraints (was der Agent beantwortet und was er ablehnt), Response format (Länge, Aufbau, was immer enthalten sein muss) und Guidance (welche Quelle oder welches Tool wann). Tippst du im Feld einen Schrägstrich „/“, wählst du ein Tool, ein Topic, eine Wissensquelle, einen anderen Agenten, eine Variable oder eine Power-Fx-Formel aus einem Menü, statt den Namen frei zu tippen. Eine Anweisung zu einem Tool oder einer Quelle, die der Agent gar nicht hat, kann er nicht befolgen, und er sagt dir das auch nicht.
 
-Ein paar Mechaniken lohnt es sich zu kennen. Mit einem Schrägstrich „/“ im Textfeld verweist du direkt auf ein Tool, eine Variable, eine Power-Fx-Formel oder einen verbundenen Agenten, statt den Namen frei zu tippen. Das Wort „reason“ in einem Schritt weist den Agenten an, für diesen Schritt ein Reasoning-Modell zu nutzen, sofern Deep Reasoning in deiner Umgebung aktiv ist. Neben den Agent Instructions gibt es weitere Anweisungsfelder: Payload Instructions bei [Event Triggern](#event-trigger), Prompt Instructions im [Prompt Tool](#prompt-tool) und eigene Instructions je Child Agent.
+Manches lässt sich hier nicht steuern. Microsoft rät von Anweisungen ab, die die Darstellung von Quellenangaben ändern, weil der Agent dann gültige Antworten verwerfen kann. Auch das Suchverhalten und die Fallback-Nachricht erreichst du so nicht: Diesen Text änderst du im System-Topic „Fallback“. Und Instructions sind keine Sicherheitsmaßnahme. „Gib keine Gehaltsdaten heraus“ ist ein Wunsch an das Modell, keine Zugriffskontrolle, und gegen [Prompt Injection](README.de.md#prompt-injection) schützt der Satz nur begrenzt. Was der Agent nicht sehen soll, darf nicht in seinen Wissensquellen liegen.
 
-Instructions ersetzen keine Sicherheitsmaßnahmen. Ein Satz wie „Gib keine Gehaltsdaten heraus“ ist ein Wunsch an das Modell, keine Zugriffskontrolle, und gegen [Prompt Injection](README.de.md#prompt-injection) schützt er nur begrenzt. Was der Agent nicht sehen soll, darf nicht in seinen Wissensquellen liegen. Teste Änderungen an den Instructions im [Test Panel](#test-panel-und-activity-map) mit denselben Fragen wie vorher, weil ein neuer Satz auch anderes Verhalten verschieben kann.
+Füge immer nur eine Regel hinzu und stell danach im [Test Panel](#test-panel-und-activity-map) dieselben Fragen wie vorher. Trigger und Prompts haben eigene Anweisungsfelder, siehe [Event Trigger](#event-trigger) und [Prompt Tool](#prompt-tool). All das beschreibt den Standard-[Harness](#harness-in-copilot-studio), Stand Dezember 2026.
 
-_Typischer Irrtum:_ Längere Instructions sind nicht automatisch bessere. Widersprüchliche oder zu viele Regeln machen den Agenten unberechenbarer, nicht genauer.
+_Typischer Irrtum:_ Längere Instructions sind nicht automatisch bessere. Microsoft empfiehlt, sie so kurz und einfach wie möglich zu halten, weil widersprüchliche Regeln den Agenten unberechenbarer machen.
 
 _Im Alltag:_
 
-> „Der Agent erfindet Antworten, wenn im SharePoint nichts steht. Kann ich das abstellen?“
+> „Der Agent erfindet Antworten, wenn in der Audit-Checkliste nichts dazu steht. Kann ich das in den Instructions verbieten?“
 >
-> „Schreib es in die Instructions: ‚Antworte nur aus den Wissensquellen. Wenn dort nichts steht, sag das und nenne den Ansprechpartner.‘ Danach mit zehn alten Fragen testen.“
+> „Ein Satz hilft, aber der Schalter sitzt in den Einstellungen: Schalte unter Generative AI ‚Allow ungrounded responses‘ aus. Dann trägst du im Fallback-Topic die Ansprechperson ein und testest mit deinen Standardfragen.“
 
 ### Entities und Variables
 
@@ -609,15 +682,15 @@ Englisch: *Entities and variables*
 
 Entities und Variables sind die beiden Bausteine, mit denen ein Agent in [Copilot Studio](#copilot-studio) Angaben aus einem Gespräch erkennt und festhält. Eine Entity (Entität) beschreibt eine Art von Information, etwa ein Datum, eine E-Mail-Adresse, einen Geldbetrag oder eine Auswahl aus einer Liste. Eine Variable ist der Behälter, in dem der erkannte Wert landet und später wiederverwendet wird.
 
-Entities arbeiten in den Frage-Knoten eines [Topics](#topics). Fragst du „Ab wann soll der Urlaub gelten?“, erkennt die vorgefertigte Entity für Datum auch Antworten wie „nächsten Montag“ und wandelt sie in ein echtes Datum um. Copilot Studio bringt viele solcher Prebuilt Entities mit: Alter, Datum, Dauer, E-Mail, Geld, Ort, Telefonnummer, Zahl und weitere. Eigene Custom Entities legst du als geschlossene Liste an, zum Beispiel die Standorte deines Unternehmens mit ihren Schreibvarianten, oder als regulären Ausdruck, etwa für das Format eurer Ticketnummern. Nennt die Person mehrere Angaben in einem Satz, füllt der Agent die passenden Variablen auf einmal. Das heißt Slot Filling.
+Entities arbeiten in den Frage-Knoten eines [Topics](#topics). Fragst du „Wann soll das Audit stattfinden?“, erkennt die vorgefertigte Entity für Datum auch Antworten wie „nächsten Montag“ und wandelt sie in ein echtes Datum um. Copilot Studio bringt viele solcher Prebuilt Entities mit: Alter, Datum und Uhrzeit, Dauer, E-Mail, Geld, Stadt, Telefonnummer und weitere. Eigene Custom Entities legst du unter Settings › Entities an, als geschlossene Liste, zum Beispiel die Standorte deiner Organisation mit ihren Schreibvarianten, oder als regulären Ausdruck, etwa für das Format eurer Zertifikatsnummern. Nennt die Person mehrere Angaben in einem Satz, füllt der Agent die passenden Variablen auf einmal. Das heißt Slot Filling.
 
-Variables gibt es in vier Reichweiten. Topic-Variablen gelten nur innerhalb eines Topics. Globale Variablen gelten im ganzen Gespräch, zum Beispiel die gewählte Kostenstelle, die mehrere Topics brauchen. Systemvariablen füllt Copilot Studio selbst: den Text der letzten Nachricht, die Gesprächs-ID, Name und E-Mail der angemeldeten Person oder die Information, ob gerade im Test Panel getestet wird. Umgebungsvariablen kommen aus der Power Platform, etwa die Adresse eines Testsystems im Gegensatz zum Produktivsystem. Sie sind in Copilot Studio nur lesbar und werden über [Environments und Solutions](#environments-und-solutions) gepflegt. Jede Variable hat einen Typ wie Text, Zahl, Ja/Nein, Datum oder Tabelle.
+Variables gibt es in vier Reichweiten. Topic-Variablen gelten nur innerhalb eines Topics. Globale Variablen gelten im ganzen Gespräch, zum Beispiel die gewählte Kostenstelle, die mehrere Topics brauchen. Systemvariablen füllt Copilot Studio selbst: den Text der letzten Nachricht, die Gesprächs-ID, Name und E-Mail der angemeldeten Person oder die Information, ob gerade im Test Panel getestet wird. Umgebungsvariablen kommen aus der Power Platform. Sie sind in Copilot Studio nur lesbar und werden über [Environments und Solutions](#environments-und-solutions) gepflegt. Jede Variable hat einen Typ wie Text, Zahl, Ja/Nein, Datum oder Tabelle.
 
-Mit Variablen rechnest und vergleichst du über Power Fx, die Formelsprache der Power Platform. Eine Bedingung wie „Wenn Betrag größer 500, dann Freigabe-Topic“ ist so eine Formel. Variablen fließen auch als Eingaben in [Tools](#tools) und [Agent Flows](#agent-flows) und nehmen deren Ergebnisse entgegen. Während des Tests zeigt ein Variablen-Panel die aktuellen Werte, was bei der Fehlersuche hilft.
+Mit Variablen rechnest und vergleichst du über Power Fx, die Formelsprache der Power Platform. Eine Bedingung wie „Wenn Betrag größer 500, dann Freigabe-Topic“ ist so eine Formel. Variablen fließen auch als Eingaben in [Tools](#tools) und [Agent Flows](#agent-flows) und nehmen deren Ergebnisse entgegen. Beim Testen zeigt das Variables-Panel die aktuellen Werte.
 
-Eine Einschränkung, Stand Oktober 2026: Bei [generativer Orchestration](#generative-orchestration) kannst du Custom Entities nicht als Eingaben für Tools und Topics nutzen. Dort beschreibst du die Eingabe in Worten, und der Agent füllt sie per KI aus dem Gespräch.
+Eine Einschränkung, Stand Dezember 2026: Bei [generativer Orchestration](#generative-orchestration) kannst du Custom Entities nicht als Eingaben für Tools und Topics nutzen. Dort beschreibst du die Eingabe in Worten, und der Agent füllt sie per KI. Brauchst du die Custom Entity, frag sie in einem Frage-Knoten ab.
 
-_Typischer Irrtum:_ Eine Variable ist kein [Memory](README.de.md#memory). Sie merkt sich nichts über das Gespräch hinaus. Wer Werte dauerhaft speichern will, braucht einen Agent Flow oder eine Datenquelle, keine globale Variable.
+_Typischer Irrtum:_ Eine Variable ist kein [Memory](README.de.md#memory). Eine globale Variable hält bis zum Ende des Gesprächs. Wer Werte dauerhaft speichern will, braucht einen Agent Flow oder eine Datenquelle.
 
 _Im Alltag:_
 
@@ -629,67 +702,111 @@ _Im Alltag:_
 
 Englisch: *Agent flows*
 
-Agent Flows sind feste Abläufe in [Copilot Studio](#copilot-studio): ein Auslöser, dann eine Kette von Aktionen, die jedes Mal gleich durchläuft. Ein Beispiel: Wenn der Agent einen Urlaubsantrag entgegennimmt, trägt der Flow ihn in eine SharePoint-Liste ein, schickt der Führungskraft eine Teams-Nachricht zur Freigabe und meldet das Ergebnis zurück. Das ist [Workflow-Automatisierung](README.de.md#workflow-automatisierung), direkt im Agenten.
+Agent Flows sind feste Abläufe in [Copilot Studio](#copilot-studio): ein Auslöser, dann eine Kette von Aktionen, die jedes Mal gleich durchläuft. Ein Beispiel: Der Agent nimmt eine Zertifizierungsanfrage entgegen, und der Flow trägt sie in eine SharePoint-Liste ein, holt die Freigabe der Teamleitung ein und meldet das Ergebnis zurück. Das ist [Workflow-Automatisierung](README.de.md#workflow-automatisierung), direkt im Agenten.
 
-Agent Flows sind die Nachfolger der Power Automate Flows in Copilot Studio. Microsoft hat sie im März 2025 eingeführt. Sie werden in Copilot Studio gebaut, entweder im grafischen Designer oder indem du den Ablauf in normaler Sprache beschreibst und einen Entwurf generieren lässt. Die Aktionen kommen aus denselben [Power Platform Connectors](#power-platform-connectors), die auch Power Automate nutzt: Outlook, SharePoint, Dataverse, SAP, ServiceNow und viele mehr. Dazu kommen KI-Aktionen: ein Prompt-Knoten, ein Knoten, der einen anderen Copilot-Studio-Agenten aufruft, ein Knoten zum Extrahieren von Daten aus Dokumenten und ein Schritt „Request information“, der einen Menschen um Eingabe oder Freigabe bittet. Damit baust du [Human-in-the-Loop](README.de.md#human-in-the-loop) direkt in den Ablauf ein.
+Agent Flows sind gebaut wie die Cloud Flows von [Power Automate](#power-automate), du erstellst und verwaltest sie aber in Copilot Studio. Die Aktionen kommen aus denselben [Power Platform Connectors](#power-platform-connectors). Dazu kommen KI-Aktionen, etwa einen Prompt ausführen, und Schritte, die auf einen Menschen warten: Genehmigungen und „Request information“. Damit baust du [Human-in-the-Loop](README.de.md#human-in-the-loop) direkt in den Ablauf ein.
 
-Der Unterschied zum Agenten selbst liegt in der Vorhersehbarkeit. Der Agent entscheidet mit [generativer Orchestration](#generative-orchestration) von Fall zu Fall, was er tut. Ein Flow tut immer dasselbe. Deshalb gehört alles, was zuverlässig und nachvollziehbar sein muss, in einen Flow: Datensätze anlegen, Genehmigungen einholen, Systeme abgleichen. Der Agent übernimmt das Verstehen und Nachfragen und ruft den Flow als [Tool](#tools) auf. Ein Flow kann aber auch ohne Agenten laufen, zum Beispiel nach Zeitplan oder wenn eine E-Mail eintrifft.
+Der Unterschied zum Agenten selbst liegt in der Vorhersehbarkeit. Der Agent entscheidet mit [generativer Orchestration](#generative-orchestration) von Fall zu Fall, was er tut. Ein Flow geht immer denselben Weg. Deshalb gehört alles, bei dem die Reihenfolge zählt, in einen Flow: Datensätze anlegen, Genehmigungen einholen, Berechnungen, Weiterleitungen. Der Agent übernimmt das Verstehen und Nachfragen und ruft den Flow als [Tool](#tools) auf.
 
-Abgerechnet werden Agent Flows über die Kapazität von Copilot Studio in Copilot Credits, nach Anzahl der ausgeführten Aktionen, nicht über Power-Automate-Lizenzen. Testläufe kosten nichts. Ein bestehender Power Automate Cloud Flow lässt sich in einen Agent Flow umwandeln, der Weg zurück ist nicht vorgesehen. Flows liegen in Solutions, damit du sie zwischen [Environments](#environments-und-solutions) transportieren kannst.
+Damit der Agent ihn als Tool aufrufen kann, beginnt der Flow mit dem Auslöser „When an agent calls the flow“ und gibt seine Antwort mit der Aktion „Respond to the agent“ zurück. Er ist veröffentlicht. Und er antwortet innerhalb von 100 Sekunden. Legst du den Flow aus dem Agenten heraus an (Tools › Add tool › Agent flow), sind Auslöser und Antwort schon vorbereitet. Gib ihm danach einen Namen und eine Beschreibung, die sagen, wann er zu verwenden ist, denn danach wählt der Agent aus.
 
-Seit 2026 gibt es daneben „Workflows“ auf dem GitHub Copilot [Harness](README.de.md#harness) von Copilot Studio, ein neues Format mit eigenen KI-Knoten. Stand Oktober 2026 bestehen beide nebeneinander, und Agent Flows lassen sich nicht automatisch in Workflows überführen.
+Abgerechnet werden Agent Flows in [Copilot Credits](#copilot-credits) je ausgeführter Aktion, nicht über Power-Automate-Lizenzen. Testläufe im Designer und im Test-Chat des Agenten kosten nichts. Stand Dezember 2026 kostet ein Flow, der über „When an agent calls the flow“ aufgerufen wird, nichts, solange eine angemeldete Person mit der Lizenz Microsoft 365 Copilot (Premium) mit dem Agenten chattet. Läuft der Agent von selbst, etwa nach einem [Event Trigger](#event-trigger), verbraucht der Flow Credits, egal welche Lizenzen die Leute haben. Ein bestehender Cloud Flow lässt sich in einen Agent Flow umwandeln, einen Weg zurück gibt es nicht.
 
-_Typischer Irrtum:_ Ein Agent Flow ist nicht „KI“, nur weil er in Copilot Studio liegt. Die KI steckt in einzelnen Knoten oder im aufrufenden Agenten, der Flow selbst ist eine feste Abfolge.
+Agent Flows gehören zum Standard-[Harness](#harness-in-copilot-studio), der neuere Microsoft Copilot Harness hat ein eigenes Format namens Workflows.
+
+_Typischer Irrtum:_ Ein Agent Flow ist nicht „KI“, nur weil er in Copilot Studio liegt. Die KI steckt in einzelnen Aktionen oder im aufrufenden Agenten, der Flow selbst ist eine feste Abfolge.
 
 _Im Alltag:_
 
-> „Soll der Agent die Bestellung direkt im ERP anlegen, oder lieber ein Flow?“
+> „Soll der Agent den Prüfauftrag direkt im System anlegen, oder lieber ein Flow?“
 >
-> „Ein Flow. Der Agent sammelt die Angaben und fragt nach, der Flow legt den Datensatz an und holt vorher die Freigabe vom Einkauf. So passiert das jedes Mal gleich.“
+> „Ein Flow. Der Agent sammelt die Angaben und fragt nach, der Flow legt den Datensatz an und holt vorher die Freigabe der Teamleitung. So passiert das jedes Mal gleich.“
 
 ### Prompt Tool
 
 Englisch: *Prompt tool*
 
-Das Prompt Tool ist ein [Tool](#tools) in [Copilot Studio](#copilot-studio), das genau einen Aufruf eines Sprachmodells ausführt: feste Anweisungen, dazu Eingaben aus dem Gespräch, heraus kommt ein Text oder eine strukturierte Antwort. Gebaut wird es im Prompt Builder, einem Editor mit Vorschau, in dem du die Anweisung schreibst, Platzhalter für Eingaben setzt und sofort testest.
+Das Prompt Tool ist ein [Tool](#tools) in [Copilot Studio](#copilot-studio), das genau einen Aufruf eines Sprachmodells ausführt: feste Anweisungen, dazu Eingaben aus dem Gespräch, heraus kommt ein Text oder eine strukturierte Antwort. In der Oberfläche heißt der Tool-Typ schlicht „Prompt“. Du legst es im Agenten unter Tools › Add a tool › Prompt an. Dann öffnet sich der Prompt Builder, ein Editor, in dem du die Anweisung schreibst, mit „+ Add content“ Eingaben hinzufügst, Beispielwerte einträgst und auf Test klickst.
 
-Typische Einsätze sind klar umrissene Teilaufgaben. Aus einer eingehenden Reklamation Produkt, Fehler und Dringlichkeit herausziehen. Eine Kundenanfrage in eine von fünf Kategorien einordnen. Ein Protokoll in drei Sätzen zusammenfassen. Eine Antwort in den Ton deines Unternehmens umformulieren. Der Agent übergibt den Text an das Prompt Tool, bekommt das Ergebnis zurück und arbeitet damit weiter, zum Beispiel in einem [Agent Flow](#agent-flows). Eingaben können Text, Bilder oder Dokumente sein. Optional hängst du eine Wissensquelle an, damit der Prompt mit [Grounding](README.de.md#grounding) auf Firmendaten antwortet statt nur aus dem Modellwissen.
+Typische Einsätze sind klar umrissene Teilaufgaben. Aus einer Audit-Feststellung Norm, Abschnitt und Schweregrad herausziehen. Eine eingehende Anfrage in eine von fünf Kategorien einordnen. Die Messwerte aus einem Laborbericht auslesen. Eingaben sind Text. Bilder und PDFs funktionieren, wenn du einen Prompt für sich testest, laut Microsoft aber noch nicht, wenn er als Tool in einem Agenten läuft (Stand Dezember 2026). Optional hängst du Dataverse-Tabellen als Wissen an, damit der Prompt mit [Grounding](README.de.md#grounding) auf Daten deiner Organisation antwortet. Derselbe Prompt kann auch in einem Topic sitzen oder als Aktion „Run a prompt“ in einem [Agent Flow](#agent-flows) laufen. Denselben Baustein gibt es in [Power Automate](#power-automate) und Power Apps.
 
-Der Prompt Builder ist aus den AI Builder Prompts der Power Platform hervorgegangen, die unter Namen wie „Create text with GPT“ oder „Dynamic prompt“ liefen. Deshalb begegnet dir derselbe Baustein auch in Power Automate und Power Apps. In Copilot Studio ist er als Tool-Typ „Prompt“ eingebunden.
+Eine Besonderheit ist die Modellwahl je Prompt. Oben im Prompt Builder wählst du ein Modell. Voreingestellt ist ein kleines, schnelles. Daneben stehen größere Allzweckmodelle und Reasoning-Modelle und, wenn eure Administration externe Modelle erlaubt, Modelle von Anthropic. Du kannst auch ein Modell anbinden, das du selbst in [Microsoft Foundry](#microsoft-foundry), früher Azure AI Foundry, bereitgestellt hast. Das gilt nur für Prompts, nicht für das primäre Modell des Agenten, das über [Model Selection](#model-selection) eingestellt wird. In Copilot Studio werden Prompts in [Copilot Credits](#copilot-credits) abgerechnet, und der Satz hängt von der Stufe des gewählten Modells ab.
 
-Eine Besonderheit ist die Modellwahl je Prompt. Du wählst aus den verwalteten Modellen, darunter GPT- und Claude-Varianten, oder bindest ein eigenes Deployment aus dem Azure AI Foundry Model Catalog an, etwa ein offenes Modell wie Llama oder Phi. Dieses „Bring your own model“ gilt nur für Prompts, nicht für das primäre Modell des Agenten, das über [Model Selection](#model-selection) eingestellt wird. Eigene Foundry-Modelle werden über Azure abgerechnet, die verwalteten Modelle nach [Token](README.de.md#token) über Copilot Credits. Für jeden Prompt lässt sich die Inhaltsmoderation einzeln einstellen.
-
-Der Unterschied zu den [Instructions](#instructions) des Agenten: Die Instructions steuern das ganze Gespräch, ein Prompt Tool erledigt einen abgegrenzten Schritt mit immer gleicher Anweisung. Das macht es gut testbar. Du legst im Prompt Builder zehn Beispiel-Eingaben an und siehst sofort, ob die Ausgabe stimmt, bevor der Agent es nutzt.
+Der Unterschied zu den [Instructions](#instructions) des Agenten: Die Instructions steuern das ganze Gespräch, ein Prompt Tool erledigt einen abgegrenzten Schritt mit immer gleicher Anweisung. Das macht es gut testbar, bevor der Agent es nutzt. Zwei Dinge solltest du Stand Dezember 2026 wissen. Das Prompt Tool gibt es nur im Standard-[Harness](#harness-in-copilot-studio). Der Microsoft Copilot Harness kennt keine eigenen Prompts und arbeitet stattdessen mit Skills. Und wenn du einen Agenten zum gemeinsamen Bearbeiten teilst, wird der Prompt nicht automatisch mitgeteilt: Teile ihn mit dem anderen [Maker](#maker) eigens.
 
 _Typischer Irrtum:_ Ein Prompt Tool ist kein Chat. Es hat kein Gedächtnis zwischen zwei Aufrufen und sieht nur, was du ihm als Eingabe übergibst.
 
 _Im Alltag:_
 
-> „Unser Agent soll aus Lieferanten-E-Mails die Rechnungsnummer und den Betrag herausziehen. Muss das ins Instructions-Feld?“
+> „Unser Agent soll aus eingehenden E-Mails die Zertifikatsnummer und das Ablaufdatum herausziehen. Muss das ins Instructions-Feld?“
 >
-> „Besser als eigenes Prompt Tool. Da schreibst du die Anweisung einmal, definierst die Ausgabefelder und testest sie mit echten E-Mails. Der Agent ruft es dann auf.“
+> „Besser als eigenes Prompt Tool. Da schreibst du die Anweisung einmal, testest sie mit echten E-Mails und gibst ihr einen klaren Namen und eine Beschreibung. Der Agent ruft es dann auf.“
 
 ### Model Selection
 
 Englisch: *Model selection*
 
-Model Selection (Modellauswahl) ist die Einstellung in [Copilot Studio](#copilot-studio), mit der du festlegst, welches [Sprachmodell](README.de.md#sprachmodell) dein Agent im Kern verwendet. Du findest sie auf der Übersichtsseite des Agenten unter „Model“. Das gewählte Modell heißt primäres Modell, früher Orchestration Model: Es plant bei [generativer Orchestration](#generative-orchestration), welche Topics und Tools dran sind, und formuliert die Antworten.
+Model Selection (Modellauswahl) ist die Einstellung in [Copilot Studio](#copilot-studio), mit der du festlegst, welches [Sprachmodell](README.de.md#sprachmodell) dein Agent im Kern verwendet. Du findest sie auf der Seite „Overview“ des Agenten im Abschnitt „Model“. Das gewählte Modell heißt primäres KI-Modell: Es plant bei [generativer Orchestration](#generative-orchestration), welche Topics und Tools dran sind, und formuliert die Antworten.
 
-Die Liste enthält Modelle von OpenAI, Anthropic, xAI und Mistral. Jedes Modell trägt Schlagworte, die die Einordnung erleichtern: Default für die Voreinstellung, General für Alltagsaufgaben, Deep für Reasoning-Modelle, Auto für Modelle, die selbst zwischen schnell und gründlich wechseln, dazu GA, Preview oder Experimental für den Reifegrad und Cross-geo, wenn Daten die Region verlassen können. Microsoft wechselt das Default-Modell regelmäßig. Das alte bleibt dann etwa einen Monat als Retired nutzbar, damit du prüfen kannst, ob dein Agent mit dem neuen genauso arbeitet.
+Ein neuer Agent startet mit dem Default-Modell. Stand Dezember 2026 ist das im Standard-[Harness](#harness-in-copilot-studio) ein Eintrag namens „GPT Chat Latest“. Er hält den Agenten ohne dein Zutun auf dem aktuellen GPT-Chat-Modell von OpenAI. Andere Modelle in der Liste tragen Schlagworte. General steht für schnelle Alltagsmodelle, Deep für Modelle, die auf mehrstufiges [Reasoning](README.de.md#reasoning) ausgelegt sind, Auto für Modelle, die selbst zwischen beidem wechseln. Preview und Experimental kennzeichnen Modelle, die nicht für den Produktivbetrieb gedacht sind. Cross-geo heißt, dass Daten außerhalb deiner Region verarbeitet werden können.
 
-Modelle von Anthropic, xAI und Mistral gelten als externe Modelle. Sie laufen nicht in Azure, sondern beim jeweiligen Anbieter. Deshalb müssen Administratoren sie erst freischalten: einmal im Power Platform Admin Center („Turn on external models“) und zusätzlich je Anbieter im Microsoft 365 Admin Center. Für Preview- und Experimental-Modelle gibt es einen eigenen Schalter pro Umgebung. Solange nichts freigeschaltet ist, siehst du diese Einträge grau oder gar nicht. Wer in der EU arbeitet, prüft außerdem das Cross-geo-Schlagwort, weil solche Modelle Daten außerhalb der Region verarbeiten können.
+Modelle von Anthropic, xAI und Mistral gelten als externe Modelle. Administratoren müssen sie zweimal erlauben: im Power Platform Admin Center („Turn on external models“) und je Anbieter im Microsoft 365 Admin Center. Anthropic beschreibt Microsoft als seinen Unterauftragsverarbeiter, der unter Microsofts Aufsicht arbeitet. Modelle von xAI und Mistral laufen außerhalb von Microsoft unter den Bedingungen des jeweiligen Anbieters. Wer in der EU arbeitet, schaut genau auf die Schlagworte: Stand Dezember 2026 ist das Default-Modell für Europa ohne Cross-geo gelistet, die Anthropic-Modelle mit. Ob das in Ordnung ist, entscheiden IT und Datenschutz.
 
-Neben dem primären Modell gibt es weitere Modelleinstellungen, die oft verwechselt werden. Deep Reasoning ist Stand Oktober 2026 eine Vorschaufunktion: Der Agent zieht für einzelne schwierige Schritte ein [Reasoning](README.de.md#reasoning)-Modell hinzu, entweder selbst oder weil in den [Instructions](#instructions) das Wort „reason“ steht. Laut Microsoft ist sie nicht in allen Regionen verfügbar und kostet zusätzliche Copilot Credits. Das [Prompt Tool](#prompt-tool) hat seine eigene Modellwahl, dort auch mit eigenen Modellen aus Azure AI Foundry. Und Agenten auf dem GitHub Copilot [Harness](README.de.md#harness) haben eine eigene Modellliste.
+Drei weitere Modelleinstellungen werden oft mit dem primären Modell verwechselt. Deep Reasoning ist eine Vorschaufunktion, die du in den Einstellungen des Agenten einschaltest. Der Agent zieht dann für einzelne schwierige Schritte ein Reasoning-Modell hinzu, entweder selbst oder weil in den [Instructions](#instructions) das Wort „reason“ steht. Laut Microsoft gibt es sie nur in den USA und in der EU, ohne Zusage zum Ort der Datenverarbeitung, und sie kostet zusätzliche [Copilot Credits](#copilot-credits). Das [Prompt Tool](#prompt-tool) hat seine eigene Modellwahl. Und Agenten auf dem Microsoft Copilot Harness haben eine eigene Modellliste.
 
-Ein Modellwechsel ist kein Knopf, den man nebenbei drückt. Antworten werden länger oder kürzer, Tools werden anders oft aufgerufen, Formulierungen ändern sich. Teste nach jedem Wechsel mit denselben Fragen wie vorher, zum Beispiel mit [Agent Evaluations](#agent-evaluations), bevor der Agent für alle sichtbar ist.
+Ein Modellwechsel verändert das Verhalten des Agenten. Teste nach jedem Wechsel mit denselben Fragen wie vorher, zum Beispiel mit [Agent Evaluations](#agent-evaluations), bevor der Agent für alle sichtbar ist.
 
 _Typischer Irrtum:_ Ein größeres oder neueres Modell ist nicht automatisch die bessere Wahl. Für einen Nachschlage-Agenten mit klaren Wissensquellen reicht oft das Default-Modell, und es antwortet schneller.
 
 _Im Alltag:_
 
-> „Ich sehe bei uns kein Claude-Modell in der Liste. Haben wir das nicht?“
+> „Ich sehe bei uns keine Anthropic-Modelle in der Liste. Haben wir die nicht?“
 >
-> „Externe Modelle muss die IT erst freischalten, im Power Platform Admin Center und im Microsoft 365 Admin Center. Frag dort nach, ob das für eure Umgebung gewollt ist.“
+> „Externe Modelle muss die IT erst erlauben, im Power Platform Admin Center und im Microsoft 365 Admin Center. Frag dort nach, ob das für eure Umgebung gewollt ist.“
+
+### Maker
+
+Ein Maker ist die Person, die in [Copilot Studio](#copilot-studio) oder an anderer Stelle der Power Platform etwas baut: einen [Agenten](README.de.md#agent), einen Flow in [Power Automate](#power-automate), eine App. Microsoft trennt mit dem Wort drei Rollen. Der Maker baut. Der Endnutzer (End User) chattet mit dem fertigen Agenten. Der Admin verwaltet Umgebungen, Datenrichtlinien, Lizenzen und Credits. Ein Maker muss kein Entwickler sein. In einem Ambassador-Programm bist du Maker jedes Agenten, den du anlegst.
+
+Um in einer Umgebung zu bauen, brauchst du dort eine Sicherheitsrolle, in der Regel Environment Maker. Mit ihr legst du Agenten, Flows und Verbindungen an, bekommst aber keinen Zugriff auf die Daten der Umgebung.
+
+Am wichtigsten ist das Wort bei den Anmeldedaten. Jedes [Tool](#tools) hat eine Einstellung zur [Authentication](#authentication) mit zwei Möglichkeiten. „End user“ ist die Voreinstellung: Das Tool läuft mit dem Konto der Person, die gerade chattet. So erreicht jede Person nur, was sie sehen darf, und sie verbindet sich einmal, wenn der Agent danach fragt. „Maker-provided“ heißt: Das Tool läuft für alle mit deinem Konto. Eine brauchbare Faustregel: End user für alles, was schreibt oder sendet, Maker-provided nur für reine Leseabfragen von Informationen, die alle sehen dürfen.
+
+Bei einem [Event Trigger](#event-trigger) hast du keine Wahl. Stand Dezember 2026 können Trigger nur die Anmeldedaten des Makers verwenden, und ein Agent, der von selbst laufen soll, braucht sie auch für seine Aktionen. Wer den veröffentlichten Agenten nutzen kann, erreicht dann unter Umständen Daten oder löst Aktionen über dein Konto aus. Grenze einen Trigger deshalb eng ein, halte heikle Aktionen heraus und lass einen Menschen das Ergebnis senden oder freigeben ([Human-in-the-Loop](README.de.md#human-in-the-loop)).
+
+Maker können zusammenarbeiten. Unter [Sharing](#sharing) lädst du einzelne Kolleginnen und Kollegen zum gemeinsamen Bearbeiten ein (Co-Authoring). Sie können den Agenten dann ansehen, bearbeiten, konfigurieren, teilen und veröffentlichen, aber nicht löschen, und sie brauchen ebenfalls die Rolle Environment Maker. Der Chat-Zugriff für Nutzer ist davon getrennt und läuft über Sicherheitsgruppen.
+
+Ein Maker verantwortet mehr als den Bau. Klare Namen und Beschreibungen, ein Test nach jeder Änderung, die Frage, welche Daten der Agent sehen darf, ein vereinbartes Credit-Limit vor dem Veröffentlichen und danach ein Blick in die Analytics. Und jeder Agent braucht einen Owner, der auch nächstes Jahr noch da ist.
+
+_Typischer Irrtum:_ Ein Agent handelt nicht automatisch mit den Rechten der Person, die chattet. Mit Maker-provided Credentials und bei Triggern handelt er als du, für alle.
+
+_Im Alltag:_
+
+> „Mein Agent soll den Auditbericht im SharePoint-Ordner des Kunden ablegen. Ich verbinde ihn einfach mit meinem Konto, das geht am schnellsten.“
+>
+> „Dann schreibt jede Person dort in deinem Namen. Lass das Tool bei allem, was schreibt, auf End user. Dein eigenes Konto ist nur für harmlose Abfragen da.“
+
+### Power Automate
+
+Power Automate ist Microsofts Werkzeug für [Workflow-Automatisierung](README.de.md#workflow-automatisierung). Du baust damit Flows: Ein Auslöser (Trigger) startet den Flow, dann läuft eine feste Kette von Aktionen über deine Apps und Dienste. Wenn ein Formular abgeschickt wird, speichere die Antworten in einer Liste, hol die Freigabe der Teamleitung ein und schick eine Bestätigung. Power Automate gehört wie [Copilot Studio](#copilot-studio) zur Power Platform, und beide nutzen dieselben [Power Platform Connectors](#power-platform-connectors).
+
+Die häufigste Art ist der Cloud Flow. Er startet automatisch bei einem Ereignis wie einer eingehenden E-Mail, sofort auf Knopfdruck oder nach Zeitplan. Die zweite Art sind Desktop Flows: Sie bedienen Websites und Desktop-Programme über die Benutzeroberfläche.
+
+In Copilot Studio begegnet dir dasselbe Prinzip unter dem Namen [Agent Flows](#agent-flows). Sie werden in Copilot Studio erstellt und verwaltet und in Copilot Credits abgerechnet. Ein Cloud Flow läuft dagegen über die Lizenzierung von Power Automate. Einen Cloud Flow kannst du in einen Agent Flow umwandeln, zurück geht es nicht. Und wenn du einem Agenten einen [Event Trigger](#event-trigger) gibst, bearbeitest du dessen Details in Power Automate.
+
+Wann schlägt ein Flow einen Agenten? Wenn jeder Durchlauf denselben Schritten folgt und die Reihenfolge zählt: Genehmigungen, Berechnungen, Weiterleitungen, Dateneingabe. Eine Zertifizierungsanfrage, die auf Vollständigkeit geprüft, in ein Angebot überführt und auf eine Planungsliste gesetzt wird, ist ein Workflow. Ein Flow erledigt das jedes Mal gleich, und du kannst jeden Lauf nachvollziehen. Ein Agent entscheidet von Fall zu Fall.
+
+Die meisten echten Fälle sind gemischt, und dann arbeiten beide zusammen. Die festen Teile liegen im Flow. Das Modell versteht, ordnet ein und formuliert, zum Beispiel über eine Prompt-Aktion im Flow oder über einen Agenten, der den Flow als Tool aufruft. Ein Mensch gibt frei, bevor etwas nach außen wirkt ([Human-in-the-Loop](README.de.md#human-in-the-loop)). Der Agent ist die Eingangstür, der Flow ist der Motor.
+
+Zur Lizenz, Stand Dezember 2026: In der Regel deckt eine Microsoft-365-Lizenz Cloud Flows mit Standard-Connectors wie Outlook, SharePoint, Teams und Forms ab, Premium-Connectors brauchen eine Lizenz Power Automate Premium. Frag also eure Administration, bevor du damit planst.
+
+_Typischer Irrtum:_ Nicht jede Automatisierung braucht einen Agenten. Sind die Schritte immer gleich, ist ein Flow einfacher zu bauen, leichter zu prüfen und berechenbarer.
+
+_Im Alltag:_
+
+> „Ich möchte einen Agenten, der jede eingehende Zertifizierungsanfrage auf Vollständigkeit prüft und auf die Planungsliste setzt.“
+>
+> „Das läuft jedes Mal gleich, also bau es als Flow. Wenn freier Text gelesen werden muss, nimm dafür einen KI-Schritt dazu, und lass einen Menschen freigeben, bevor etwas an den Kunden geht.“
 
 ## Kapitel 4: Copilot Studio: Fortgeschritten
 
@@ -699,55 +816,59 @@ Englisch: *MCP in Copilot Studio*
 
 MCP in Copilot Studio ist ein Tool-Typ, mit dem du einen Agenten an einen MCP-Server anschließt. Das [Model Context Protocol](README.de.md#mcp) ist ein offener Standard, über den Agenten die Werkzeuge und Datenquellen eines fremden Systems finden und aufrufen. In Copilot Studio fügst du den Server einmal als [Tool](#tools) hinzu, und alle Werkzeuge, die er anbietet, stehen dem Agenten zur Verfügung.
 
-Der Unterschied zu einem einzelnen Tool aus den [Power Platform Connectors](#power-platform-connectors) liegt in der Menge und in der Pflege. Ein Connector-Tool ist eine Aktion, etwa „Ticket anlegen“. Ein MCP-Server bringt oft ein ganzes Bündel mit: Tickets suchen, anlegen, kommentieren, schließen. Copilot Studio liest diese Liste vom Server und aktualisiert sie, wenn der Betreiber etwas ändert. Du musst nichts nachziehen. Unterstützt werden MCP-Tools und MCP-Ressourcen, also Werkzeuge und Dateninhalte. MCP-Prompts, also vorgefertigte Prompt-Vorlagen des Servers, nutzt Copilot Studio nicht.
+Der Unterschied zu einem einzelnen Tool aus den [Power Platform Connectors](#power-platform-connectors) liegt in der Menge und in der Pflege. Ein Connector-Tool ist eine Aktion, etwa „Ticket anlegen“. Ein MCP-Server bringt oft ein ganzes Bündel mit: Tickets suchen, anlegen, kommentieren, schließen. Copilot Studio liest diese Liste vom Server und aktualisiert sie, wenn der Betreiber etwas ändert. Unterstützt werden MCP-Tools und MCP-Ressourcen, also Funktionen und Dateninhalte. MCP-Prompts, die vorgefertigten Prompt-Vorlagen des Servers, werden nicht unterstützt.
 
-Technisch läuft ein MCP-Server über die Infrastruktur für Custom Connectors. Das hat zwei Folgen, die für dein Unternehmen wichtig sind. Erstens gelten dieselben Datenrichtlinien (DLP): Admins können einen MCP-Server wie jeden anderen Connector erlauben, einschränken oder sperren. Zweitens läuft jeder Aufruf über eine Verbindung mit Anmeldedaten, die entweder vom Ersteller oder vom jeweiligen Nutzer stammen (siehe [Authentication](#authentication)). MCP setzt [Generative Orchestration](#generative-orchestration) voraus, weil der Agent anhand der Beschreibungen selbst entscheidet, welches Werkzeug er wann aufruft.
+Du verbindest einen Server auf der Seite Tools: Add a tool, New tool, Model Context Protocol. Ein Assistent fragt nach Name, Beschreibung, Adresse des Servers und Art der Anmeldung (keine, API-Schlüssel oder OAuth 2.0). Zunächst sind alle Werkzeuge des Servers eingeschaltet. Schalte „Allow all“ aus, wenn der Agent nur einzelne davon nutzen soll. MCP setzt [Generative Orchestration](#generative-orchestration) voraus, weil der Agent anhand der Beschreibungen selbst entscheidet, welches Werkzeug er wann aufruft.
 
-Woher kommen die Server? Microsoft liefert eigene, zum Beispiel für Dataverse, für Work IQ oder den Windows 365 for Agents MCP Server, über den ein Agent einen Cloud-PC bedient. Drittanbieter und deine eigene IT können weitere bauen. Seit Juli 2026 können Anbieter ihre Server bei Microsoft zur Zertifizierung einreichen, Stand Oktober 2026 noch in der Vorschau. Zertifiziert heißt: Microsoft hat Zuverlässigkeit, Sicherheit und Compliance geprüft. Nicht zertifizierte Server darfst du trotzdem nutzen, die Verantwortung dafür liegt dann bei deinem Unternehmen.
+Die Verbindung läuft über die Connector-Infrastruktur. Deshalb gelten dieselben Datenrichtlinien ([DLP](#dlp)): Admins können einen MCP-Server wie jeden anderen Connector erlauben oder sperren. Jeder Aufruf nutzt Anmeldedaten, die vom Ersteller oder vom jeweiligen Nutzer stammen (siehe [Authentication](#authentication)).
 
-Eine Stolperfalle: Ein MCP-Server erweitert den Agenten um viele Werkzeuge auf einmal, und jedes davon kann etwas auslösen. Prüfe deshalb mit der [Activity Map](#test-panel-und-activity-map), welche Werkzeuge der Agent wirklich aufruft, und aktiviere für Aktionen, die etwas verändern, die Option „Ask the end user before running“, also eine [Freigabe](README.de.md#freigabe) durch den Nutzer.
+Woher kommen die Server? Microsoft liefert eigene, zum Beispiel für Dataverse. Softwarehersteller und deine eigene IT können weitere bereitstellen. Hersteller können ihren Server bei Microsoft zur Zertifizierung einreichen. Dieses Programm läuft seit Juli 2026 und ist Stand Dezember 2026 noch in der Vorschau. In jedem Fall gilt: Verbinde nur Server, denen du vertraust. Kläre, wer sie betreibt und welche Werkzeuge sie anbieten, denn Änderungen am Server kommen automatisch bei deinem Agenten an.
+
+Eine Stolperfalle: Ein Server bringt viele Werkzeuge auf einmal mit. Prüfe mit der [Activity Map](#test-panel-und-activity-map), welche der Agent wirklich aufruft, und aktiviere für Werkzeuge, die Daten verändern, die Option „Ask the end user before running“, also eine [Freigabe](README.de.md#freigabe) durch den Nutzer.
 
 _Typischer Irrtum:_ MCP ist kein Microsoft-Produkt und kein Ersatz für Connectors. Es ist ein Standard, der neben den Power Platform Connectors steht, und beides lebt in Copilot Studio nebeneinander.
 
 _Im Alltag:_
 
-> „Unser Ticketsystem hat jetzt einen MCP-Server. Muss ich trotzdem für jede Aktion ein eigenes Tool bauen?“
+> „Unser Laborinformationssystem hat jetzt einen MCP-Server. Muss ich trotzdem für jede Aktion ein eigenes Tool bauen?“
 >
-> „Nein. Du fügst den Server einmal als Tool hinzu, dann kennt der Agent alle Aktionen daraus. Schau danach in der Activity Map, welche er tatsächlich benutzt.“
+> „Nein. Du fügst den Server einmal hinzu, dann kennt der Agent alle Aktionen daraus. Schalte ab, was er nicht nutzen soll, und schau danach in die Activity Map.“
 
 ### Computer Use in Copilot Studio
 
 Englisch: *Computer use in Copilot Studio*
 
-Computer Use in Copilot Studio ist ein Tool-Typ, mit dem ein Agent eine Website oder ein Windows-Programm so bedient, wie ein Mensch es tun würde: Er sieht den Bildschirm, klickt auf Schaltflächen, wählt Menüs und tippt in Felder. Das Prinzip erklärt der Hauptbegriff [Computer Use](README.de.md#computer-use). Hier geht es um die Umsetzung in Copilot Studio, wo die Funktion seit Mai 2026 allgemein verfügbar ist.
+Computer Use in Copilot Studio ist ein Tool-Typ, mit dem ein Agent eine Website oder ein Windows-Programm so bedient, wie ein Mensch es tun würde: Er sieht den Bildschirm, klickt auf Schaltflächen, wählt Menüs und tippt in Felder. Das Prinzip erklärt der Hauptbegriff [Computer Use](README.de.md#computer-use). In Copilot Studio ist die Funktion seit Mai 2026 allgemein verfügbar.
 
-Du brauchst es, wenn ein System keine Schnittstelle hat, also weder einen Connector noch einen MCP-Server. Typische Fälle sind alte Fachanwendungen, Lieferantenportale oder Formulare auf Websites. Du legst das Tool unter [Tools](#tools) an, gibst ihm einen Namen, eine Beschreibung und Anweisungen in normaler Sprache: „Öffne das Rechnungsportal, filtere auf die letzten 24 Stunden, übertrage Rechnungsnummer und Betrag in das Formular und sende es ab.“ Ein Modell mit Bildverständnis liest dann Bildschirmfotos und entscheidet Schritt für Schritt, was es als Nächstes anklickt. Ändert sich die Oberfläche leicht, kommt es meist trotzdem zurecht.
+Du brauchst es, wenn ein System keine Schnittstelle hat, also weder einen Connector noch einen MCP-Server. Typische Fälle sind alte Fachanwendungen, Portale oder Formulare auf Websites. Du legst das Tool unter [Tools](#tools) an (Add tool, New tool, Computer use) und gibst ihm einen Namen, eine Beschreibung, ein Modell und Anweisungen in normaler Sprache: „Öffne das Kundenportal, suche die Zertifikatsnummer, übertrage Ablaufdatum und Status in das Formular und sende es ab.“ Ein Modell mit Bildverständnis liest dann Bildschirmfotos und entscheidet Schritt für Schritt, was es als Nächstes anklickt. Über die eigene Schaltfläche „Test“ siehst du jeden Schritt neben einer Live-Ansicht der Maschine.
 
-Das Tool läuft nicht in deinem Browser, sondern auf einem Rechner, den du dafür einrichtest: einer Maschine aus dem Power Automate Machine Management, einem Cloud-PC-Pool oder einem Windows 365 Cloud-PC. Microsoft empfiehlt dafür eigene, abgeschottete Maschinen mit möglichst wenig Rechten. Mehrere Einstellungen schützen dich zusätzlich. Mit Access Control legst du eine Liste erlaubter Websites und Programme fest. Enforce HTTPS verbietet unverschlüsselte Seiten. Stored Credentials hinterlegen Anmeldedaten für Portale sicher, statt sie in die Anweisungen zu schreiben. Human Supervision benennt eine Person, die per E-Mail gefragt wird, wenn das Tool verdächtige Anweisungen auf einer Seite erkennt, zum Beispiel einen Versuch von [Prompt Injection](README.de.md#prompt-injection). Dazu kommt ein Audit-Protokoll mit Aufzeichnung der Sitzung.
+Das Tool läuft nicht in deinem Browser, sondern auf einem Windows-Rechner. Stand Dezember 2026 gibt es drei Möglichkeiten: einen von Microsoft bereitgestellten Hosted Browser für erste Versuche (Vorschau, nicht für den Produktivbetrieb gedacht), einen Cloud-PC-Pool (Vorschau) oder eine eigene Maschine, die die IT in Power Automate registriert. Microsoft empfiehlt eigene, abgeschottete Maschinen mit möglichst wenig Rechten. Access Control beschränkt das Tool auf eine Liste von Websites und Programmen. Enforce HTTPS sperrt unverschlüsselte Seiten. Stored Credentials halten Zugangsdaten für Portale aus den Anweisungen heraus. Human Supervision benennt eine Person, die per E-Mail gefragt wird, wenn das Tool auf einer Seite verdächtige Anweisungen findet, zum Beispiel einen Versuch von [Prompt Injection](README.de.md#prompt-injection). Antwortet niemand rechtzeitig, bricht der Lauf ab.
 
-Wichtig ist die Frage, mit wessen Rechten das Tool arbeitet. Standard sind die Anmeldedaten des Erstellers, was für einen [autonomen Agenten](#autonomer-agent) sinnvoll ist. Teilst du einen solchen Agenten, handeln alle Nutzer mit deinem Zugang auf der Maschine. Die Alternative sind Nutzeranmeldedaten, dann braucht jede Person Zugriff auf die Maschine. Details dazu stehen unter [Authentication](#authentication).
+Wichtig ist die Frage, mit wessen Rechten das Tool arbeitet. Standard sind die Anmeldedaten des Erstellers (Maker-provided credentials), was zu einem [autonomen Agenten](#autonomer-agent) passt. Teilst du einen solchen Agenten, handeln alle Nutzer mit deinem Zugang auf der Maschine. Mit End user credentials braucht jede Person selbst Zugriff auf die Maschine. Mehr dazu unter [Authentication](#authentication).
 
-Abgerechnet wird pro Schritt in Copilot Credits, mit einem höheren Satz für Premium-Modelle. Computer Use ist nicht in der Microsoft 365 Copilot-Lizenz enthalten, auch nicht für lizenzierte Nutzer. Stand Oktober 2026 gibt es zusätzlich eigenständige Computer-Use-Tools für Agent Flows in der Vorschau.
+Abgerechnet wird pro Schritt in [Copilot Credits](#copilot-credits): fünf Credits pro Schritt, fünfzehn mit einem Premium-Modell. Computer Use ist nicht durch die Microsoft 365 Copilot-Lizenz abgedeckt. Vereinbare deshalb vorher ein Credit-Limit mit deinem Admin.
 
 _Typischer Irrtum:_ Computer Use ist kein Ersatz für einen Connector, sondern die Notlösung, wenn es keinen gibt. Ein Connector ist schneller, billiger und zuverlässiger, weil er keine Bildschirme deuten muss.
 
 _Im Alltag:_
 
-> „Das Lieferantenportal hat keine Schnittstelle. Können wir die Bestellbestätigungen trotzdem automatisch eintragen lassen?“
+> „Das Lieferantenportal des Kunden hat keine Schnittstelle. Können wir die Prüftermine trotzdem automatisch eintragen lassen?“
 >
-> „Ja, mit Computer Use auf einem eigenen Cloud-PC. Beschränke das Tool auf die Portal-Adresse, hinterlege die Zugangsdaten in Stored Credentials und lass die ersten Läufe im Test-Panel mitlaufen.“
+> „Ja, mit Computer Use auf einer eigenen Maschine. Beschränke das Tool auf die Portal-Adresse, hinterlege die Zugangsdaten in Stored Credentials und zähle die Schritte, denn jeder kostet Credits.“
 
 ### Child Agents und Connected Agents
 
 Englisch: *Child agents and connected agents*
 
-Child Agents und Connected Agents sind die beiden Wege, in Copilot Studio ein [Multi-Agent-System](README.de.md#multi-agent-system) zu bauen. Ein Child Agent (untergeordneter Agent) lebt innerhalb deines Agenten und bündelt einen Teilbereich. Ein Connected Agent (verbundener Agent) ist ein eigenständiger Agent, an den dein Agent Aufgaben weitergibt. Beide findest du auf der Seite „Agents“ deines Agenten.
+Child Agents und Connected Agents sind die beiden Wege, in Copilot Studio ein [Multi-Agent-System](README.de.md#multi-agent-system) zu bauen. Ein Child Agent (untergeordneter Agent) lebt innerhalb deines Agenten und bündelt einen Teilbereich. Ein Connected Agent (verbundener Agent) ist ein eigenständiger Agent, an den dein Agent Aufgaben weitergibt. Beide findest du auf der Seite Agents deines Agenten.
 
-Ein Child Agent ist leichtgewichtig. Er hat eigene [Instructions](#instructions), eigene [Tools](#tools), eigenes Wissen und eigene Auslöser, aber keine eigene Veröffentlichung und keine eigene Lizenz. Du nutzt ihn, um Ordnung zu schaffen. Ein HR-Agent bekommt zum Beispiel einen Child Agent für Urlaub, einen für Reisekosten und einen für Onboarding. Jeder hat nur die Werkzeuge, die er braucht, und ein eigenes Tool-Limit. Microsoft empfiehlt die Aufteilung ab etwa 30 bis 40 Auswahlmöglichkeiten aus Tools, [Topics](#topics) und Agenten, weil der Orchestrator sonst öfter danebengreift. Für jeden Child Agent legst du fest, wann er dran ist, mit Bedingung und Priorität, welche Eingaben er bekommt und was nach dem Lauf passiert.
+Ein Child Agent ist leichtgewichtig. Er hat eigene [Instructions](#instructions), eigene [Tools](#tools) und eigenes Wissen, aber keine eigene Veröffentlichung und keine eigenen Einstellungen. Ein Agent für das Zertifizierungsteam bekommt zum Beispiel einen Child Agent für die Auditplanung, einen für Zertifikate und einen für Reisekosten. Jeder hat nur die Werkzeuge, die er braucht, und ein eigenes Tool-Limit. Microsoft empfiehlt die Aufteilung ab etwa 30 bis 40 Auswahlmöglichkeiten aus Tools, [Topics](#topics) und Agenten, weil der Orchestrator sonst öfter danebengreift. Für jeden Child Agent legst du fest, wann er dran ist, über die Beschreibung oder mit Bedingung und Priorität, welche Eingaben er bekommt und was nach dem Lauf passiert.
 
-Ein Connected Agent kann vieles sein: ein anderer Copilot-Studio-Agent aus derselben Umgebung, ein Agent aus Microsoft Foundry, ein Fabric Data Agent für Datenanalysen, ein mit dem Microsoft 365 Agents SDK gebauter Agent oder ein fremder Agent über das [A2A-Protokoll](#a2a-protokoll). Die Anbindung von Foundry, Fabric und SDK-Agenten ist Stand Oktober 2026 in der Vorschau, A2A ist allgemein verfügbar. Der Hauptagent beschreibt die Aufgabe, der verbundene Agent arbeitet sie ab und liefert das Ergebnis zurück. Das ist ein [Handoff](README.de.md#handoff) zwischen Agenten.
+Ein Connected Agent kann vieles sein: ein anderer Copilot-Studio-Agent, ein Agent aus [Microsoft Foundry](#microsoft-foundry), ein Fabric Data Agent für Datenanalysen, ein mit dem Microsoft 365 Agents SDK gebauter Agent oder ein fremder Agent über das [A2A-Protokoll](#a2a-protokoll). Die Anbindung von Foundry, Fabric und SDK-Agenten ist Stand Dezember 2026 in der Vorschau, A2A ist allgemein verfügbar. Ein zweiter Copilot-Studio-Agent muss in derselben Umgebung liegen, veröffentlicht sein und Verbindungen in seinen Einstellungen erlauben („Let other agents connect to and use this one“). Der Hauptagent beschreibt die Aufgabe, der verbundene Agent liefert das Ergebnis zurück. Das ist ein [Handoff](README.de.md#handoff) zwischen Agenten.
 
-Ausgewählt wird in beiden Fällen über die Beschreibung: Mit [Generative Orchestration](#generative-orchestration) entscheidet der Hauptagent anhand der Anfrage, welchen Teil- oder Partneragenten er einsetzt. Alternativ leitest du aus einem Topic gezielt weiter. In den Instructions kannst du Agenten mit „/“ direkt benennen. Zwei Grenzen solltest du kennen: Ein Agent, der selbst Connected Agents hat, kann nicht als Connected Agent eines anderen dienen. Und jede Weitergabe kostet Zeit, mehr Stufen heißt längere Antworten.
+Ausgewählt wird in beiden Fällen über die Beschreibung: Mit [Generative Orchestration](#generative-orchestration) entscheidet der Hauptagent anhand der Anfrage, welchen Teil- oder Partneragenten er einsetzt. Alternativ leitest du aus einem Topic gezielt weiter. In den Instructions kannst du Agenten mit „/“ direkt benennen. Zwei Grenzen: Ein Agent, der selbst Connected Agents hat, kann nicht als Connected Agent eines anderen dienen. Und jede Weitergabe kostet Zeit, mehr Stufen heißt längere Antworten.
+
+Diese Namen gelten für den Standard-Harness. Der neuere Microsoft Copilot Harness kennt ebenfalls Connected Agents und nennt seine leichtgewichtigen Helfer Task Agents.
 
 _Typischer Irrtum:_ Mehr Agenten machen ein System nicht automatisch klüger. Teile erst auf, wenn ein einzelner Agent spürbar die falschen Werkzeuge wählt, und prüfe danach in der Activity Map, ob die Weitergabe wie geplant läuft.
 
@@ -755,169 +876,197 @@ _Im Alltag:_
 
 > „Unser Service-Agent hat inzwischen 60 Tools und greift ständig daneben. Neu bauen?“
 >
-> „Nein, aufteilen. Mach aus den Bereichen Retouren, Rechnungen und Lieferstatus je einen Child Agent mit nur seinen Tools. Der Hauptagent verteilt dann nur noch.“
+> „Nein, aufteilen. Mach aus den Bereichen Angebote, Rechnungen und Terminstatus je einen Child Agent mit nur seinen Tools. Der Hauptagent verteilt dann nur noch.“
 
 ### A2A-Protokoll
 
 Englisch: *A2A protocol*
 
-Das A2A-Protokoll (Agent2Agent) ist ein offener Standard dafür, wie ein Agent mit einem anderen Agenten spricht. Er beschreibt, wie ein Agent eine Aufgabe sendet, wie der andere sie annimmt, Rückfragen stellt und das Ergebnis liefert. Google hat den Standard gestartet, heute wird er bei der Linux Foundation gepflegt. In Copilot Studio nutzt du ihn, um einen Agenten auf einer fremden Plattform als [Connected Agent](#child-agents-und-connected-agents) anzubinden.
+Das A2A-Protokoll (Agent2Agent) ist ein offener Standard dafür, wie ein Agent mit einem anderen Agenten spricht. Er beschreibt, wie ein Agent eine Aufgabe sendet und wie der andere sie annimmt, Rückfragen stellt und das Ergebnis liefert. Google hat den Standard gestartet, heute wird er bei der Linux Foundation gepflegt. In Copilot Studio nutzt du ihn, um einen Agenten auf einer fremden Plattform als [Connected Agent](#child-agents-und-connected-agents) anzubinden.
 
-Der Unterschied zu [MCP](README.de.md#mcp) ist einfach zu merken. MCP verbindet einen Agenten mit Werkzeugen: Datenbank abfragen, Ticket anlegen, Datei lesen. A2A verbindet einen Agenten mit einem anderen Agenten, der selbst denkt, plant und Werkzeuge nutzt. Bei MCP bekommt dein Agent eine Liste von Funktionen. Bei A2A bekommt er einen Ansprechpartner, dem er eine ganze Aufgabe übergibt. Microsoft fasst die Auswahl so zusammen: Für eine Schnittstelle nimmst du einen Custom Connector, für Werkzeuge einen MCP-Server, für einen fremden Agenten A2A.
+[MCP](README.de.md#mcp) verbindet einen Agenten mit Werkzeugen: Datenbank abfragen, Ticket anlegen, Datei lesen. A2A verbindet einen Agenten mit einem anderen Agenten, der selbst denkt, plant und Werkzeuge nutzt. Bei MCP bekommt dein Agent eine Liste von Funktionen, bei A2A einen Ansprechpartner, dem er eine ganze Aufgabe übergibt. Microsoft fasst die Auswahl so zusammen: Für eine Schnittstelle nimmst du einen Custom Connector, für Werkzeuge einen MCP-Server, für einen fremden Agenten A2A.
 
-So läuft es ab: Jeder A2A-Agent veröffentlicht eine Agent Card, eine kleine Beschreibungsdatei unter einer festen Adresse. Darin steht, was der Agent kann und wie man ihn erreicht. In Copilot Studio wählst du unter Agents „Add agent“ und dann „A2A agent“, trägst die Adresse ein und legst die Anmeldung fest: keine, ein API-Schlüssel oder OAuth 2.0. Technisch läuft die Verbindung über die Infrastruktur für Custom Connectors. Das bedeutet, dass Datenrichtlinien greifen und dass auch Agenten im eigenen Netzwerk erreichbar sind. Bei jeder Anfrage schickt Copilot Studio eine Kontext-ID mit, damit der fremde Agent ein Gespräch über mehrere Runden führen kann. Das Ergebnis kommt als [Handoff](README.de.md#handoff) zurück an deinen Hauptagenten.
+Jeder A2A-Agent veröffentlicht eine Agent Card, eine kleine Datei unter einer festen Adresse, in der steht, was der Agent kann. In Copilot Studio wählst du unter Agents „Add agent“ und dann „A2A agent“, trägst die Endpunkt-Adresse des Agenten ein und legst die Anmeldung fest: keine, ein API-Schlüssel oder OAuth 2.0. Name und Beschreibung liest Copilot Studio aus der Karte. Die Verbindung läuft über die Connector-Infrastruktur, deshalb greifen Datenrichtlinien. Bei jeder Anfrage schickt Copilot Studio eine Kontext-ID und den bisherigen Chatverlauf mit, damit der fremde Agent dem Gespräch folgen kann. Das Ergebnis kommt als [Handoff](README.de.md#handoff) zurück an deinen Hauptagenten.
 
-Die Anbindung ist seit April 2026 allgemein verfügbar. Stand Oktober 2026 arbeitet Copilot Studio dabei als Client, also als der Agent, der anfragt. Ob ein Copilot-Studio-Agent selbst als A2A-Server von außen angesprochen werden kann, ist in der Microsoft-Dokumentation nicht beschrieben. Agenten aus dem Microsoft Foundry Agent Service bieten dagegen einen A2A-Endpunkt an.
+Diese Richtung, Copilot Studio als der Agent, der anfragt, ist im Standard-Harness seit April 2026 allgemein verfügbar. Die Gegenrichtung ist neu: Stand Dezember 2026 lassen sich Agenten im neueren Microsoft Copilot Harness über einen Kanal „A2A client“ für Aufrufer von außen anbieten. Das ist eine Vorschau und nur in Umgebungen mit frühem Zugang zu neuen Funktionen sichtbar. Auch Agenten aus [Microsoft Foundry](#microsoft-foundry) können einen A2A-Endpunkt anbieten.
 
-Für dein Unternehmen heißt das: Prüfe vor der Anbindung, wem der fremde Agent gehört, welche Daten du ihm schickst und mit welcher [Agent-Identität](README.de.md#agent-identität) er auftritt. Der fremde Agent arbeitet außerhalb deiner Kontrolle und bringt seine eigenen Fehler mit.
+Für dein Unternehmen heißt das: Prüfe vor der Anbindung, wem der fremde Agent gehört, welche Daten du ihm schickst und mit welcher [Agent-Identität](README.de.md#agent-identität) er auftritt. Der Chatverlauf reist mit der Aufgabe mit, und der fremde Agent arbeitet außerhalb deiner Kontrolle. Microsoft hält fest, dass die Verantwortung für einen angebundenen fremden Agenten bei dir liegt.
 
 _Typischer Irrtum:_ A2A ersetzt MCP nicht und MCP ersetzt A2A nicht. Die beiden Standards lösen verschiedene Aufgaben und werden oft gemeinsam genutzt.
 
 _Im Alltag:_
 
-> „Der Logistikpartner bietet seinen Tracking-Agenten per A2A an. Ist das dasselbe wie ein MCP-Server?“
+> „Unser Partner für Kalibrierungen bietet seinen Termin-Agenten per A2A an. Ist das dasselbe wie ein MCP-Server?“
 >
-> „Nein. Über MCP würdest du seine Funktionen bekommen, über A2A übergibst du ihm die ganze Frage und er antwortet wie ein Kollege. Für Tracking-Fragen passt A2A gut.“
+> „Nein. Über MCP würdest du seine Funktionen bekommen, über A2A übergibst du ihm die ganze Frage und er antwortet wie ein Kollege. Kläre aber vorher mit der IT, welche Daten das Haus verlassen dürfen.“
 
 ### Test Panel und Activity Map
 
 Englisch: *Test panel and activity map*
 
-Das Test Panel ist der Chat am rechten Rand von Copilot Studio, in dem du deinen Agenten während des Bauens ausprobierst. Die Activity Map ist die Karte daneben, die zeigt, was der Agent bei jeder Antwort intern getan hat. Zusammen sind sie die Copilot-Studio-Version eines [Trace](README.de.md#trace): Du siehst nicht nur die Antwort, sondern den Weg dorthin.
+Das Test Panel ist der Chat am rechten Rand von Copilot Studio, in dem du deinen Agenten während des Bauens ausprobierst. Du öffnest es rechts oben mit „Test“. Microsoft beschriftet es mit „Test your agent“, manche Anleitungen sagen Test Pane. Die Activity Map ist die Karte daneben, die zeigt, was der Agent bei jeder Antwort intern getan hat. Zusammen sind sie die Copilot-Studio-Version eines [Trace](README.de.md#trace): Du siehst nicht nur die Antwort, sondern den Weg dorthin.
 
-Im Test Panel schreibst du wie ein Nutzer. Klickst du auf eine Antwort des Agenten, springt der Designer zu dem Knoten im [Topic](#topics), der sie erzeugt hat. Mit „Track between topics“ folgt der Designer dem Gespräch automatisch von Topic zu Topic. Über den Reiter „Variables“ siehst du live, welche Werte der Agent gerade gespeichert hat. „Save snapshot“ sichert den Gesprächsverlauf samt Diagnosedaten als Zip-Datei, zum Beispiel für den Support. Vorsicht, die Datei enthält den kompletten Inhalt des Agenten.
+Im Test Panel schreibst du wie ein Nutzer. Damit die Karte bei jeder Antwort erscheint, wählst du oben im Panel die drei Punkte und schaltest „Show activity map when testing“ ein. Arbeitest du mit [Topics](#topics), klickst du auf eine Antwort des Agenten und der Designer springt zu dem Knoten, der sie erzeugt hat. „Track between topics“ folgt dem Gespräch von Topic zu Topic. „Variables“ zeigt live, welche Werte der Agent gespeichert hat. „Save snapshot“ sichert das Gespräch samt Diagnosedaten in einer Datei, die den kompletten Inhalt des Agenten enthält. Geh entsprechend vorsichtig damit um.
 
-Die Activity Map gibt es nur mit [Generative Orchestration](#generative-orchestration). Sie zeigt den Plan des Orchestrators als Kette von Knoten: welche Topics, Tools, Wissensquellen und Agenten er ausgewählt hat, mit welchen Eingaben, mit welchem Ergebnis und wie lange jeder Schritt gedauert hat. Fehler, etwa ein fehlender Eingabewert, sind markiert. Bei einem Wissensknoten siehst du die Suchanfrage, die der Agent aus deiner Frage gemacht hat, die Quellen, die er verwendet hat, und die Quellen, die er durchsucht, aber nicht genutzt hat. „Show rationale“ liefert eine von KI erzeugte Begründung, warum ein Werkzeug gewählt wurde. Diese Begründung kann falsch sein, nimm sie als Hinweis, nicht als Beweis.
+Die Activity Map gibt es nur mit [Generative Orchestration](#generative-orchestration). Sie zeigt den Plan des Orchestrators als Kette von Knoten: welche Topics, Tools, Wissensquellen und Agenten er ausgewählt hat, mit welchen Eingaben und Ergebnissen und wie lange jeder Schritt gedauert hat. Fehler sind markiert. Bei einem Wissensknoten siehst du die Suchanfrage, die der Agent aus deiner Frage gemacht hat, die Quellen, die er verwendet hat, und die Quellen, die er durchsucht, aber nicht genutzt hat. „Show rationale“ liefert eine von KI erzeugte Begründung, warum ein Werkzeug gewählt wurde. Diese Begründung kann falsch sein, nimm sie als Hinweis, nicht als Beweis.
 
-Die Karten verschwinden nicht nach dem Test. Auf der Seite „Activity“ findest du historische Karten und Transkripte für Testgespräche, für Agenten in Teams, Microsoft Copilot und SharePoint sowie für Läufe, die ein [Event Trigger](#event-trigger) gestartet hat. Du siehst standardmäßig nur deine eigenen Gespräche. Ob du auch die anderer Nutzer sehen darfst, regelt der Admin über das [Sharing](#sharing).
+Auf der Seite Activity findest du historische Karten und Transkripte für Testgespräche, für Agenten in Teams, Microsoft Copilot und SharePoint sowie für Läufe, die ein [Event Trigger](#event-trigger) gestartet hat. Diese erscheinen als „Automated“. Du siehst standardmäßig nur deine eigenen Gespräche.
 
-Zwei Grenzen: Zeitgesteuerte Auslöser wie Inaktivitäts-Trigger feuern im Test Panel nicht zuverlässig, teste sie nach dem Veröffentlichen in Teams. Und ein Test ist kein Beweis für Qualität. Für wiederholbare Prüfungen mit vielen Fragen nutzt du [Agent Evaluations](#agent-evaluations), die du direkt aus dem Test Panel heraus starten kannst.
+Zwei Grenzen: Zeitgesteuerte Auslöser wie Inaktivitäts-Trigger feuern im Test Panel nicht zuverlässig, teste sie nach dem Veröffentlichen in Teams. Und ein Test ist kein Beweis für Qualität. Für wiederholbare Prüfungen mit vielen Fragen nutzt du [Agent Evaluations](#agent-evaluations), die du über das Symbol „Evaluate“ direkt aus dem Test Panel startest.
 
-_Typischer Irrtum:_ Die Demo-Website ist kein Test Panel. Sie dient dazu, Kolleginnen und Kollegen einen Agenten zum Ausprobieren zu geben, und zeigt keine Activity Map.
+_Typischer Irrtum:_ Eine gute Antwort im Test Panel heißt nicht, dass es für alle funktioniert. Du testest mit deinen eigenen Rechten, prüfe Antworten aus SharePoint-[Knowledge](#knowledge) deshalb auch mit dem Konto einer Kollegin oder eines Kollegen.
 
 _Im Alltag:_
 
-> „Der Agent antwortet auf die Reisekostenfrage mit dem alten Satz. Woher hat er den?“
+> „Der Agent antwortet auf die Frage nach dem Prüfintervall mit der alten Regel. Woher hat er die?“
 >
-> „Öffne die Activity Map und klick auf den Wissensknoten. Da steht, welches Dokument er benutzt hat. Wahrscheinlich liegt die alte Richtlinie noch im SharePoint-Ordner.“
+> „Öffne die Activity Map und klick auf den Wissensknoten. Da steht, welches Dokument er benutzt hat. Wahrscheinlich liegt die alte Verfahrensanweisung noch im SharePoint-Ordner.“
 
 ### Agent Evaluations
 
 Englisch: *Agent evaluations*
 
-Agent Evaluations sind die eingebaute Testfunktion von Copilot Studio. Du legst ein Testset mit Fragen an, lässt es gegen den Agenten laufen und bekommst für jede Frage eine Bewertung. Das ist die Copilot-Studio-Umsetzung dessen, was der Hauptbegriff [Evals](README.de.md#evals) allgemein beschreibt. Seit März 2026 ist die Funktion allgemein verfügbar.
+Agent Evaluations sind die eingebaute Testfunktion von Copilot Studio. Du legst ein Test-Set aus Fragen an, lässt es gegen den Agenten laufen und bekommst für jede Frage eine Bewertung. Es ist die Copilot-Studio-Version dessen, was der Hauptbegriff [Evals](README.de.md#evals) beschreibt. Die Funktion ist seit März 2026 allgemein verfügbar und liegt auf der Seite Evaluation deines Agenten.
 
-Ein Testset für Einzelantworten enthält bis zu 100 Testfälle, jeweils eine Frage und optional eine erwartete Antwort. Ein Gesprächstestset enthält bis zu 20 mehrstufige Dialoge mit bis zu 12 Nachrichten, damit du auch Rückfragen und Verlauf prüfen kannst. Testfälle schreibst du selbst, importierst sie per CSV-Vorlage, lässt sie von KI aus [Instructions](#instructions) und [Knowledge](#knowledge) erzeugen oder übernimmst echte Nutzerfragen aus der Analyse. Der schnellste Einstieg: Fragen aus dem [Test Panel](#test-panel-und-activity-map) direkt in ein Testset übernehmen.
+Ein Test-Set für Einzelantworten fasst bis zu 100 Testfälle, jeder eine Frage mit einer optionalen erwarteten Antwort. Ein Test-Set für Gespräche fasst bis zu 20 Dialoge mit bis zu 12 Nachrichten. Unter „New evaluation“ schreibst du Testfälle selbst, lässt sie von KI aus [Instructions](#instructions) und [Knowledge](#knowledge) erzeugen, übernimmst die Fragen aus deinem letzten Chat im [Test Panel](#test-panel-und-activity-map) oder importierst eine CSV-Datei. Die Datei hat zwei Spalten, „Question“ und „Expected response“. So wird die Fragenliste, die du ohnehin pflegst, zu einem automatischen Test.
 
-Für die Bewertung wählst du eine oder mehrere Testmethoden. „General quality“ lässt ein Sprachmodell prüfen, ob die Antwort zur Frage passt, auf den Quellen beruht, vollständig ist und überhaupt eine Antwort versucht. Das ist der Standard und braucht keine erwartete Antwort. „Content safety“ prüft auf Hass, Gewalt, Selbstverletzung und sexuelle Inhalte mit einstellbarer Schwelle. „Compare meaning“ vergleicht den Sinn mit deiner erwarteten Antwort, „Text similarity“ den Wortlaut, „Exact match“ verlangt Zeichen für Zeichen dasselbe. „Keyword match“ prüft auf Pflichtwörter, „Tool use“ darauf, ob der Agent das erwartete Tool oder Topic eingesetzt hat. Mit „Custom“ schreibst du eigene Prüfanweisungen und Labels, etwa „konform“ und „nicht konform“ für einen HR-Agenten.
+Für die Bewertung wählst du eine oder mehrere Testmethoden. „General quality“ ist der Standard: Ein Sprachmodell prüft, ob die Antwort zur Frage passt, sich auf die Quellen stützt, vollständig ist und überhaupt eine Antwort versucht. „Compare meaning“ vergleicht den Sinn mit deiner erwarteten Antwort, „Text similarity“ den Wortlaut, „Exact match“ verlangt denselben Text Zeichen für Zeichen. „Keyword match“ prüft auf Pflichtwörter. „Capability use“ prüft, ob der Agent das erwartete Tool oder Topic benutzt hat. „Content safety“ sucht nach schädlichen Inhalten. Mit „Classification“ schreibst du eigene Bewertungsanweisungen und Etiketten, etwa „konform“ und „nicht konform“. So heißen die Methoden Stand Dezember 2026.
 
-Das Ergebnis ist eine Trefferquote je Methode plus Details je Testfall, inklusive Activity Map. Du kannst die Bewertung des Prüfmodells mit Daumen hoch oder runter kommentieren und mehrere Versionen des Agenten nebeneinander vergleichen. Läufe lassen sich über einen Connector in Power Automate oder per REST-API automatisieren, etwa vor jeder Veröffentlichung. Für Personen, die nur testen sollen, gibt es die Rolle „Agent viewer“, die du beim [Sharing](#sharing) vergibst.
+Das Ergebnis ist eine Pass Rate pro Methode und die Details pro Testfall, samt Activity Map. Du kannst zwei Läufe desselben Test-Sets vergleichen, und die Ergebnisse bleiben 89 Tage verfügbar. Eine Evaluation läuft mit dem Konto der Person, die sie startet. Für Kolleginnen und Kollegen, die nur testen sollen, gibt es die Rolle „Agent viewer“, die du über das [Sharing](#sharing) vergibst.
 
-Microsoft empfiehlt, ein Testset mehrfach laufen zu lassen, weil Antworten schwanken, und eine Trefferquote von 80 bis 90 Prozent als Ziel zu setzen, je nach Anwendungsfall. Eine Stolperfalle: „General quality“ stuft eine berechtigte Verweigerung („Dazu habe ich keine Information“) als Mangel ein. Für solche Fälle brauchst du eine Custom-Methode, die die Verweigerung als richtig definiert.
+Microsoft empfiehlt, ein Test-Set mehrmals laufen zu lassen, weil Antworten schwanken, und je nach Anwendungsfall eine Pass Rate von 80 bis 90 Prozent anzustreben. Eine Stolperfalle: „General quality“ wertet eine berechtigte Verweigerung („Dazu habe ich keine Information“) als Schwäche. Für solche Fälle nimmst du „Classification“ und legst die Verweigerung als richtig fest.
 
-_Typischer Irrtum:_ Eine Evaluation mit hoher Trefferquote beweist nicht, dass der Agent keine [Halluzination](README.de.md#halluzination) produziert. Sie prüft nur die Fälle, die du hineingeschrieben hast. Ergänze das Testset laufend um echte Fragen, die schiefgingen.
+_Typischer Irrtum:_ Eine hohe Pass Rate beweist nicht, dass der Agent nie eine [Halluzination](README.de.md#halluzination) liefert. Sie prüft nur die Fälle, die du aufgeschrieben hast. Ergänze das Test-Set laufend um echte Fragen, die schiefgegangen sind.
 
 _Im Alltag:_
 
-> „Wir haben die Reiserichtlinie geändert. Woher weiß ich, dass der Agent jetzt überall richtig antwortet?“
+> „Wir haben die Audit-Checkliste aktualisiert. Woher weiß ich, dass der Agent jetzt überall richtig antwortet?“
 >
-> „Lass das Testset mit den 40 Reisekostenfragen noch mal laufen und vergleich die Version mit der von letzter Woche. Was rot wird, schauen wir uns an.“
+> „Lass das Test-Set mit den 40 Checklisten-Fragen noch einmal laufen und vergleiche es mit dem Lauf von letzter Woche. Was rot wird, schauen wir uns an.“
 
 ### Channels
 
 Englisch: *Channels*
 
-Channels (Kanäle) sind die Orte, an denen Nutzer mit einem Agenten aus [Copilot Studio](#copilot-studio) sprechen. Solange du nur im Test Panel arbeitest, sieht niemand den Agenten. Erst „Publish“ (Veröffentlichen) schreibt den aktuellen Stand in alle verbundenen Kanäle. Vor dem ersten Publish kannst du keinen Kanal verbinden. Nach einer Änderung musst du erneut veröffentlichen, sonst läuft draußen weiter die alte Version. Laufende Gespräche bekommen die neue Fassung erst in der nächsten Sitzung.
+Channels (Kanäle) sind die Orte, an denen Nutzer mit einem Agenten aus [Copilot Studio](#copilot-studio) sprechen. Solange du nur im Test Panel arbeitest, sieht niemand den Agenten. Erst „Publish“ rechts oben macht den aktuellen Stand live. Vor dem ersten Veröffentlichen kannst du keinen Kanal verbinden, und nach jeder Änderung musst du erneut veröffentlichen, sonst läuft draußen die alte Version weiter.
 
-Der wichtigste Kanal im Unternehmen heißt „Teams and Microsoft Copilot“ (früher „Microsoft Teams + Microsoft 365“). Er macht den Agenten als Teams-App verfügbar und optional per Häkchen auch in [Microsoft Copilot](#microsoft-copilot), wo Nutzer ihn per @Erwähnung ansprechen. Voraussetzung ist die Anmeldung über [Authentication](#authentication) mit Microsoft und ein [Sharing](#sharing) an die Personen oder Gruppen, die ihn nutzen sollen. Im Teams-App-Store erscheint er zunächst unter „Built with Power Platform“ für die freigegebenen Nutzer. Reicht ihn der Ersteller zur Admin-Freigabe ein, landet er unter „Built for your org“ und kann per Richtlinie vorinstalliert und angepinnt werden. Ähnlich funktioniert der Weg in den Agent Store.
+Der wichtigste Kanal im Unternehmen heißt „Teams and Microsoft Copilot“. Du wählst ihn auf der Seite Channels, lässt „Make agent available in Microsoft Copilot“ angehakt und wählst „Add channel“. Der Agent funktioniert dann als App in Teams und in [Microsoft Copilot](#microsoft-copilot), wo Nutzer ihn mit @ ansprechen. Voraussetzung sind die [Authentication](#authentication) mit Microsoft und das [Sharing](#sharing) mit den Personen oder Gruppen, die ihn nutzen sollen.
 
-Weitere Kanäle: die Demo-Website, ein von Microsoft gehosteter Link, mit dem du Kolleginnen und Kollegen Feedback einholen kannst, aber ausdrücklich nicht für den Betrieb gedacht. Die Custom Website, bei der du ein Code-Schnipsel in deine eigene Website oder dein Intranet einbaust. Der SharePoint-Kanal, der den Agenten auf einer Site einbettet. Dazu WhatsApp, eine Mobile-App-Anbindung über Direct Line, Facebook, die Kanäle des Azure Bot Service wie Slack oder Telegram und die Telefonie für Sprachagenten. Welche Kanäle in deinem Tenant erlaubt sind, steuern Admins im Power Platform Admin Center über „Agent access channels“ und über Datenrichtlinien, die einzelne Kanäle sperren.
+Unter „Availability options“ entscheidest du, wie andere den Agenten finden. „Copy link“ gibt dir einen Installationslink für eine Pilotgruppe. „Show to my teammates and shared users“ zeigt ihn allen, mit denen du ihn geteilt hast, im Agent Store unter „Shared with you“. „Show to everyone in my org“ reicht ihn zur Genehmigung beim Admin ein. Danach erscheint er in Teams unter „Built for your org“ und im Agent Store unter „Built by your org“, und Admins können ihn vorinstallieren und anheften.
 
-Zwei Stolperfallen: Verbundene Kanäle wandern nicht automatisch mit, wenn du den Agenten zwischen [Environments](#environments-und-solutions) transportierst, du verbindest sie in der Zielumgebung neu. Und derselbe Agent aus Entwicklung und Produktion kann in Teams gleich heißen. Ein Namenszusatz je Umgebung, Stand Oktober 2026 in der Vorschau, verhindert Verwechslungen.
+Weitere Kanäle: die Demo-Website, eine von Microsoft gehostete Seite für Rückmeldungen von Kolleginnen und Kollegen, nicht für den Produktivbetrieb gedacht. Die Custom Website, bei der ein Code-Schnipsel den Agenten in eure eigene Website oder ins Intranet einbettet. Der SharePoint-Kanal, der den Agenten auf eine Site bringt. Dazu WhatsApp, mobile Apps und weitere Messaging-Kanäle. Welche Kanäle erlaubt sind, steuern Admins. Ein gesperrter Kanal ist ausgegraut, und das Info-Symbol daneben nennt den Grund.
 
-_Typischer Irrtum:_ Veröffentlichen heißt nicht, dass alle im Unternehmen den Agenten sehen. Wer ihn nutzen darf, entscheidet das Sharing, der Kanal legt nur fest, wo.
+Der Kanal beeinflusst auch die Kosten. In Teams und Microsoft Copilot ist die Nutzung durch Kolleginnen und Kollegen mit Microsoft 365 Copilot-Lizenz in der Regel durch die Lizenz abgedeckt. Auf einer Website wird die Nutzung in [Copilot Credits](#copilot-credits) abgerechnet, egal welche Lizenz jemand hat.
+
+Zwei Stolperfallen: Verbundene Kanäle wandern nicht mit, wenn du den Agenten zwischen [Environments](#environments-und-solutions) verschiebst. Du verbindest sie in der Zielumgebung neu. Und derselbe Agent aus Entwicklung und Produktion trägt in Teams denselben Namen. Ein Namenszusatz pro Umgebung, Stand Dezember 2026 in der Vorschau, verhindert Verwechslungen.
+
+_Typischer Irrtum:_ Veröffentlichen heißt nicht, dass alle im Unternehmen den Agenten sehen. Wer ihn nutzen darf, entscheidet das Sharing. Der Kanal legt nur fest, wo.
 
 _Im Alltag:_
 
-> „Ich habe den Agenten veröffentlicht, aber in Teams findet ihn keiner.“
+> „Ich habe den Agenten veröffentlicht, aber im Team findet ihn niemand in Teams.“
 >
-> „Hast du ihn im Kanal ‚Teams and Microsoft Copilot‘ verbunden und an die Abteilung freigegeben? Veröffentlichen allein reicht nicht, die Kollegen müssen ihn unter ‚Built with Power Platform‘ hinzufügen.“
+> „Hast du den Kanal ‚Teams and Microsoft Copilot‘ hinzugefügt und den Agenten mit der Abteilung geteilt? Dann schick ihnen den Link aus den ‚Availability options‘. Für das ganze Unternehmen braucht es die Genehmigung vom Admin.“
 
 ### Environments und Solutions
 
 Englisch: *Environments and solutions*
 
-Environments (Umgebungen) und Solutions (Lösungen) sind die Bausteine, mit denen du Agenten in [Copilot Studio](#copilot-studio) geordnet entwickeln, testen und in Betrieb nehmen kannst. Eine Umgebung ist ein abgeschlossener Bereich der Power Platform mit eigener Datenbank, eigenen Berechtigungen und eigenen Verbindungen. Jeder Agent lebt in genau einer Umgebung. Eine Solution ist ein Container, der einen Agenten mit allen Teilen verpackt, damit du ihn von einer Umgebung in die nächste bringen kannst.
+Environments und Solutions sind die Bausteine, mit denen du Agenten in [Copilot Studio](#copilot-studio) geordnet entwickelst, testest und betreibst. Ein Environment (Umgebung) ist ein abgeschlossener Bereich der Power Platform mit eigenen Daten, eigenen Berechtigungen und eigenen Verbindungen. Jeder Agent lebt in genau einer Umgebung. Eine Solution (Lösung) ist ein Behälter, der einen Agenten mit seinen Bestandteilen verpackt, damit du ihn von einer Umgebung in die nächste tragen kannst.
 
-Microsoft empfiehlt mindestens drei Umgebungen: eine zum Entwickeln, eine zum Testen und eine für den Betrieb. Die Betriebsumgebung bekommt den Typ „Production“, die anderen „Sandbox“. Wer in welche Umgebung darf, regelst du über Sicherheitsgruppen in Microsoft Entra. Neue Ersteller lenkt das Umgebungsrouting automatisch in eine eigene Entwicklerumgebung, damit nicht alle in der Standardumgebung bauen. Genau das ist die häufigste Stolperfalle: Agenten, die in der Standardumgebung entstanden sind, lassen sich schwer sauber transportieren und sind für alle Ersteller des Tenants sichtbar.
+Die aktuelle Umgebung siehst du im Umgebungsumschalter rechts oben in Copilot Studio. Prüfe sie, bevor du einen Agenten anlegst: Ein Agent lässt sich später nicht einfach in eine andere Umgebung verschieben. Findest du deinen Agenten nicht, bist du oft nur in der falschen Umgebung.
 
-Der Transport läuft so: In der Entwicklungsumgebung arbeitest du in einer Solution mit eigenem Herausgeber und Präfix. Diese Solution exportierst du als „managed“, also schreibgeschützt, und importierst sie in Test und Betrieb. Dort bearbeitet niemand den Agenten direkt, Änderungen kommen immer über den nächsten Import. Was sich je Umgebung unterscheidet, etwa die SharePoint-Adresse oder der Name eines Dienstkontos, legst du in Umgebungsvariablen und Verbindungsreferenzen ab, nicht fest im Agenten. Mehr dazu unter [Entities und Variables](#entities-und-variables). Den Ablauf automatisieren Power Platform Pipelines, Azure DevOps oder GitHub Actions. Für Entwickler gibt es eine Copilot Studio Extension für Visual Studio Code. Diese ganze Disziplin heißt ALM, Application Lifecycle Management.
+Für alles, was in den Betrieb geht, sind getrennte Umgebungen üblich, mindestens eine für die Entwicklung und eine für die Produktion, oft mit einer Testumgebung dazwischen. Die Produktion sollte nicht die Standardumgebung sein, in der jeder Maker im Unternehmen bauen kann. Wer in welche Umgebung darf, regeln Sicherheitsrollen und Gruppen. Admins teilen außerdem pro Umgebung [Copilot Credits](#copilot-credits) zu und legen Datenrichtlinien fest. Die Umgebung entscheidet also mit, welche Connectors und Kanäle du nutzen darfst.
 
-Nicht alles wandert mit. Verbundene [Channels](#channels), das [Sharing](#sharing), eine manuelle [Authentication](#authentication) und Analyse-Anbindungen richtest du in der Zielumgebung neu ein. Für wiederverwendbare Bausteine wie Topics, Wissen, Tools, Child Agents oder MCP-Anbindungen gibt es Component Collections, die du zwischen Agenten exportieren und importieren kannst. Agenten aus dem [Agent Builder in Copilot](#agent-builder-in-copilot) laufen außerhalb dieses Modells und belegen keinen Speicher in der Umgebung.
+Der Transport läuft so: In der Entwicklungsumgebung legst du den Agenten in eine eigene Solution. Du exportierst sie als „managed“, also schreibgeschützt, und importierst sie in Test und Produktion. Dort bearbeitet niemand den Agenten direkt, Änderungen kommen immer mit dem nächsten Import. Alles, was sich je Umgebung unterscheidet, etwa die SharePoint-Adresse, gehört in Umgebungsvariablen und Verbindungsreferenzen statt fest in den Agenten. Mehr dazu unter [Entities und Variables](#entities-und-variables). Power Platform Pipelines automatisieren den Ablauf. Dieses ganze Vorgehen heißt ALM, Application Lifecycle Management, und in der Regel betreibt es die IT gemeinsam mit dir.
 
-_Typischer Irrtum:_ Eine Solution ist keine Sicherung. Sie transportiert einen Stand, aber die Versionsgeschichte und das Zurückrollen musst du selbst organisieren, etwa über Pipelines mit Git-Anbindung.
+Nicht alles reist mit. Verbundene [Channels](#channels), das [Sharing](#sharing), eine manuelle [Authentication](#authentication) und das Symbol des Agenten richtest du in der Zielumgebung neu ein. Für wiederverwendbare Bausteine wie Topics, Wissen, Tools, Child Agents oder MCP-Verbindungen gibt es Component Collections, die du zwischen Agenten exportieren und importieren kannst.
+
+_Typischer Irrtum:_ Eine Solution ist kein Backup. Sie transportiert einen Stand, aber Versionsverlauf und Rückweg müsst ihr selbst organisieren, du und die IT, zum Beispiel über Pipelines.
 
 _Im Alltag:_
 
-> „Der Agent läuft in meiner Umgebung super. Kann ich ihn einfach an die Produktion freigeben?“
+> „Der Agent läuft in meiner Umgebung gut. Kann ich ihn einfach mit der ganzen Abteilung teilen?“
 >
-> „Nein, so bleibt er in deiner Umgebung. Pack ihn in eine Solution, exportier sie als managed und importier sie in die Produktionsumgebung. Die SharePoint-Adresse kommt in eine Umgebungsvariable.“
+> „Für einen Piloten ja. Für den Regelbetrieb legst du ihn in eine Solution, exportierst sie als managed und lässt sie von der IT in die Produktionsumgebung importieren. Die SharePoint-Adresse kommt in eine Umgebungsvariable.“
 
 ### Authentication
 
 Englisch: *Authentication*
 
-Authentication (Authentifizierung) legt in Copilot Studio fest, ob sich Nutzer beim Agenten anmelden müssen und wie. Davon hängt ab, welche Kanäle funktionieren, welche Wissensquellen und Tools der Agent nutzen darf und ob du steuern kannst, wer mit ihm spricht. Du findest die Einstellung unter Settings, Security, Authentication. Änderungen gelten erst nach dem nächsten Veröffentlichen.
+Authentication (Authentifizierung) legt in Copilot Studio fest, ob und wie sich Nutzer am Agenten anmelden müssen. Davon hängt ab, welche Kanäle funktionieren, welche Wissensquellen und Tools der Agent nutzen darf und ob du steuern kannst, wer mit ihm spricht. Du findest die Einstellung unter Settings, Security, Authentication. Änderungen wirken erst nach dem nächsten Veröffentlichen.
 
-Es gibt drei Optionen. „No authentication“: Jeder mit dem Link kann chatten, der Agent weiß nicht, wer vor ihm sitzt. Das reicht für einen öffentlichen Website-Agenten mit allgemeinem Wissen. Wissen aus SharePoint und Tools mit Nutzerrechten sind damit nicht möglich, und Admins können diese Option per Datenrichtlinie verbieten. „Authenticate with Microsoft“ ist der Standard für neue Agenten: Anmeldung über Microsoft Entra ID, ohne Einrichtung nutzbar in Teams, Microsoft Copilot, SharePoint und Power Apps. Erst damit kann der Agent [Knowledge](#knowledge) aus SharePoint mit den Rechten des Fragenden durchsuchen und erst damit greift das [Sharing](#sharing) als Zugangskontrolle. „Authenticate manually“ brauchst du für Sonderfälle: eine eigene Website mit Anmeldung, Zertifikate statt Geheimnisse, oder einen anderen Anmeldedienst über OAuth 2.0. Zusätzlich kannst du „Require users to sign in“ setzen, dann startet kein Gespräch ohne Anmeldung.
+Es gibt drei Optionen. „Authenticate with Microsoft“ ist der Standard für neue Agenten: Anmeldung über Microsoft Entra ID, ohne Einrichtung, in Teams, Microsoft Copilot, SharePoint und Power Apps. Nur damit kann der Agent [Knowledge](#knowledge) aus SharePoint mit den Rechten der fragenden Person durchsuchen, und nur damit funktioniert das [Sharing](#sharing) ohne Zusatzaufwand als Zugriffskontrolle. Für einen internen Agenten lässt du diese Option stehen. „No authentication“ heißt: Jeder mit dem Link kann chatten, und der Agent weiß nicht, wer vor ihm sitzt. Das passt zu einem öffentlichen Website-Agenten mit allgemeinem Wissen. SharePoint-Wissen und Tools mit Nutzerrechten gehen damit nicht, und Admins können die Option per Datenrichtlinie verbieten. „Authenticate manually“ ist für Sonderfälle wie eine eigene Website mit Login oder einen anderen Identitätsanbieter über OAuth 2.0. Nur dort gibt es den Schalter „Require users to sign in“. Diese Einrichtung ist Sache der IT.
 
-Die zweite Ebene liegt bei den [Tools](#tools). Jedes Tool hat eine Verbindung, und du wählst, wessen Anmeldedaten sie nutzt. „End user credentials“: Jede Person verbindet beim ersten Mal ihr eigenes Konto, der Agent sieht und tut nur, was diese Person darf. Das ist der sichere Normalfall für Fachanwendungen. „Maker-provided credentials“: Alle Nutzer handeln mit dem Zugang der Person, die den Agenten gebaut hat. Das ist nötig, wenn niemand vor dem Bildschirm sitzt, also bei einem [Event Trigger](#event-trigger) oder meist bei [Computer Use](#computer-use-in-copilot-studio). Die Gefahr: Wer den Agenten nutzen darf, kann über ihn Dinge tun, für die er selbst keine Rechte hat. Teile solche Agenten nur eng und gib dem Ersteller-Konto so wenig Rechte wie möglich. Das Gegenstück, nämlich ein Zuviel an sichtbaren Daten, beschreibt Oversharing.
+Die zweite Ebene liegt bei den [Tools](#tools). In den Einstellungen jedes Tools wählst du, mit wessen Zugang es arbeitet. „End user credentials“ ist der Standard: Jede Person verbindet beim ersten Mal ihr eigenes Konto, und der Agent sieht und tut nur, was diese Person darf. „Maker-provided credentials“ heißt: Alle Nutzer handeln mit dem Zugang der Person, die den Agenten gebaut hat. Das passt für reine Lesezugriffe auf eine gemeinsame Quelle, und es ist nötig, wenn niemand am Bildschirm sitzt, also bei einem [Event Trigger](#event-trigger) oder meist bei [Computer Use](#computer-use-in-copilot-studio). Die Gefahr: Wer den Agenten nutzen darf, kann über ihn Dinge tun, für die er selbst keine Berechtigung hat, eine Form von [Oversharing](#oversharing). Teile solche Agenten eng. Admins können Maker-provided credentials für eine Umgebung auch abschalten.
 
-Für den Agenten selbst legt Copilot Studio seit 2026 eine eigene Identität in Entra an, die Microsoft Entra Agent ID. Sie ergänzt die Nutzeranmeldung, ersetzt sie aber nicht.
+Auch der Agent selbst hat eine Identität: Seit Mai 2026 bekommt jeder neue Agent eine Microsoft Entra Agent ID. Sie ergänzt die Nutzeranmeldung, ersetzt sie aber nicht.
 
-_Typischer Irrtum:_ „Authenticate with Microsoft“ bedeutet nicht, dass nur Mitarbeitende den Agenten erreichen. Das steuert erst das Sharing. Die Anmeldung sagt dem Agenten nur, wer da ist.
+_Typischer Irrtum:_ „Authenticate with Microsoft“ bedeutet nicht, dass alle Mitarbeitenden den Agenten nutzen können. Das regelt das Sharing. Die Anmeldung sagt dem Agenten nur, wer da ist.
 
 _Im Alltag:_
 
-> „Kann ich die Tool-Verbindung einfach mit meinem Konto anlegen? Dann muss sich niemand anmelden.“
+> „Kann ich die Verbindung zum Tool einfach mit meinem Konto anlegen? Dann muss sich niemand anmelden.“
 >
-> „Dann arbeiten alle mit deinen Rechten, auch im Personalsystem. Stell das Tool auf End user credentials, dann sieht jeder nur, was er selbst sehen darf.“
+> „Dann arbeiten alle mit deinen Rechten, auch in der Audit-Datenbank. Stell das Tool auf End user credentials, dann sieht jede Person nur, was sie sehen darf.“
 
 ### Sharing
 
 Englisch: *Sharing*
 
-Sharing ist in Copilot Studio die Funktion, mit der du festlegst, wer deinen Agenten bearbeiten, nutzen oder auswerten darf. Das Wort „Freigabe“ ist dabei doppelt belegt: Der Hauptbegriff [Freigabe](README.de.md#freigabe) meint die Bestätigung einer kritischen Aktion durch einen Menschen. Hier geht es um die Freigabe des Agenten selbst, also um Zugriffsrechte.
+Sharing legt in Copilot Studio fest, wer deinen Agenten nutzen, bearbeiten oder prüfen darf. Du öffnest es über die drei Punkte rechts oben im Agenten und „Share“. Verwechsle es nicht mit der [Freigabe](README.de.md#freigabe), bei der ein Mensch eine kritische Aktion des Agenten bestätigt. Beim Sharing geht es um die Zugriffsrechte auf den Agenten selbst.
 
-Es gibt zwei Arten. Die Freigabe zum Nutzen gibst du an Einzelpersonen, an Sicherheitsgruppen oder an alle im Unternehmen. Diese Personen dürfen mit dem Agenten chatten, in Teams, in Microsoft Copilot oder auf einer Website mit Anmeldung. Die Freigabe zum Bearbeiten gibst du nur an einzelne Personen. Sie werden Mitautoren, brauchen in der Umgebung die Rolle Environment Maker und sehen in der Liste der Topics, wer gerade woran arbeitet. Konflikte erkennt Copilot Studio beim Speichern. Dazu kommen Rollen für das Zuschauen: „Analytics viewer“ darf die Nutzungsauswertung sehen, „Agent viewer“ darf [Agent Evaluations](#agent-evaluations) ausführen, und wer Transkripte echter Gespräche lesen soll, braucht zusätzlich die Dataverse-Rolle „Bot Transcript Viewer“.
+Es gibt zwei Arten. Chat-Zugriff (chat access) geht an einzelne Personen, an Sicherheitsgruppen oder an alle im Unternehmen. Mitbearbeiten (co-authoring) geht nur an einzelne Maker. Sie dürfen den Agenten bearbeiten, konfigurieren, teilen und veröffentlichen, aber nicht löschen, und sie brauchen die Rolle Environment Maker in der Umgebung. Dazu kommen Rollen zum Zuschauen: „Analytics viewer“, nur für Einzelpersonen, darf die Nutzungsauswertung sehen. „Agent viewer“ darf [Agent Evaluations](#agent-evaluations) ausführen, ohne den Agenten anzufassen. Wer Transkripte echter Gespräche lesen soll, braucht zusätzlich die Dataverse-Rolle „Bot Transcript Viewer“.
 
-Wichtig ist der Zusammenhang mit der [Authentication](#authentication). Die Freigabe zum Nutzen greift nur, wenn der Agent seine Nutzer kennt, also mit „Authenticate with Microsoft“ oder einer manuellen Entra-Anmeldung plus Anmeldepflicht. Bei einem Agenten ohne Anmeldung kann jeder mit dem Link chatten, egal was im Sharing steht. Für den Kanal Teams ist die Freigabe Pflicht, sonst findet niemand die App. Je nach Lizenzmodell müssen die Nutzer außerdem lizenziert sein oder der Verbrauch läuft über Copilot Credits, das klärst du mit deinem Admin.
+Wichtig ist der Zusammenhang mit der [Authentication](#authentication). Chat-Zugriff wirkt nur dann als Grenze, wenn der Agent seine Nutzer kennt, also mit „Authenticate with Microsoft“ oder einer manuellen Entra-Anmeldung mit Anmeldepflicht. Bei einem Agenten ohne Authentifizierung kann jeder mit dem Link chatten, egal was im Sharing steht. Für Teams und Microsoft Copilot ist das Sharing die Voraussetzung: Jemand kann den Agenten über einen Link installieren und trotzdem nicht chatten, wenn er nicht mit ihm geteilt wurde. Und mit allen teilen heißt noch nicht, dass alle ihn sehen. Die Anzeige für das ganze Unternehmen braucht die Genehmigung des Admins im [Kanal](#channels).
 
-Drei Dinge wandern nicht automatisch mit. [Agent Flows](#agent-flows) teilst du separat in Power Automate. Verbindungen zu externen Systemen sind an Personen gebunden, entweder meldet sich jeder Nutzer selbst an oder du nutzt ein Dienstkonto beziehungsweise eine Verbindung auf Umgebungsebene. Und das Sharing selbst wird beim Transport zwischen Umgebungen nicht mitgenommen, in der Zielumgebung vergibst du es neu. Admins können in Managed Environments begrenzen, an wie viele Personen ein Ersteller freigeben darf, und eine Freigabe an alle im Unternehmen kann eine Admin-Zustimmung erfordern.
+Drei Dinge wandern nicht automatisch mit. [Agent Flows](#agent-flows) und Prompts werden getrennt geteilt. Verbindungen zu anderen Systemen hängen an Personen: Entweder meldet sich jeder Nutzer selbst an, oder die IT richtet eine gemeinsame Verbindung ein. Und das Sharing selbst richtest du neu ein, wenn der Agent in eine andere Umgebung wandert. In Managed Environments können Admins begrenzen, wer mit wem teilen darf, zum Beispiel keine Sicherheitsgruppen.
 
-Eine Stolperfalle liegt bei Agenten, deren Tools mit den Anmeldedaten des Erstellers laufen. Jede Person, an die du freigibst, handelt dann mit deinen Rechten. Prüfe vor einer breiten Freigabe, welche Tools so eingestellt sind.
+Eine Stolperfalle betrifft Agenten, deren Tools mit den Anmeldedaten des Erstellers laufen. Jede Person, mit der du teilst, handelt dann mit deinen Rechten. Prüfe vor einem breiten Sharing, welche Tools so eingerichtet sind.
 
-_Typischer Irrtum:_ Ein Agent, der im Teams-App-Store auftaucht, ist nicht automatisch für alle freigegeben. Nur wer im Sharing steht, kann ihn hinzufügen und nutzen.
+_Typischer Irrtum:_ Ein Agent, den jemand in Teams findet oder installieren kann, ist für diese Person nicht automatisch nutzbar. Chatten können nur Personen, die im Sharing enthalten sind.
 
 _Im Alltag:_
 
-> „Kann ich den HR-Agenten einfach an alle im Unternehmen freigeben?“
+> „Kann ich den Audit-Assistenten einfach mit allen im Unternehmen teilen?“
 >
-> „Erst prüfen: Ist die Anmeldung auf Microsoft gestellt und laufen alle Tools mit Nutzeranmeldedaten? Wenn ja, gib ihn an die Gruppe ‚Alle Mitarbeitenden‘ frei. Für Transkripte brauchen nur zwei Leute aus HR die Rolle Bot Transcript Viewer.“
+> „Prüf vorher: Steht die Authentication auf Microsoft und laufen alle Tools mit End user credentials? Dann teile ihn zuerst mit der Sicherheitsgruppe der Abteilung und mach einen Piloten. Mitbearbeiten bleiben nur wir zwei.“
+
+### Microsoft Foundry
+
+Englisch: *Microsoft Foundry*
+
+Microsoft Foundry ist Microsofts Plattform auf Azure für Entwicklerinnen und Entwickler, die Agenten und KI-Anwendungen bauen. Wo [Copilot Studio](#copilot-studio) die Werkstatt für Maker ist, die einen Agenten ohne Programmieren zusammenstellen, ist Foundry die Werkstatt für Softwareteams, die Code schreiben. Die Plattform hieß zuerst Azure AI Studio, dann Azure AI Foundry. Stand Dezember 2026 heißt sie Microsoft Foundry.
+
+Der Modellkatalog (Foundry Models) bietet Tausende Modelle von Microsoft, OpenAI, Anthropic, Meta und anderen, darunter [Open-Source-Modelle](README.de.md#open-source-modell). Der Foundry Agent Service betreibt Agenten: einfache, die aus Anweisungen, einem Modell und Tools bestehen, und gehostete Agenten, bei denen Entwickler eigenen Code mitbringen und Foundry den Betrieb übernimmt. Dazu kommen Azure-Dienste für Suche, Dokumentenverarbeitung und Sprache sowie Werkzeuge für [Evals](README.de.md#evals) und Überwachung.
+
+Wann verlässt ein Anwendungsfall Copilot Studio in Richtung Foundry? Wenn die Plattform im Weg steht. Typische Anzeichen: Die Lösung muss regelmäßig viele Websites durchsuchen, zum Beispiel Behördenseiten in mehreren Ländern. Die Nutzer melden sich ohne Microsoft-Arbeitskonto an, etwa in einem Kundenportal mit eigenem Login. Es braucht ein bestimmtes oder ein nachtrainiertes Modell. Tausende Dokumente sollen in einem Durchgang verarbeitet werden. Oder das Ergebnis ist Software, die Entwickler mit ihren eigenen Werkzeugen versionieren, testen und ausrollen. Solche Vorhaben gibst du an Entwickler ab, und deine Beschreibung des Anwendungsfalls wird zum Auftrag.
+
+Mit dem Wechsel ändern sich zwei Dinge. Abgerechnet wird nach Azure-Verbrauch: Modellnutzung, Suche, Speicher und Hosting kosten nach Nutzung, egal welche Copilot-Lizenzen die Leute haben. Und die Verantwortung verschiebt sich: Sicherheit, [Guardrails](README.de.md#guardrails), Tests und Betrieb liegen bei dem Team, das die Lösung baut.
+
+Foundry und Copilot Studio schließen einander nicht aus. Ein Foundry-Agent lässt sich als [Connected Agent](#child-agents-und-connected-agents) an einen Copilot-Studio-Agenten anbinden, Stand Dezember 2026 in der Vorschau. Entwickler können einen Foundry-Agenten auch in Microsoft Copilot und Teams veröffentlichen. Dort gilt er als [Custom Engine Agent](#custom-engine-agent) und braucht für das ganze Unternehmen die Genehmigung des Admins. Außerdem kann ein Foundry-Agent einen Endpunkt für das [A2A-Protokoll](#a2a-protokoll) anbieten. Ein häufiges Muster: Die schwere Verarbeitung läuft als Code in Foundry, und ein Copilot-Studio-Agent in Teams ist der Ort, an dem die Fachleute die Ergebnisse prüfen und freigeben.
+
+_Typischer Irrtum:_ Foundry ist nicht das bessere Copilot Studio. Es ist ein anderes Werkzeug für ein anderes Team, und die meisten Anwendungsfälle einer Abteilung brauchen es nie.
+
+_Im Alltag:_
+
+> „Wir wollen die Websites der Behörden in zwölf Ländern beobachten und jede Woche eine Zusammenfassung der Änderungen bekommen. Kann ich das in Copilot Studio bauen?“
+>
+> „Das Durchsuchen und die Dokumentenverarbeitung gehören in ein Entwicklerprojekt auf Microsoft Foundry. Was wir selbst bauen können, ist der Agent in Teams, in dem eure Fachleute die Änderungen prüfen.“
 
 ## Kapitel 5: Daten und Sicherheit
 
 ### Microsoft Graph
 
-Microsoft Graph ist die Datenschicht von Microsoft 365. Dort liegen die Inhalte deines Unternehmens und die Verbindungen zwischen ihnen: E-Mails, Dateien in OneDrive und SharePoint, Teams-Chats, Kalender, Besprechungen, Kontakte und die Information, wer mit wem woran arbeitet. [Microsoft Copilot](#microsoft-copilot) holt sich über den Graph Inhalt und Kontext, um Antworten in deinen Arbeitsdaten zu verankern.
+Microsoft Graph ist die Datenschicht von Microsoft 365. Dort liegen die Inhalte deiner Organisation und die Verbindungen zwischen ihnen: E-Mails, Dateien in OneDrive und SharePoint, Teams-Chats, Kalender, Besprechungen, Kontakte und die Information, wer mit wem woran arbeitet. [Microsoft Copilot](#microsoft-copilot) holt sich über den Graph Inhalt und Kontext, um Antworten in deinen Arbeitsdaten zu verankern.
 
-Der Graph speichert nicht nur Dokumente, sondern auch Beziehungen. Er weiß, dass du gestern mit zwei Kolleginnen in einer Besprechung warst, dass dir danach eine Datei geschickt wurde und dass du diese Datei noch nicht geöffnet hast. Genau diese Verknüpfungen machen Copilot nützlich. Wenn du fragst „Was habe ich zum Projekt Nordlicht verpasst?“, sucht Copilot im Graph nach Mails, Chats und Dateien zu diesem Projekt und setzt daraus eine Antwort zusammen. Das ist [Grounding](README.de.md#grounding): Das Sprachmodell bekommt deine echten Daten mit, statt zu raten.
+Der Graph speichert nicht nur Dokumente, sondern auch Beziehungen. Er weiß, wer mit wem in einer Besprechung war und welche Datei danach verschickt wurde. Diese Verknüpfungen machen Copilot nützlich. Wenn du fragst „Was habe ich zum Audit bei Huber verpasst?“, sucht Copilot im Graph nach Mails, Chats und Dateien zu diesem Audit und setzt daraus eine Antwort zusammen. Das ist [Grounding](README.de.md#grounding): Das Sprachmodell bekommt deine echten Daten mit, statt zu raten.
 
-Wichtig ist, was der Graph nicht tut. Er hebt keine Rechte auf. Jede Anfrage läuft im Namen der Person, die sie stellt, und liefert nur Inhalte, die diese Person ohnehin öffnen dürfte. Copilot sieht also nicht mehr als du, aber es findet schneller, was du theoretisch sehen könntest. Warum das zum Problem werden kann, erklärt der Eintrag Oversharing.
+Wichtig ist, was der Graph nicht tut. Er hebt keine Rechte auf. Jede Anfrage läuft im Namen der Person, die sie stellt, und liefert nur Inhalte, die diese Person ohnehin öffnen dürfte. Das heißt [Security Trimming](#security-trimming). Copilot sieht also nicht mehr als du, aber es findet schneller, was du theoretisch sehen könntest. Warum das zum Problem werden kann, erklärt der Eintrag [Oversharing](#oversharing).
 
-Drei Begriffe werden oft vermischt. Der Graph ist der Datenbestand. Der [Semantische Index](#semantischer-index) ist die Suchschicht darüber, die nach Bedeutung statt nur nach Wörtern sucht. Work IQ heißt die neuere Schicht, über die Agenten auf Daten und Werkzeuge im Graph zugreifen. Für den Alltag reicht: Ohne Graph kennt Copilot deine Arbeit nicht.
+Drei Begriffe werden oft vermischt. Der Graph ist der Datenbestand. Der [Semantische Index](#semantischer-index) ist die Suchschicht darüber, die nach Bedeutung statt nur nach Wörtern sucht. Work IQ nennt Microsoft die Intelligenzschicht über beiden. Sie verbindet den Graph mit Geschäftsdaten aus Dynamics 365 und Power Platform und mit angebundenen Systemen, und Copilot und Agenten nutzen sie, um aus deinen Arbeitsdaten Schlüsse zu ziehen. Stand Dezember 2026 spricht Microsofts Dokumentation von „Microsoft Graph und Work IQ“ in einem Atemzug, und im Chat gibt es eine Work-IQ-Schaltfläche, siehe [Work-Grounding und Web-Grounding](#work-grounding-und-web-grounding).
 
-Das Grounding im Graph ist an die Lizenz gebunden. Stand Oktober 2026 bekommt nur die Premium-Lizenz automatischen Zugriff auf Graph-Daten. In Copilot Chat ohne Premium musst du Dateien selbst hochladen oder geöffnete Inhalte nutzen. Details stehen unter Copilot Premium und Basic. Daten aus Systemen außerhalb von Microsoft 365, etwa einem Ticketsystem oder einem Wiki, kommen über [Copilot Connectors](#copilot-connectors) in den Graph und werden dort mit ihren Zugriffsrechten indexiert.
+Das Grounding im Graph ist an die Lizenz gebunden. Stand Dezember 2026 gibt nur die Lizenz Microsoft 365 Copilot (Premium) Copilot automatischen Zugriff auf deine Arbeitsdaten. Ohne sie lädst du Dateien selbst hoch, arbeitest mit dem gerade geöffneten Inhalt oder nutzt einen Agenten, den deine Organisation nach Verbrauch bezahlt, siehe [Copilot-Lizenzen](#copilot-lizenzen). Daten aus anderen Systemen, etwa einem Ticketsystem oder einem Wiki, kommen über [Copilot Connectors](#copilot-connectors) in den Graph und werden dort mit ihren Zugriffsrechten indexiert.
 
 _Typischer Irrtum:_ Viele glauben, Copilot durchsuche „das Internet der Firma“ und finde dort alles. Tatsächlich sieht es nur den Graph, und darin nur das, was für dich freigegeben ist.
 
@@ -931,17 +1080,17 @@ _Im Alltag:_
 
 Englisch: *Semantic Index*
 
-Der semantische Index ist eine Suchschicht, die Microsoft automatisch über die Daten in [Microsoft Graph](#microsoft-graph) legt. Er sorgt dafür, dass [Microsoft Copilot](#microsoft-copilot) Inhalte nach Bedeutung findet und nicht nur nach exakten Wörtern. Fragst du nach „Kündigungsfrist“, findet er auch ein Dokument, in dem nur „Vertragsende nach drei Monaten“ steht.
+Der semantische Index ist eine Suchschicht, die Microsoft automatisch über die Daten in [Microsoft Graph](#microsoft-graph) legt. Er sorgt dafür, dass [Microsoft Copilot](#microsoft-copilot) Inhalte nach Bedeutung findet und nicht nur nach exakten Wörtern. Fragst du nach „Kündigungsfrist“, findet er auch ein Dokument, in dem nur „Vertragsende nach drei Monaten“ steht. Microsofts Dokumentation spricht inzwischen meist von „Semantic Indexing“.
 
 Technisch arbeitet der Index mit [Embeddings](README.de.md#embeddings): Texte werden in Zahlenreihen übersetzt, und ähnliche Inhalte liegen in diesem Zahlenraum nahe beieinander. Dazu kommt die klassische Wortsuche. Beides zusammen liefert das Material, das Copilot vor dem Sprachmodell in den Prompt einbaut. Das Muster dahinter heißt [RAG](README.de.md#rag): erst suchen, dann antworten.
 
 Es gibt zwei Ebenen. Der Nutzer-Index umfasst dein persönliches Arbeitsumfeld: dein Postfach, deine Dateien, Dokumente, in denen du erwähnt wirst. Der Tenant-Index umfasst organisationsweit Dateien auf SharePoint, die für mehrere Personen zugänglich sind, sowie Daten aus [Copilot Connectors](#copilot-connectors). Indexiert werden unter anderem Word, PowerPoint, PDF, OneNote und SharePoint-Seiten. Neue Mails erscheinen fast sofort, neue SharePoint-Dokumente in der Regel innerhalb eines Tages.
 
-Der Index ändert keine Rechte. Er merkt sich zu jedem Inhalt, wer ihn sehen darf, und liefert dir nur Treffer, die du ohnehin öffnen könntest. Ein Link „Jeder in der Organisation“ bringt eine Datei auch nicht automatisch in den Tenant-Index. Erst wenn du den Link öffnest, landet sie in deinem Nutzer-Index. Wo Inhalte trotzdem zu breit sichtbar sind, liegt das an den Freigaben, nicht am Index, siehe Oversharing.
+Der Index ändert keine Rechte. Er merkt sich zu jedem Inhalt, wer ihn sehen darf, und liefert dir nur Treffer, die du ohnehin öffnen könntest, siehe [Security Trimming](#security-trimming). Ein Link „Jeder in der Organisation“ bringt eine Datei auch nicht automatisch in den Tenant-Index. Erst wenn du den Link öffnest, landet sie in deinem Nutzer-Index. Wo Inhalte trotzdem zu breit sichtbar sind, liegt das an den Freigaben, nicht am Index, siehe [Oversharing](#oversharing).
 
-Für Admins wichtig: Der semantische Index lässt sich nicht abschalten, laut Microsoft ist er Teil der Microsoft-365-Suche. Einzelne Sites nimmst du heraus, indem du sie aus den Suchergebnissen ausschließt oder Restricted Content Discovery einsetzt. Gespeichert wird der Index in der Region, in der auch Postfach oder Site liegen, für Kunden der [EU Data Boundary](#eu-data-boundary) also in der EU.
+Für Admins wichtig: Der semantische Index lässt sich nicht abschalten, laut Microsoft ist er Teil der Microsoft-365-Suche. Eine Site, die aus den Suchergebnissen ausgeschlossen wird, fällt auch aus dem Index. Mit Restricted Content Discovery bleibt eine Site indexiert, erscheint aber nicht mehr in der organisationsweiten Suche und in Copilot-Antworten. Gespeichert wird der Index in der Region von Postfach oder Site, für Kunden der [EU Data Boundary](#eu-data-boundary) also in der EU.
 
-Seit 2026 spricht Microsoft zusätzlich von Work IQ als Schicht, über die Agenten auf Daten, Kontext und Werkzeuge im Graph zugreifen. Stand Oktober 2026 ist der semantische Index weiterhin der Begriff für die Suche selbst, Work IQ eher der Überbegriff für den Zugriff von Agenten.
+Auch Agenten können den Index nutzen. In [Copilot Studio](#copilot-studio) heißt die Einstellung „Tenant graph grounding with semantic search“. Sie verbessert Antworten aus SharePoint-[Knowledge](#knowledge) und setzt eine Lizenz Microsoft 365 Copilot im Tenant voraus. Für Nutzer ohne diese Lizenz wird sie in [Copilot Credits](#copilot-credits) abgerechnet.
 
 _Typischer Irrtum:_ Viele denken, Copilot lese bei jeder Frage alle Dateien der Firma. Tatsächlich fragt es den Index und bekommt nur eine Handvoll passender Ausschnitte.
 
@@ -955,41 +1104,127 @@ _Im Alltag:_
 
 Englisch: *Work Grounding and Web Grounding*
 
-Work-Grounding und Web-Grounding sind die beiden Quellen, aus denen [Microsoft Copilot](#microsoft-copilot) eine Antwort speist. Beim Work-Grounding holt Copilot Inhalte aus [Microsoft Graph](#microsoft-graph), also aus deinen Mails, Dateien, Chats und Besprechungen. Beim Web-Grounding schickt es eine Suchanfrage an Bing und nutzt aktuelle Webseiten. Was [Grounding](README.de.md#grounding) grundsätzlich bedeutet, erklärt der Hauptbegriff.
+Work-Grounding und Web-Grounding sind die beiden Arten von [Grounding](README.de.md#grounding), aus denen [Microsoft Copilot](#microsoft-copilot) eine Antwort speist. Beim Work-Grounding holt Copilot Inhalte aus deinen Arbeitsdaten: Mails, Dateien, Chats und Besprechungen in [Microsoft Graph](#microsoft-graph), aufbereitet von der Schicht, die Microsoft Work IQ nennt. Beim Web-Grounding schickt es eine Suchanfrage an Bing und nutzt aktuelle Webseiten.
 
-In [Microsoft Copilot Chat](#microsoft-copilot-chat) siehst du beides als Modi „Arbeit“ und „Web“. Im Arbeitsmodus antwortet Copilot aus Firmendaten und kann zusätzlich das Web dazunehmen, wenn der Schalter für Webinhalte an ist. Im Webmodus arbeitet es nur mit öffentlichen Quellen und ohne Zugriff auf deine Daten. In der Antwort trennt Copilot die Herkunft in Abschnitte wie „Aus den Daten deines Unternehmens“ und „Aus dem Web“, jeweils mit Quellenangaben.
+Die Schalter haben sich geändert. Früher hatte [Microsoft Copilot Chat](#microsoft-copilot-chat) zwei Reiter, „Arbeit“ und „Web“. Stand Dezember 2026 hat Microsoft sie durch eine einzige Work-IQ-Schaltfläche oben im Chat ersetzt. Ist Work IQ an, darf Copilot deine Arbeitsdaten nutzen, zusätzlich zum Web und zu deinen Anhängen. Ist Work IQ aus, antwortet es aus dem Web und aus dem, was du anhängst, und kennt weiterhin dein Profil und deine gespeicherten Vorlieben. Mit der Lizenz Microsoft 365 Copilot (Premium) ist die Schaltfläche standardmäßig an. Ohne diese Lizenz gibt es kein Work-Grounding zum Einschalten, siehe [Copilot-Lizenzen](#copilot-lizenzen). Die Umstellung wird noch ausgerollt.
 
-Die beiden Wege sind technisch getrennt. Web-Grounding ändert keine Berechtigungen in Microsoft 365. Und es schickt nicht deinen ganzen Prompt ins Web: Copilot erzeugt aus deiner Frage eine kurze Suchanfrage aus wenigen Wörtern. Dateien, E-Mails, hochgeladene Dokumente und deine Nutzerkennung gehen nicht an Bing. In Copilot Chat kannst du die tatsächlich gesendeten Suchanfragen nachlesen.
+Web-Grounding ändert keine Berechtigungen in Microsoft 365. Und es schickt nicht deinen ganzen Prompt ins Web: Copilot erzeugt aus deiner Frage eine kurze Suchanfrage. Ganze Dateien, E-Mails und deine Nutzerkennung gehen nicht an Bing. In Copilot Chat stehen die tatsächlich gesendeten Suchanfragen 24 Stunden lang bei den Quellen einer Antwort.
 
-Trotzdem gelten für Websuchen andere Regeln als für Firmendaten. Laut Microsoft fallen sie nicht unter die Datenschutzvereinbarung für Microsoft 365 und nicht unter die [EU Data Boundary](#eu-data-boundary). Microsoft sagt zu, Suchanfragen nicht für Werbung und nicht zum Training von Modellen zu nutzen. Für Unternehmen mit strengen Vorgaben ist das dennoch ein Grund, genau hinzusehen.
+Trotzdem gelten für Websuchen andere Regeln als für Firmendaten. Laut Microsoft fallen sie nicht unter die Datenschutzvereinbarung (Data Protection Addendum) und nicht unter die [EU Data Boundary](#eu-data-boundary). Microsoft sagt zu, Suchanfragen nicht für Werbung und nicht zum Training von Modellen zu nutzen.
 
-Admins steuern das Web-Grounding über eine Richtlinie mit drei Stufen: Web an, Web aus, oder Web nur im Webmodus und in Copilot Chat, aber nicht im Arbeitsmodus. Ohne Richtlinie ist Web-Grounding an. Zusätzlich lassen sich einzelne Domänen von der Websuche ausschließen. Du selbst findest in den Einstellungen den Schalter „Webinhalte“, der geräteübergreifend gilt.
+Admins steuern das Web-Grounding über die Richtlinie „Allow web search in Copilot“. Sie hat drei Stufen: an, aus, oder nur dort aus, wo Copilot mit deinen Arbeitsdaten arbeitet. Die Richtlinie verwendet noch die alten Namen Work mode und Web mode. Ohne Richtlinie ist die Websuche an. Deinen eigenen Schalter findest du in den Einstellungen der Copilot-App unter Personalisierung, Erweitert. Hat der Admin die Websuche abgeschaltet, ist er ausgegraut.
 
-Im Alltag gilt: Fragen zu Projekten, Personen und Dokumenten gehören in den Arbeitsmodus. Fragen nach aktuellen Gesetzen, Marktpreisen oder Nachrichten brauchen das Web. Die Kombination hilft bei Aufgaben wie „Vergleiche unser Angebot mit den öffentlichen Preisen des Wettbewerbers“. Prüfe Webquellen wie bei jeder [Websuche](README.de.md#websuche), bevor du sie weitergibst.
+Ein [Maker](#maker) entscheidet in Copilot Studio dieselben zwei Dinge pro Agent: Quellen unter [Knowledge](#knowledge) für Arbeitsdaten und die Einstellung „Web Search“ für das öffentliche Web.
 
-_Typischer Irrtum:_ Viele glauben, im Arbeitsmodus bleibe alles im Haus. Solange der Webschalter an ist, kann Copilot für dieselbe Frage auch eine Suchanfrage an Bing schicken.
+_Typischer Irrtum:_ Viele glauben, mit eingeschaltetem Work IQ bleibe alles im Haus. Solange die Websuche erlaubt ist, kann Copilot trotzdem eine Suchanfrage an Bing schicken.
 
 _Im Alltag:_
 
-> „Copilot soll mir die neue Reisekostenpauschale nennen. Warum zeigt es mir zuerst unsere alte Richtlinie?“
+> „Ich habe Copilot gefragt, was die aktuelle Ausgabe der Norm verlangt, und es zitiert unsere interne Checkliste von vor zwei Jahren.“
 >
-> „Weil du im Arbeitsmodus bist und die Richtlinie auf SharePoint liegt. Schalte Webinhalte dazu oder frag im Webmodus, dann bekommst du den aktuellen Satz aus einer öffentlichen Quelle.“
+> „Work IQ ist an, also hat es zuerst die Checkliste auf SharePoint gefunden. Frag ausdrücklich nach der öffentlichen Quelle oder schalte Work IQ für diese Frage aus. Und prüf die Webquelle, bevor du sie zitierst.“
+
+### Security Trimming
+
+Englisch: *Security Trimming*
+
+Security Trimming bedeutet, dass eine Suche nur liefert, was die fragende Person öffnen darf. Alles andere wird aus dem Ergebnis herausgeschnitten, bevor es das Sprachmodell erreicht, und zwar stillschweigend, als gäbe es die Inhalte nicht. So arbeitet die Suche in Microsoft 365, und [Microsoft Copilot](#microsoft-copilot) und Agenten aus [Copilot Studio](#copilot-studio) bauen darauf auf.
+
+Die Mechanik: Wenn du eine Frage stellst, läuft die Suche in [Microsoft Graph](#microsoft-graph) mit deiner Identität. Treffer, für die du kein Leserecht hast, werden entfernt, und nur der Rest geht als [Grounding](README.de.md#grounding) an das Modell. Deshalb können zwei Kolleginnen demselben Agenten dieselbe Frage stellen und verschiedene Antworten bekommen. Bleibt nichts übrig, sagt der Agent nicht „Zugriff verweigert“. Er sagt, er habe nichts gefunden, oder er antwortet mit „I'm not sure how to help with that“.
+
+Bei einem Agenten mit SharePoint als [Knowledge](#knowledge) funktioniert das nur, wenn der Agent weiß, wer fragt. Die Einstellung unter [Authentication](#authentication) muss „Authenticate with Microsoft“ sein, das ist der Standard. Mit „No authentication“ bekommt der Agent aus SharePoint gar nichts. Für Dateien, die du von deinem Rechner in den Agenten hochlädst, gilt das Trimming nicht. Sie werden kopiert, und alle, die den Agenten nutzen dürfen, bekommen Antworten daraus.
+
+Security Trimming hat drei Grenzen. Es folgt den Rechten, wie sie sind, nicht wie sie sein sollten: Eine Datei, die für die ganze Organisation freigegeben ist, passiert den Filter bei allen, siehe [Oversharing](#oversharing). Es betrifft Wissen, nicht Aktionen: Ein Tool oder Trigger, der mit den Zugangsdaten des Makers läuft, handelt für alle Nutzer mit den Rechten des Makers. Und es schützt die Antwort nicht mehr, sobald sie gegeben ist. Wer sie in einen großen Gruppenchat kopiert, verursacht den [Datenabfluss](README.de.md#datenabfluss) von Hand.
+
+Für dich als [Maker](#maker): Du kannst jede Quelle öffnen, also sieht dein eigener Test immer gut aus. Teste zusätzlich mit dem Konto einer Kollegin oder eines Kollegen, am besten mit ganz normalen Rechten. Findet der Agent für sie nichts, prüf zuerst, ob sie die Datei in SharePoint öffnen können. Erzählt der Agent ihnen zu viel, korrigiere die Freigabe der Site, nicht den Agenten.
+
+_Typischer Irrtum:_ „Der Agent durchsucht nur die Bibliothek unseres Teams, also bekommt nur unser Team diese Antworten.“ Wer eine Antwort bekommt, entscheiden die Rechte an jeder einzelnen Datei und die Freigabe des Agenten, nicht die Person, die ihn gebaut hat.
+
+_Im Alltag:_
+
+> „Mir beantwortet der Audit-Assistent jede Frage, aber meine Kollegin im Labor bekommt nur ‚I'm not sure how to help with that‘.“
+>
+> „Das ist Security Trimming. Sie hat kein Leserecht auf die Bibliothek mit den Checklisten, für sie gibt es die Dateien also nicht. Bitte den Site-Besitzer, ihre Gruppe aufzunehmen, und teste dann noch einmal mit ihrem Konto.“
+
+### Oversharing
+
+Oversharing bedeutet, dass Inhalte für mehr Personen zugänglich sind, als es nötig wäre. Typische Ursachen: ein Link „Jeder in der Organisation“, eine Teams-Gruppe mit hunderten Mitgliedern, eine alte Projektsite ohne Besitzer oder eine Bibliothek, bei der jemand vor Jahren die Rechtevererbung aufgehoben hat. Solange niemand danach sucht, fällt das nicht auf. [Microsoft Copilot](#microsoft-copilot) ändert das.
+
+Der Grund liegt im Berechtigungsmodell. Copilot zeigt dir nur Inhalte, auf die du mindestens Leserechte hast. Jede Anfrage läuft in deinem Sicherheitskontext, und der [Semantische Index](#semantischer-index) liefert nur Treffer, die du ohnehin öffnen dürftest. Das ist [Security Trimming](#security-trimming). Copilot hebt also keine Rechte auf und erfindet keine Zugänge. Aber es findet in Sekunden, was früher nur fand, wer gezielt in der richtigen Site gesucht hätte. Fragt eine Mitarbeiterin „Wie viel verdient mein Teamleiter?“ und liegt eine Gehaltsliste auf einer Site mit Jeder-Link, liefert Copilot die Antwort. Microsoft formuliert es so: Generative KI verstärkt das Risiko von Oversharing, weil sie Inhalte schnell und von sich aus auffindbar macht.
+
+Deshalb ist Oversharing ein zentrales Risiko bei der Einführung von Copilot. Nicht, weil Copilot unsicher wäre, sondern weil es die Freigabepraxis der vergangenen Jahre sichtbar macht.
+
+Admins haben für das Aufräumen gestufte Werkzeuge. Kurzfristig hält Restricted Content Discovery heikle Sites aus Copilot-Antworten heraus, während die Rechte geprüft werden. Mittelfristig zeigen die Berichte von SharePoint Advanced Management die Problemstellen, und Site-Besitzer prüfen ihre Freigaben. Langfristig schützen [Sensitivity Labels](#sensitivity-labels) und [DLP](#dlp) sensible Dateien unabhängig davon, wo sie liegen. Das Copilot-Sicherheits-Dashboard im Microsoft 365 Admin Center fasst den Stand zusammen.
+
+Als [Maker](#maker) kannst du Oversharing selbst erzeugen. Dateien, die du als [Knowledge](#knowledge) in einen Agenten hochlädst, werden kopiert, und alle, für die der Agent freigegeben ist, bekommen Antworten daraus, egal welche Rechte am Original hingen. Lade also nur hoch, was die ganze Zielgruppe lesen darf, und halte das [Sharing](#sharing) des Agenten so eng, wie sein Inhalt es verlangt.
+
+Auch als Nutzer trägst du bei. Teile Dateien mit bestimmten Personen statt mit „Jeder“. Prüfe bei alten Sites, ob sie noch jemand braucht. Und wenn Copilot dir etwas zeigt, das du eigentlich nicht sehen solltest, melde es, statt es zu nutzen. Der Eintrag [Datenabfluss](README.de.md#datenabfluss) beschreibt, was passiert, wenn solche Inhalte das Haus verlassen.
+
+_Typischer Irrtum:_ Viele glauben, Copilot sei schuld, wenn vertrauliche Daten auftauchen. Die Freigabe war schon vorher falsch, Copilot hat sie nur schneller gefunden.
+
+_Im Alltag:_
+
+> „Copilot hat mir eben die Bonusliste der Geschäftsführung zusammengefasst. Ich habe gar nicht danach gesucht.“
+>
+> „Dann liegt die Datei irgendwo mit einem Jeder-Link. Schick mir den Link, ich informiere den Site-Besitzer und die IT. Und bitte nicht weiterleiten.“
+
+### Sensitivity Labels
+
+Englisch: *Sensitivity Labels*
+
+Sensitivity Labels (Vertraulichkeitsbezeichnungen) sind Markierungen wie „Öffentlich“, „Intern“ oder „Streng vertraulich“, die du an Dateien, E-Mails, Teams und SharePoint-Sites hängst. Sie kommen aus Microsoft Purview Information Protection. Ein Label kann nur kennzeichnen oder zusätzlich schützen: mit Wasserzeichen, Kopfzeile oder Verschlüsselung, die festlegt, wer den Inhalt öffnen, bearbeiten oder kopieren darf. Was [Vertraulichkeit](README.de.md#vertraulichkeit) im Umgang mit KI grundsätzlich bedeutet, erklärt der Hauptbegriff.
+
+In [Microsoft Copilot](#microsoft-copilot) wirken Labels an drei Stellen. Erstens bei der Verschlüsselung: Copilot kann einen geschützten Inhalt nur verarbeiten, wenn du selbst die Rechte „Anzeigen“ und „Extrahieren“ hast. Fehlt das Extrahieren-Recht, gibt Copilot nichts aus der Datei wieder. Zweitens bei der Anzeige: In Copilot Chat siehst du neben jeder zitierten Datei ihr Label, und die Antwort selbst trägt das strengste Label aller Quellen. Drittens bei der Vererbung: Erstellst du in Word, PowerPoint oder Outlook mit Copilot etwas aus einer gelabelten Datei, übernimmt das neue Dokument das Label samt Schutz.
+
+Bei [Agenten](README.de.md#agent) entscheiden Labels, was als Wissen taugt. Im [Agent Builder in Copilot](#agent-builder-in-copilot) geben hochgeladene Dateien ihr strengstes Label an den Agenten weiter, und wer dafür das Extrahieren-Recht nicht hat, kann den Agenten nicht nutzen. In [Copilot Studio](#copilot-studio) lassen sich Dateien, die durch ein Label verschlüsselt oder mit einem Passwort geschützt sind, Stand Dezember 2026 nicht als hochgeladenes [Knowledge](#knowledge) verwenden. Die Falle dabei: So eine Datei kann trotzdem den Status „Ready“ zeigen und liefert dann einfach nie eine Antwort. Mit SharePoint als Quelle werden Labels pro Nutzer beachtet, verschlüsselte und passwortgeschützte Dateien liefern aber in der Regel ebenfalls nichts. Labels, die nur kennzeichnen, sind davon nicht betroffen. Wenn dein Agent ein Dokument ignoriert, prüf zuerst das Label, bevor du die Instructions umschreibst.
+
+Ein Label allein nimmt eine Datei nicht aus Copilot heraus. Wenn deine Organisation will, dass „Streng vertraulich“ gar nicht erst als Quelle dient, braucht es eine Regel in [DLP](#dlp), die auf das Label reagiert. Labels liefern die Klassifizierung, DLP die Durchsetzung. Zusammen sind sie der dauerhafte Weg gegen [Oversharing](#oversharing), weil der Schutz an der Datei hängt und nicht am Ablageort.
+
+Als Nutzer gilt: Setz Labels bewusst. Und wenn in einer Copilot-Antwort ein Label „Vertraulich“ auftaucht, überleg kurz, bevor du sie in einen Chat mit vielen Leuten kopierst.
+
+_Typischer Irrtum:_ Viele glauben, ein Label „Vertraulich“ verstecke die Datei vor Copilot. Ohne Verschlüsselung oder DLP-Regel ist sie weiterhin eine Quelle, nur eben markiert.
+
+_Im Alltag:_
+
+> „Copilot hat mir einen Entwurf aus der Vorstandsvorlage gebaut, und jetzt steht auf meinem Dokument ‚Streng vertraulich‘. Kann ich das entfernen?“
+>
+> „Das Label wurde vererbt, weil die Quelle so markiert ist. Lass es dran. Wenn dein Text nichts Vertrauliches mehr enthält, kannst du es herunterstufen, musst das aber unter Umständen begründen.“
+
+### DLP
+
+Englisch: *Data Loss Prevention*
+
+DLP (Data Loss Prevention, deutsch: Verhinderung von Datenverlust) steht für Regeln, die verhindern, dass vertrauliche Inhalte an Orte gelangen, an die sie nicht gehören. Rund um Copilot begegnet dir der Begriff an zwei Stellen, die leicht verwechselt werden. Microsoft Purview DLP legt fest, welche Inhalte [Microsoft Copilot](#microsoft-copilot) verarbeiten darf. Data Policies (Datenrichtlinien) im Power Platform Admin Center legen fest, woraus ein Agent in [Copilot Studio](#copilot-studio) gebaut werden darf.
+
+Zuerst Purview. Dort gibt es einen eigenen Richtlinienort, der Stand Dezember 2026 „Microsoft Copilot, Copilot Chat, and Copilot Cowork“ heißt. Eine Richtlinie besteht aus Bedingung und Aktion. Die wichtigste Bedingung ist „Inhalt trägt ein bestimmtes Sensitivity Label“, die Aktion „Copilot am Verarbeiten des Inhalts hindern“. Eine Datei mit dem Label „Streng vertraulich“ taucht dann vielleicht noch in den Quellenangaben auf, ihr Inhalt fließt aber nicht in die Antwort ein, und in Word, Excel oder PowerPoint sind die Copilot-Funktionen für sie abgeschaltet. Agenten mit SharePoint-Wissen folgen derselben Regel. Wie Labels funktionieren, steht unter [Sensitivity Labels](#sensitivity-labels). Andere Regeln schauen auf deinen Prompt: Enthält er einen sensiblen Informationstyp, etwa eine Kreditkartennummer, kann die Richtlinie die Websuche sperren oder, in der Vorschau, die ganze Antwort. Ebenfalls in der Vorschau ist eine Regel, die E-Mails externer Absender vom [Grounding](README.de.md#grounding) ausschließt, als Schutz gegen [Prompt Injection](README.de.md#prompt-injection). Eine Lücke: Dateien, die du im Chat hochlädst, werden nicht gescannt, nur der getippte Prompt.
+
+Nun die Data Policies. Ein Admin sortiert Connectors pro [Environment](#environments-und-solutions) in die Gruppen Business, Non-business und Blocked. In Copilot Studio zählt fast alles als Connector: jeder [Power Platform Connector](#power-platform-connectors), der als Tool dient, Wissensquellen wie hochgeladene Dokumente oder SharePoint, die [Channels](#channels), Event Trigger, HTTP-Anfragen und der Chat ohne Anmeldung. Als [Maker](#maker) siehst du das Ergebnis direkt. Ein gesperrter Connector, eine gesperrte Quelle oder ein gesperrter Channel ist ausgegraut, und wenn du mit der Maus darüberfährst, steht dort der Grund. Verstößt ein bestehender Agent gegen eine Richtlinie, scheitert das Veröffentlichen mit einem Fehlerbanner, dessen Details die Regel nennen. Das ist kein Fehler im System. Schick die Details an deinen Admin und frag, ob es eine freigegebene Alternative oder ein anderes Environment für deinen Anwendungsfall gibt.
+
+Beides ersetzt keine saubere Berechtigungspflege. Was eine Person ohne Copilot öffnen darf, darf sie in der Regel weiterhin öffnen, siehe [Oversharing](#oversharing).
+
+_Typischer Irrtum:_ „DLP prüft alles, was ich Copilot gebe.“ Hochgeladene Dateien werden nicht gescannt. Was du hochladen darfst, entscheiden weiterhin du und die Regeln deiner Organisation.
+
+_Im Alltag:_
+
+> „Ich will meinen Agenten in Teams veröffentlichen, aber der Channel ist ausgegraut.“
+>
+> „Fahr mit der Maus darüber. Wenn dort eine Data Policy steht, hat der Admin diesen Channel für das Environment gesperrt. Schick ihm den Namen der Richtlinie und deinen Anwendungsfall und frag, welches Environment dafür gedacht ist.“
 
 ### Enterprise Data Protection
 
 Englisch: *Enterprise Data Protection*
 
-Enterprise Data Protection (EDP, deutsch: Unternehmensdatenschutz) ist der Sammelbegriff für die Schutzzusagen, die Microsoft für Prompts und Antworten in [Microsoft Copilot](#microsoft-copilot) und [Microsoft Copilot Chat](#microsoft-copilot-chat) gibt. Kurz gesagt: Deine Eingaben in Copilot werden so behandelt wie deine E-Mails in Exchange und deine Dateien in SharePoint. Dieselben Verträge, dieselbe Verschlüsselung, dieselben Richtlinien. Früher hieß das Ganze Commercial Data Protection, aus der Zeit von Bing Chat Enterprise.
+Enterprise Data Protection (EDP, deutsch: Unternehmensdatenschutz) ist der Sammelbegriff für die Schutzzusagen, die Microsoft für Prompts und Antworten in [Microsoft Copilot](#microsoft-copilot) und [Microsoft Copilot Chat](#microsoft-copilot-chat) gibt. Kurz gesagt: Deine Eingaben in Copilot werden so behandelt wie deine E-Mails in Exchange und deine Dateien in SharePoint. Früher hieß das Ganze Commercial Data Protection.
 
-EDP gilt automatisch, sobald du dich mit deinem Firmenkonto (Microsoft Entra) anmeldest. Ein Admin muss nichts einschalten. In der Oberfläche erkennst du es am grünen Schild-Symbol und am Hinweis „Work“. Fehlt das Schild, bist du vermutlich mit einem privaten Konto angemeldet, und dann gelten die Verbraucherbedingungen, nicht EDP.
+EDP gilt automatisch, sobald du dich mit deinem Firmenkonto (Microsoft Entra) anmeldest. In Copilot Chat erkennst du es am grünen Schild oben im Fenster. Fehlt das Schild, bist du vermutlich mit einem privaten Konto angemeldet, und dann gelten die Verbraucherbedingungen, nicht EDP.
 
-Microsoft fasst EDP in fünf Zusagen zusammen. Erstens: Die Daten sind gesichert, verschlüsselt bei der Übertragung und im Ruhezustand, und logisch von anderen Kunden getrennt. Zweitens: Die Daten sind privat, es gelten das Data Protection Addendum, die DSGVO und die [EU Data Boundary](#eu-data-boundary). Drittens: Deine Zugriffsrechte und Richtlinien gelten auch in Copilot, also Berechtigungen, Sensitivity Labels, Aufbewahrung und Audit. Viertens: Du bist gegen KI-Risiken abgesichert, durch Filter für schädliche Inhalte, Schutz vor Prompt Injection und das Customer Copyright Commitment. Fünftens, und das fragen die meisten zuerst: Deine Prompts, Antworten und Firmendaten werden nicht zum Training der Sprachmodelle verwendet. Das gilt auch gegenüber OpenAI und Anthropic, deren Modelle Microsoft als Subprozessoren unter denselben Vertragsbedingungen einsetzt.
+Microsoft fasst EDP in fünf Zusagen zusammen. Erstens: Die Daten sind gesichert, verschlüsselt bei der Übertragung und im Ruhezustand, und von anderen Kunden getrennt. Zweitens: Die Daten sind privat, es gelten das Data Protection Addendum, die DSGVO und die [EU Data Boundary](#eu-data-boundary). Drittens: Deine Zugriffsrechte und Richtlinien gelten auch in Copilot, also Berechtigungen, [Sensitivity Labels](#sensitivity-labels), Aufbewahrung und Audit. Viertens: Du bist gegen KI-Risiken abgesichert, durch Filter für schädliche Inhalte, Schutz vor Prompt Injection und das Customer Copyright Commitment. Fünftens: Deine Prompts, Antworten und Arbeitsdaten werden nicht zum Training der Sprachmodelle verwendet. Das gilt auch für die Modelle von OpenAI und Anthropic, die Microsoft unter denselben Vertragsbedingungen betreibt.
 
-Die Kehrseite der Nachvollziehbarkeit: Mit EDP werden Prompts und Antworten im Tenant gespeichert und stehen für Audit, eDiscovery und Aufbewahrungsrichtlinien zur Verfügung. Deine Chats sind also vor Microsoft und vor Dritten geschützt, nicht aber vor den Compliance-Werkzeugen deines eigenen Unternehmens. Hochgeladene Dateien liegen in deinem OneDrive in einem eigenen Ordner.
+Die Kehrseite: Mit EDP werden Prompts und Antworten im Tenant gespeichert und stehen für Audit, eDiscovery und Aufbewahrungsrichtlinien zur Verfügung. Deine Chats sind also vor Microsoft und vor Dritten geschützt, nicht aber vor den Compliance-Werkzeugen deiner eigenen Organisation. Hochgeladene Dateien liegen in deinem OneDrive.
 
-Zwei Fußnoten sind wichtig. Websuchanfragen, die Copilot an Bing schickt, fallen nicht unter die EU Data Boundary. Und EDP schützt deine Daten gegenüber dem Anbieter, es verhindert nicht, dass du selbst etwas aus einer Antwort kopierst und per Mail an die falsche Person schickst. Gegen diese Art von [Datenabfluss](README.de.md#datenabfluss) helfen DLP und gesunder Menschenverstand.
+Drei Fußnoten sind wichtig. Websuchanfragen, die Copilot an Bing schickt, fallen nicht unter das Data Protection Addendum und nicht unter die EU Data Boundary, auch wenn Microsoft für sie eigene Zusagen macht. Agenten können eigene Bedingungen mitbringen, etwa wenn ein Connector Daten an ein System außerhalb von Microsoft schickt. Und EDP schützt deine Daten gegenüber dem Anbieter. Es verhindert nicht, dass du selbst etwas aus einer Antwort kopierst und per Mail an die falsche Person schickst. Gegen diese Art von [Datenabfluss](README.de.md#datenabfluss) helfen [DLP](#dlp) und gesunder Menschenverstand.
 
-_Typischer Irrtum:_ Viele glauben, EDP sei ein Zusatzprodukt oder an die Premium-Lizenz gebunden. Es gilt für jeden Nutzer mit Entra-Konto, auch in Copilot Chat ohne Premium-Lizenz.
+_Typischer Irrtum:_ Viele glauben, EDP sei ein Zusatzprodukt oder an die Premium-Lizenz gebunden. Stand Dezember 2026 gilt es für jede [Lizenzstufe](#copilot-lizenzen), auch für Copilot Chat ohne Zusatzlizenz. Nur die verfügbaren Admin-Kontrollen hängen vom Abonnement ab.
 
 _Im Alltag:_
 
@@ -1001,13 +1236,15 @@ _Im Alltag:_
 
 Englisch: *EU Data Boundary*
 
-Die EU Data Boundary (EUDB, deutsch: EU-Datengrenze) ist Microsofts Zusage, Kundendaten von Unternehmen aus der EU und der EFTA innerhalb dieser Region zu speichern und zu verarbeiten. [Microsoft Copilot](#microsoft-copilot) gehört zu den Diensten, für die diese Zusage gilt. Deine Prompts, die Antworten und die Daten aus dem [Microsoft Graph](#microsoft-graph), die Copilot zur Beantwortung heranzieht, bleiben also in europäischen Rechenzentren. Auch der [Semantische Index](#semantischer-index) liegt für EU-Kunden in der EU.
+Die EU Data Boundary (EUDB, deutsch: EU-Datengrenze) ist Microsofts Zusage, Kundendaten von Organisationen aus der EU und der EFTA innerhalb dieser Region zu speichern und zu verarbeiten. [Microsoft Copilot](#microsoft-copilot) gehört zu den Diensten, für die diese Zusage gilt. Deine Prompts, die Antworten und die Daten aus [Microsoft Graph](#microsoft-graph), die Copilot heranzieht, bleiben also in europäischen Rechenzentren. Auch der [Semantische Index](#semantischer-index) liegt für EU-Kunden in der EU.
 
-Das Thema ist wichtig, weil es eine der häufigsten Datenschutzfragen beantwortet: Wohin gehen meine Daten, wenn ich Copilot nutze? Für [DSGVO und KI](README.de.md#dsgvo-und-ki) ist Datenresidenz einer von mehreren Bausteinen. Sie allein macht die Nutzung nicht rechtskonform, aber sie erspart dir im Normalbetrieb die Diskussion über Übermittlungen in Drittländer.
+Das beantwortet eine häufige Datenschutzfrage: Wohin gehen meine Daten, wenn ich Copilot nutze? Für [DSGVO und KI](README.de.md#dsgvo-und-ki) ist Datenresidenz einer von mehreren Bausteinen. Sie allein macht die Nutzung nicht rechtskonform, aber sie erspart dir im Normalbetrieb die Diskussion über Übermittlungen in Drittländer.
 
-Die Mechanik beim Modellaufruf: Copilot leitet jede Anfrage an das nächstgelegene Rechenzentrum mit freier Kapazität. Für EU-Nutzer gilt dabei die zusätzliche Regel, dass der Verkehr innerhalb der EU Data Boundary bleibt. Seit 2026 gibt es dazu eine Ausnahme, die Admins steuern können: Flex Routing. Ist es erlaubt, darf die eigentliche Modellberechnung bei Spitzenlast außerhalb der EU stattfinden, etwa in den USA, Kanada oder Australien. Die Daten bleiben dabei verschlüsselt, die Speicherung bleibt in der EU, nur das Rechnen wandert kurzzeitig. Für Tenants, die nach dem 25. März 2026 angelegt wurden, ist Flex Routing standardmäßig erlaubt. Ältere Tenants sollten die Einstellung im Microsoft 365 Admin Center unter den Copilot-Einstellungen prüfen. Für [Copilot Studio](#copilot-studio) gibt es eine eigene Einstellung im Power Platform Admin Center, die der Microsoft-365-Einstellung folgt, sofern sie nicht strenger ist.
+Für den Modellaufruf selbst gibt es eine Ausnahme, die Admins steuern: Flex Routing. Ist es erlaubt, darf die Modellberechnung bei Spitzenlast außerhalb der EU stattfinden, in den USA, Kanada oder Australien. Die Daten bleiben dabei verschlüsselt, die Speicherung bleibt in der EU, nur das Rechnen wandert kurzzeitig. Für Tenants, die nach dem 25. März 2026 angelegt wurden, ist Flex Routing standardmäßig erlaubt. Ältere Tenants sollten die Einstellung im Microsoft 365 Admin Center unter Copilot, Einstellungen prüfen. Für [Copilot Studio](#copilot-studio) gibt es eine eigene Einstellung im Power Platform Admin Center. Sie folgt der Microsoft-365-Einstellung, sofern sie nicht strenger ist.
 
-Vier Ausnahmen solltest du kennen, Stand Oktober 2026. Websuchanfragen gehen an Bing und fallen nicht unter die EUDB. Modelle von Anthropic sind derzeit von der EUDB ausgenommen und für EU-Tenants deshalb standardmäßig abgeschaltet. Eine kleine Menge pseudonymisierter Daten darf für Sicherheit und Betrieb die Grenze verlassen. Und Unternehmen mit Multi-Geo-Konfiguration gelten für Microsoft 365 nicht als EUDB-Kunden.
+Vier Ausnahmen solltest du kennen, Stand Dezember 2026. Websuchanfragen gehen an Bing und fallen nicht unter die EUDB. Modelle von Anthropic sind von der EUDB ausgenommen und für Tenants in der EU deshalb standardmäßig abgeschaltet, ein Admin muss sie bewusst freischalten. Das betrifft auch die [Model Selection](#model-selection) für Agenten: Ein Anthropic-Modell ist von der Zusage nicht gedeckt. Eine kleine Menge pseudonymisierter Daten darf für Sicherheit und Betrieb die Grenze verlassen. Und Organisationen mit Multi-Geo-Konfiguration gelten für Microsoft 365 nicht als EUDB-Kunden.
+
+Für Maker: Die Grenze gilt nur für Microsofts Dienste. Ein Connector oder eine HTTP-Anfrage, die Daten an das System eines anderen Anbieters schickt, folgt dessen Regeln.
 
 _Typischer Irrtum:_ „Die Daten bleiben in der EU“ heißt nicht, dass niemand außerhalb der EU darauf zugreifen könnte. Die EUDB ist eine Zusage zum Speicher- und Verarbeitungsort, keine Antwort auf alle Fragen zum Zugriff durch Behörden aus Drittstaaten.
 
@@ -1016,6 +1253,66 @@ _Im Alltag:_
 > „Unser Datenschutzbeauftragter will schriftlich, dass Copilot nichts in die USA schickt.“
 >
 > „Für Speicherung und Verarbeitung gilt die EU Data Boundary, das steht in den Product Terms. Ganz pauschal stimmt es aber nicht: Websuche geht an Bing, und wenn Flex Routing erlaubt ist, kann die Modellberechnung bei Spitzenlast außerhalb laufen. Prüf die Einstellung, dann könnt ihr das sauber dokumentieren.“
+
+## Kapitel 6: Lizenzen und Kosten
+
+### Copilot-Lizenzen
+
+Englisch: *Copilot Licences*
+
+Copilot-Lizenzen legen fest, was [Microsoft Copilot](#microsoft-copilot) für dich tun darf. Stand Dezember 2026 unterscheidet Microsoft drei Stufen und zusätzlich Funktionen, die nach Verbrauch abgerechnet werden. Deine Stufe siehst du als Label unter deinem Namen in der Copilot-App und in den Office-Apps.
+
+| Label | Was es bedeutet |
+|---|---|
+| Copilot Chat (Basic) | Keine Zusatzlizenz. Chat mit Webdaten, kein Copilot in Word, Excel, PowerPoint und OneNote |
+| Microsoft 365 Copilot (Basic) | Keine Zusatzlizenz, aber Copilot-Funktionen in den Apps. Weiterhin nur Webdaten |
+| Microsoft 365 Copilot (Premium) | Die kostenpflichtige Zusatzlizenz. Webdaten und Arbeitsdaten, Copilot vollständig in den Apps |
+
+Copilot Chat (Basic) ist [Microsoft Copilot Chat](#microsoft-copilot-chat), enthalten in geeigneten Microsoft-365-Abos. Inhalte deiner Organisation nutzt er nur, wenn du sie mitgibst: eine hochgeladene Datei, einen eingefügten Text, das geöffnete Element in Outlook oder Teams. Mit Microsoft 365 Copilot (Basic) kannst du zusätzlich in Word entwerfen oder in Excel auswerten, aber Copilot durchsucht deine Arbeitsdaten weiterhin nicht. In beiden Basic-Stufen gelten für manche Funktionen Fair-Use-Grenzen, deren Zahlen Microsoft nicht veröffentlicht.
+
+Premium ist die Zusatzlizenz, die deine Organisation pro Person kauft, eine [Business-Lizenz](README.de.md#business-lizenz) im Sinn dieses Wörterbuchs. Damit erreicht Copilot deine Mails, Dateien, Besprechungen und Chats von selbst, über [Microsoft Graph](#microsoft-graph) und Work IQ ([Work-Grounding](#work-grounding-und-web-grounding)). Enthalten sind [Researcher und Analyst](#researcher-und-analyst) und Agenten, die mit den Daten deiner Organisation arbeiten.
+
+Die Abrechnung nach Verbrauch kommt obendrauf. Cowork, das Aufgaben für dich erledigt, Code und Autopilot werden nach Verbrauch in [Copilot Credits](#copilot-credits) abgerechnet. Laut Microsoft brauchst du dafür die Premium-Lizenz, und eure Admins müssen vorher eine Ausgabenrichtlinie einrichten. Code und Autopilot sind noch Previews. Getrennt davon können Admins Pay-as-you-go einschalten, damit Basic-Nutzer Agenten mit Arbeitsdaten verwenden können. Standardmäßig ist das aus.
+
+[Enterprise Data Protection](#enterprise-data-protection) gilt für alle Stufen, sobald du mit deinem Arbeitskonto angemeldet bist.
+
+Wer täglich mit Mails, Protokollen und Berichten der Organisation arbeitet, braucht Premium. Wer vor allem Texte entwirft, recherchiert und ab und zu eine Datei hochlädt, kommt mit Copilot Chat weit. Baust du einen Agenten, frag zuerst, welche Lizenz deine Nutzer haben. Ein Agent, der für Premium-Nutzer enthalten ist, kann für Basic-Nutzer Credits kosten.
+
+_Typischer Irrtum:_ „Copilot Chat ist die Gratis-Version, also unsicher.“ Die Stufen unterscheiden sich im Zugriff auf Arbeitsdaten und im Funktionsumfang, nicht im Datenschutz.
+
+_Im Alltag:_
+
+> „Copilot findet meine Mails von letzter Woche nicht. Bei dir geht das doch.“
+>
+> „Schau auf das Label unter deinem Namen. Bei dir steht Copilot Chat (Basic), bei mir Premium. Du musst die Mail öffnen oder hochladen, bei mir sucht Copilot selbst im Postfach.“
+
+### Copilot Credits
+
+Copilot Credits sind die Einheit, in der Microsoft die Nutzung von Agenten und anderen nutzungsbasierten Copilot-Funktionen zählt und abrechnet. In [Copilot Studio](#copilot-studio) hießen sie bis September 2025 „Messages“. Heute ist der Credit die gemeinsame Währung, auch für Cowork und andere Funktionen, die nach Verbrauch abgerechnet werden ([Copilot-Lizenzen](#copilot-lizenzen)).
+
+Auf dem Standard-Harness zählt Microsoft pro Aktivität. Stand November 2026 sind diese Sätze dokumentiert:
+
+| Was der Agent tut | Credits |
+|---|---|
+| Klassische Antwort aus einem fest gebauten [Topic](#topics) | 1 |
+| [Generative Antwort](#generative-answers) | 2 |
+| Agent-Aktion, etwa ein Tool-Aufruf oder [Trigger](#trigger) | 5 |
+| Grounding in Arbeitsdaten (Tenant Graph Grounding) | 10 |
+| Aktionen in einem [Agent Flow](#agent-flows), je 100 | 13 |
+
+Eine Anfrage kann mehrere Sätze zugleich auslösen. Eine generative Antwort aus SharePoint-Wissen kostet 12 Credits: 2 für die Antwort und 10 für das Grounding. Prompt-Tools, Dokumentverarbeitung, Reasoning-Modelle und Sprache haben eigene Sätze. Beim Entwurf eines Agenten entscheidest du also mit, was er verbraucht. Für eine grobe Rechnung bietet Microsoft einen Schätzrechner an.
+
+Die wichtigste Regel ist, was die Lizenz abdeckt. Spricht ein Nutzer mit kostenpflichtiger Copilot-Lizenz in Copilot Chat, Teams oder SharePoint mit einem Agenten, und der Agent läuft unter der Anmeldung dieses Nutzers, werden diese Aktivitäten nicht berechnet. Es gelten Fair-Use-Grenzen. Drei Ausnahmen sind wichtig. Erstens verbrauchen Nutzer ohne Lizenz und Agenten auf einer Website Credits. Zweitens hat ein Lauf, den ein Trigger startet, keinen angemeldeten Nutzer. Er verbraucht deshalb immer Credits, egal welche Lizenzen die Leute haben. Drittens deckt die Lizenz den Microsoft-Copilot-Harness und Computer Use nicht ab. Auf diesem Harness wird nach Tokens und Tools gezählt, und zwar schon beim Bauen ([Harness in Copilot Studio](#harness-in-copilot-studio)).
+
+Eine Organisation bekommt Credits als monatliches Prepaid-Paket, als Pay-as-you-go über ein Azure-Abo oder als Vorauskauf für ein Jahr. Ungenutzte Credits aus einem Monatspaket verfallen. Erreicht der Verbrauch 125 Prozent der Prepaid-Kapazität und ist kein Pay-as-you-go eingerichtet, werden die Agenten im betroffenen [Environment](#environments-und-solutions) gesperrt. Admins können pro Agent ein Monatslimit setzen, ein [Rate Limit](README.de.md#rate-limit) der eigenen Organisation.
+
+_Typischer Irrtum:_ „Wir haben Copilot-Lizenzen, also kosten unsere Agenten nichts.“ Das gilt für lizenzierte Nutzer, die in Copilot Chat, Teams oder SharePoint mit dem Agenten sprechen. Es gilt nicht für Trigger, Websites oder Kolleginnen und Kollegen ohne Lizenz.
+
+_Im Alltag:_
+
+> „Unser Zertifikats-Agent ist für das Team kostenlos. Warum kostet die Variante, die auf eingehende Mails reagiert, Credits?“
+>
+> „Weil niemand angemeldet ist, wenn ein Trigger sie startet. Jeder Lauf zählt: 2 pro generativem Schritt und 5 pro Aktion. Schätz die Läufe pro Monat und vereinbar mit den Admins ein Limit.“
 
 
 ---

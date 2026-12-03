@@ -1,25 +1,25 @@
 ---
-description: Zwei mitgelieferte Reasoning-Agenten in Copilot, Researcher für Tiefenrecherche mit Quellen, Analyst für Datenanalyse mit Python
+description: Zwei in Microsoft Copilot eingebaute Agenten, Researcher für gründliche Recherche mit Quellen, Analyst für die Auswertung von Daten
 english: Researcher and Analyst
 aliases: [Researcher, Analyst, Researcher Agent, Analyst Agent, Reasoning-Agenten]
 ---
 
-Researcher und Analyst sind zwei Agenten, die Microsoft in Copilot mitliefert. Beide nutzen [Reasoning](./Reasoning.md)-Modelle, die vor der Antwort mehrere Denkschritte durchlaufen, und beide brauchen dafür deutlich länger als der normale Chat. Researcher ist für Recherche gebaut, Analyst für Zahlen.
+Researcher und Analyst sind zwei Agenten, die Microsoft mit [Microsoft Copilot](./Microsoft Copilot.md) mitliefert. Beide arbeiten eine Aufgabe in mehreren Schritten durch, bevor sie antworten ([Reasoning](./Reasoning.md)), und beide brauchen deutlich länger als der normale Chat. Researcher ist für Recherche gebaut, Analyst für Daten.
 
-Researcher arbeitet wie [Deep Research](./Deep Research.md) in anderen Produkten, aber mit Zugriff auf deine Arbeitsumgebung. Er zerlegt eine Frage in Teilfragen, stellt oft erst Rückfragen, sucht dann in Mails, Meetings, Dateien, Teams-Chats, angebundenen Systemen und im Web und liefert einen gegliederten Bericht mit Quellenangaben. Das dauert einige Minuten, bei großen Fragen deutlich länger. Typische Aufträge: „Fasse zusammen, was wir intern über den Markteintritt in Polen wissen, und ergänze aktuelle Marktdaten“ oder „Bereite eine Wettbewerbsübersicht für das Strategiemeeting vor, mit unseren letzten Angeboten als Vergleich“.
+Researcher ist das, was andere Produkte [Deep Research](./Deep Research.md) nennen, mit Zugriff auf deine Arbeitsumgebung. Er zerlegt eine Frage in Teilfragen, stellt oft erst Rückfragen und durchsucht dann die Mails, Besprechungen, Dateien und Chats, auf die du Zugriff hast, angebundene Systeme und das Web. Das Ergebnis ist ein gegliederter Bericht mit Quellenangaben. Du kannst die Suche auf Arbeitsinhalte oder auf das Web begrenzen oder beides nutzen. Laut Microsoft dauern einfache Anfragen unter fünf Minuten, aufwendige 10 bis 45 Minuten. Eine typische Anfrage: „Fass zusammen, was wir intern zur neuen Maschinenverordnung wissen, und ergänze den aktuellen Stand der Normen.“
 
-Analyst denkt Schritt für Schritt über Daten nach, schreibt dafür Python-Code, führt ihn aus und zeigt dir den Code, wenn du willst. Du gibst ihm eine Excel-Tabelle oder mehrere Dateien und fragst nach Mustern, Prognosen oder Diagrammen. Beispiel Vertrieb: „Hier sind die Umsätze der letzten drei Jahre je Region. Wo brechen wir ein, und wie sähe eine Prognose für nächstes Jahr aus?“ Laut Microsoft ist Analyst für Excel-nahe Aufgaben die bessere Wahl, Researcher für alles, was Text und Quellen braucht.
+Analyst ist das Gegenstück für Daten. Du hängst Excel-Tabellen, CSV-Dateien oder andere Daten an und stellst eine Frage in normaler Sprache. Analyst berechnet Kennzahlen, sucht Trends und Ausreißer und liefert einen Bericht mit Diagrammen und Tabellen. Beispiel aus einem Labor: „Hier sind die Messreihen der letzten drei Jahre je Prüfstand. Wo driften die Werte, und was fällt auf?“ Für Tabellenaufgaben empfiehlt Microsoft Analyst.
 
-Beide Agenten gibt es nur mit [Microsoft Copilot](./Microsoft Copilot.md)-Lizenz. Für Nutzer von Copilot Chat ohne Lizenz sind sie nicht verfügbar, auch nicht gegen Verbrauchsabrechnung. Außerdem gilt ein monatliches Kontingent: Stand Oktober 2026 nennt Microsoft 25 Anfragen pro Person und Monat für beide Agenten zusammen. Jede Anfrage will also überlegt sein. Eine schnelle Faktenfrage gehört in den Chat, nicht zum Researcher.
+Analyst findest du in der Copilot-App unter „Agents“. Researcher steht dort ebenfalls und zusätzlich im Eingabefeld unter dem Plus als „Research a topic“. Beide brauchen die kostenpflichtige Lizenz ([Copilot-Lizenzen](./Copilot-Lizenzen.md)). [Microsoft Copilot Chat](./Microsoft Copilot Chat.md) allein enthält sie nicht. Dazu kommt ein Kontingent: Stand Dezember 2026 nennt Microsoft höchstens 25 Researcher-Anfragen pro Person und Monat.
 
-Was dabei herauskommt, ist Vorarbeit, kein fertiges Ergebnis. Researcher zitiert seine Quellen, und du solltest die wichtigsten öffnen, bevor eine Zahl in die Vorstandsvorlage wandert ([Halluzination](./Halluzination.md)). Analyst kann sich bei der Deutung irren, auch wenn der Code korrekt läuft. Beide sehen nur, was du selbst sehen darfst, und halten sich an die Datenschutzregeln des Unternehmens, etwa an DLP-Richtlinien.
+In Researcher kannst du das Modell wählen, auch Modelle von Anthropic, wenn eure Admins das freigeschaltet haben. Admins können beide Agenten für die Organisation auch sperren.
 
-Admins können beide Agenten für das Unternehmen blockieren. Entfernen oder entpinnen kannst du sie als Nutzer nicht. Stand Oktober 2026 kannst du im Researcher zwischen mehreren Modellen wählen, wenn die Admins das freigegeben haben.
+Was herauskommt, ist Vorarbeit, kein fertiges Ergebnis. Researcher nennt seine Quellen, und die wichtigen solltest du öffnen, bevor eine Zahl in einen Bericht für einen Kunden wandert ([Halluzination](./Halluzination.md)). Analyst kann deine Daten falsch deuten, auch wenn die Rechnung selbst stimmt. Beide sehen nur, was du sehen darfst, und halten sich an die Datenschutzregeln deiner Organisation, etwa an [DLP](./DLP.md)-Richtlinien.
 
-_Typischer Irrtum:_ Researcher ist nicht einfach „Chat mit Websuche“. Er plant, fragt nach, sucht in mehreren Runden und braucht dafür Minuten. Wer in Sekunden eine Antwort will, ist im normalen Chat besser aufgehoben.
+_Typischer Irrtum:_ Researcher ist nicht einfach „Chat mit Websuche“. Er plant, fragt nach, sucht in mehreren Runden und braucht dafür Minuten. Für eine Antwort in Sekunden nimmst du den normalen Chat.
 
 _Im Alltag:_
 
-> „Ich habe Researcher gefragt, wann das nächste Teammeeting ist, und er hat fünf Minuten gebraucht.“
+> „Ich habe Researcher gefragt, wann das nächste Teammeeting ist, und das hat fünf Minuten gedauert.“
 >
-> „Dafür ist er nicht gedacht, und du hast eine deiner 25 Anfragen verbraucht. Solche Fragen stellst du dem Chat. Researcher nimmst du für die Marktanalyse, die sonst einen Tag dauert.“
+> „Dafür ist er nicht da, und es hat eine deiner Anfragen im Monat verbraucht. Frag das den Chat. Heb dir Researcher für den Normenvergleich auf, der dich sonst einen Tag kostet.“

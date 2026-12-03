@@ -27,7 +27,6 @@ chapters_en: [Foundations, Working with AI, Tools and Products, Agentic AI, Know
 - Prompt Engineering
 - Kontext
 - Kontextfenster
-- Chat
 - Systemprompt
 - Persona
 - Few-Shot Prompting
@@ -43,7 +42,6 @@ chapters_en: [Foundations, Working with AI, Tools and Products, Agentic AI, Know
 - Chatbot
 - KI-Assistent
 - Copilot
-- Projekte
 - Deep Research
 - Bildgenerierung
 - Transkription

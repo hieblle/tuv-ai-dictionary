@@ -10,6 +10,7 @@ type Chapter = { number: number; title: string };
 type PackMeta = { id: string; title: string; stand: string; description: string; chapters: Chapter[] };
 type RawNode = {
   id: string;
+  anchor: string;
   key: string;
   name: string;
   english?: string;
@@ -114,15 +115,24 @@ const allChapterKeys = (): string[] => [
   ...data.chapters.map((c) => `main:${c.number}`),
   ...data.packs.flatMap((p) => p.chapters.map((c) => `${p.id}:${c.number}`)),
 ];
-const defaultChapterKeys = (): string[] => data.chapters.map((c) => `main:${c.number}`);
-// URL form: ?hide=1.3 (hidden main chapters) and ?ext=copilot or ?ext=copilot.2.5 (shown pack chapters, packs joined by "_").
+// Add-ons that are switched on when a visitor arrives without saved or linked settings.
+const DEFAULT_PACKS = ["copilot"];
+const mainChapterKeys = (): string[] => data.chapters.map((c) => `main:${c.number}`);
+const packChapterKeys = (id: string): string[] => (packById().get(id)?.chapters ?? []).map((c) => `${id}:${c.number}`);
+const defaultChapterKeys = (): string[] => [...mainChapterKeys(), ...DEFAULT_PACKS.flatMap(packChapterKeys)];
+// URL form: ?hide=1.3 (hidden main chapters) and ?ext=copilot, ?ext=copilot.2.5_agentic or ?ext=none
+// (shown add-on chapters, add-ons joined by "_"). Without ?ext the default add-ons are shown.
 function keysFromUrl(p: URLSearchParams): Set<string> | null {
   const hide = p.get("hide");
   const ext = p.get("ext");
   if (hide === null && ext === null) return null;
-  const out = new Set(defaultChapterKeys());
+  const out = new Set(mainChapterKeys());
   for (const n of (hide ?? "").split(".")) if (n) out.delete(`main:${n}`);
-  for (const part of (ext ?? "").split("_")) {
+  if (ext === null) {
+    for (const k of DEFAULT_PACKS.flatMap(packChapterKeys)) out.add(k);
+    return out;
+  }
+  for (const part of ext.split("_")) {
     const [id, ...nums] = part.split(".");
     const pack = packById().get(id);
     if (!pack) continue;
@@ -131,16 +141,20 @@ function keysFromUrl(p: URLSearchParams): Set<string> | null {
   }
   return out;
 }
-function keysToUrl(keys: Set<string>): { hide: string | null; ext: string | null } {
-  const hide = data.chapters.filter((c) => !keys.has(`main:${c.number}`)).map((c) => c.number);
-  const ext = data.packs
+function extParam(keys: Set<string>): string {
+  const parts = data.packs
     .map((p) => {
       const on = p.chapters.filter((c) => keys.has(`${p.id}:${c.number}`)).map((c) => c.number);
       if (!on.length) return "";
       return on.length === p.chapters.length ? p.id : `${p.id}.${on.join(".")}`;
     })
     .filter(Boolean);
-  return { hide: hide.length ? hide.join(".") : null, ext: ext.length ? ext.join("_") : null };
+  return parts.length ? parts.join("_") : "none";
+}
+function keysToUrl(keys: Set<string>): { hide: string | null; ext: string | null } {
+  const hide = data.chapters.filter((c) => !keys.has(`main:${c.number}`)).map((c) => c.number);
+  const ext = extParam(keys);
+  return { hide: hide.length ? hide.join(".") : null, ext: ext === extParam(new Set(defaultChapterKeys())) ? null : ext };
 }
 function initialShown(): Set<string> {
   const valid = new Set(allChapterKeys());
@@ -580,7 +594,7 @@ function closePanel() {
 }
 function readmeUrl(node: Node): string {
   const file = `README${node.pack ? `-${node.pack}` : ""}${lang === "de" ? ".de" : ""}.md`;
-  return file === "README.md" ? `${REPO_URL}#${node.id}` : `${REPO_URL}/blob/main/${file}#${node.id}`;
+  return file === "README.md" ? `${REPO_URL}#${node.anchor}` : `${REPO_URL}/blob/main/${file}#${node.anchor}`;
 }
 function renderPanel(node: Node) {
   const list = visibleNodes();
@@ -670,7 +684,10 @@ $("p-share").addEventListener("click", async () => {
   url.search = "";
   url.searchParams.set("term", selected.id);
   if (lang === "de") url.searchParams.set("lang", "de");
-  if (selected.pack) url.searchParams.set("ext", `${selected.pack}.${selected.chapter}`);
+  if (selected.pack && !DEFAULT_PACKS.includes(selected.pack)) {
+    const keys = new Set([...defaultChapterKeys(), chapterKey(selected)]);
+    url.searchParams.set("ext", extParam(keys));
+  }
   await copy(url.toString(), t.linkCopied);
 });
 $("p-copy").addEventListener("click", async () => {
@@ -846,9 +863,11 @@ function renderLegend() {
     });
     legend.appendChild(b);
   };
-  group(t.dictionary, defaultChapterKeys());
+  group(t.dictionary, mainChapterKeys());
   for (const c of data.chapters) add(`main:${c.number}`, c.number, c.title);
-  for (const p of data.packs) {
+  // Add-ons that are on by default come first.
+  const ordered = [...data.packs].sort((a, b) => Number(DEFAULT_PACKS.includes(b.id)) - Number(DEFAULT_PACKS.includes(a.id)));
+  for (const p of ordered) {
     const keys = p.chapters.map((c) => `${p.id}:${c.number}`);
     group(p.title, keys);
     for (const c of p.chapters) add(`${p.id}:${c.number}`, "+", c.title);
@@ -878,7 +897,8 @@ document.querySelectorAll<HTMLButtonElement>(".lang-btn").forEach((b) => b.addEv
 
 // ---------- Info, theme, hint ----------
 function renderInfo() {
-  $("info-body").innerHTML = t.infoBody(nodes.filter((n) => n.pack === null).length, data.packs.map((p) => p.title));
+  const packTitles = [...data.packs].sort((a, b) => Number(DEFAULT_PACKS.includes(b.id)) - Number(DEFAULT_PACKS.includes(a.id))).map((p) => p.title);
+  $("info-body").innerHTML = t.infoBody(nodes.length, packTitles);
 }
 $("btn-info").addEventListener("click", () => ($("info").hidden = false));
 $("btn-info-close").addEventListener("click", () => ($("info").hidden = true));

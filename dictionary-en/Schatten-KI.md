@@ -1,23 +1,23 @@
 ---
 title: Shadow AI
-description: The use of private or unapproved AI tools by employees, usually without the company’s knowledge
+description: The use of private or unapproved AI tools at work, usually without the organisation’s knowledge
 aliases: [Schatten-KI, Shadow IT]
 ---
 
-Shadow AI is the use of AI tools at work that the company has not approved and often does not even know about. Typical cases are the private ChatGPT account on the work phone, the free translation app or a browser plugin that summarises emails.
+Shadow AI is the use of AI tools at work that the organisation has not approved and often does not even know about. Typical cases are a private AI assistant on the work phone, a free translation site or a browser extension that summarises emails.
 
-Shadow AI arises because the tools are useful and the barrier is low. Someone who planned a trip with Gemini at home in the evening uses it for the meeting minutes the next morning. Often there is no approved tool, or the approved one is cumbersome, slow or licensed for only a few people. Sometimes the person simply does not know that rules exist. The assumption “nobody here does that” is usually wrong.
+In your organisation the line is easy to draw. Only the Microsoft tools are approved: Microsoft [Copilot](./Copilot.md) in chat and in the Microsoft 365 apps, [Agent Builder](./Agent Builder.md), Copilot Studio and Power Automate, each with your work account. Everything else is shadow AI as soon as you use it for work. That includes assistants many people know and like from private use, such as ChatGPT, Claude or Gemini. It also includes Copilot itself when you are signed in with a private Microsoft account, and AI note-takers or plugins that you add on your own.
 
-The risk lies less in the tool than in the data. With private accounts there is no contract between the company and the provider, no commitment to exclude inputs from [training](./Training.md) and no control over storage location and deletion. Customer data, draft contracts or costings in a free tool are [data leakage](./Datenabfluss.md) that nobody notices until it is too late. On top of that, results end up unchecked in documents, and the company cannot meet its duty to ensure [AI literacy](./KI-Kompetenz.md) if it does not know who is working with what.
+Why so strict? The risk lies less in the tool than in the data and the contract. With a private account there is no contract between your organisation and the provider, no commitment to keep inputs out of [training](./Training.md) and no control over storage and deletion. Customer documents, audit findings or draft reports in such a tool are [data leakage](./Datenabfluss.md) that nobody notices. And nobody can reconstruct later what went where. With the work account, Copilot runs under your organisation’s contract with Microsoft. In Copilot Chat, a green shield at the top of the window shows that this protection is active (as of December 2026).
 
-How you recognise shadow AI: texts that suddenly sound noticeably smooth and uniform. Translations that nobody commissioned. Colleagues who “just quickly ask” and pull out their phone. These are not grounds for accusations but signs that the need is there.
+Shadow AI arises because the tools are useful and the barrier is low. Someone who planned a trip with a private assistant in the evening reaches for it the next morning for the minutes.
 
-The solution is good approved tools rather than bans. A ban without an alternative only pushes usage further into the shadows. More effective is a tool with a [business license](./Business-Lizenz.md) that is at least as good as the private one, for example Microsoft 365 Copilot for everyone who works with Office, plus a short [AI policy](./KI-Richtlinie.md) that says clearly what is allowed, and an easy way to request new tools. If someone has already used private accounts, openness is more useful than sanctions, so that the person says what they entered and the company can assess the damage.
+The approved route: try the task in Copilot Chat first. If Copilot cannot do it, tell your AI ambassador or IT what is missing. Often an agent or a flow closes the gap. The [AI usage policy](./KI-Richtlinie.md) says what is allowed. If you have already used a private account for work, say so openly, so that the damage can be assessed. Many organisations also use technical controls that warn or block you when you paste work content into an external AI site.
 
-_Common misconception:_ Many believe a ban in the policy puts an end to shadow AI. It only makes it invisible. Only a usable approved tool changes behaviour.
+_Common misconception:_ “It is only shadow AI if I enter secret data.” What counts is the tool, not the content. An unapproved assistant stays unapproved even for a harmless text.
 
 _In practice:_
 
-> “I use my private ChatGPT for the quote texts, it’s faster than anything we have here.”
+> “I use my private ChatGPT for the report texts, it’s faster than anything we have here.”
 >
-> “That is exactly what we want to stop, but not with bans. Tell me what you are missing and I will request the business license for it. Until then, please use Copilot, at least there is a contract behind it.”
+> “That is shadow AI, even if the result is good. Only the Microsoft tools are approved here. Show me the prompt and we will try it in Copilot Chat with your work account. If something is missing, I will take it to IT.”

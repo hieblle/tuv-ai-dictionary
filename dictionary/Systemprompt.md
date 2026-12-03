@@ -1,22 +1,25 @@
 ---
-description: Dauerhafte Vorgaben, die die KI in jedem Chat beachtet, etwa Sprache, Ton oder deine Rolle im Unternehmen
-aliases: [Anweisungen, System Prompt, Custom Instructions]
+description: Dauerhafte Vorgaben, die die KI vor jeder Antwort liest, in Copilot deine Custom instructions oder die Anweisungen eines Agenten
+english: System prompt
+aliases: [Anweisungen, System Prompt, Custom instructions, Instructions, Agentenanweisungen]
 ---
 
-Ein Systemprompt ist ein Text mit dauerhaften Vorgaben (Anweisungen), den die KI vor jeder Antwort im Hintergrund mitliest. Er gilt nicht nur für einen Chat, sondern für jeden. Den Teil, den du selbst festlegst, füllst du mit Sätzen wie: „Antworte auf Deutsch“, „Duze mich“, „Ich arbeite im Einkauf eines Maschinenbauers“, „Keine Aufzählungen, lieber Fließtext“. In ChatGPT heißt diese Einstellung Custom Instructions, bei Claude gibt es Projektanweisungen, bei Gemini und Microsoft 365 Copilot ähnliche Einstellungen.
+Ein Systemprompt ist ein Text mit dauerhaften Vorgaben, den die KI vor jeder Antwort im Hintergrund mitliest. Er gilt für das ganze Gespräch, und du siehst ihn im Chat nicht. Er legt fest, wie sich der Assistent verhält, was er nicht tun soll und wie er klingt.
 
-Der Systemprompt hat mehrere Schichten. Den Grundstock schreibt der Anbieter: einen Text, der vor deinem eigentlichen [Prompt](./Prompt.md) steht, ohne dass du ihn im Chat siehst. Er legt fest, wie sich der Assistent verhält, was er nicht tun soll und wie er sich nennt. Jedes KI-Produkt hat so einen Systemprompt. Dein Unternehmen kann eigene Vorgaben ergänzen, und deine persönlichen Anweisungen werden daran angehängt.
+Der Systemprompt hat mehrere Schichten. Den Grundstock schreibt der Anbieter, bei Copilot also Microsoft. Du kannst ihn weder lesen noch ändern. Darauf folgen Teile, die du gestalten kannst, und zwar an drei Stellen.
 
-In Unternehmen setzt oft die IT-Abteilung einen Teil des Systemprompts. Bei Microsoft 365 Copilot kann der Administrator zum Beispiel vorgeben, dass bestimmte Datenquellen nicht durchsucht werden oder dass Antworten einen Hinweis zur Prüfpflicht enthalten. Du siehst diese Vorgaben nicht, bemerkst sie aber, wenn Copilot etwas konsequent verweigert oder immer gleich formuliert. Wenn du dich wunderst, frag die IT, was hinterlegt ist.
+Die erste sind die Custom instructions in Copilot Chat. Öffne Settings and more, dann Chat settings, dann Personalization. Dort findest du die Kachel Custom instructions (in der deutschen Oberfläche können die Bezeichnungen abweichen). Hier schreibst du Sätze wie „Antworte auf Deutsch“, „Ich auditiere Managementsysteme, erkläre IT-Begriffe kurz“ oder „Besprechungen fasst du in Stichpunkten zusammen“. Copilot wendet sie in jedem neuen Chat an. Stand Dezember 2026 führt Microsoft die Personalisierung noch als Vorschau, und dein Administrator kann sie für die ganze Organisation abschalten.
 
-Ein eigener Systemprompt spart Arbeit, weil du den immer gleichen [Kontext](./Kontext.md) nicht in jeden Chat tippen musst. Wer in der Personalabteilung arbeitet, hinterlegt einmal „Ich bin HR-Referentin bei einem Logistikunternehmen mit 400 Beschäftigten, alle Texte sollen sachlich und geschlechtergerecht sein“ und bekommt ab dann passendere Vorschläge. Für wiederkehrende Aufgaben mit vielen Details ist eine [Prompt-Vorlage](./Prompt-Vorlage.md) oft die bessere Wahl, weil sie nur dann greift, wenn du sie brauchst.
+Die zweite Stelle sind die Anweisungen eines [Agenten](./Agent.md) im [Agent Builder](./Agent Builder.md). Wenn du den Agenten in normaler Sprache beschreibst, schreibt Copilot die Anweisungen für dich, und du kannst sie auf der Registerkarte Configure bearbeiten. Die dritte Stelle ist der Abschnitt Instructions auf der Seite Overview eines Agenten in Copilot Studio. In beiden Werkzeugen dürfen die Anweisungen bis zu 8.000 Zeichen lang sein, meist reicht deutlich weniger. Sie sind der Systemprompt dieses Agenten: für wen er da ist, was er beantworten darf und was nicht, wie eine Antwort aussieht. Alle, die den Agenten nutzen, bekommen sie mit. Deshalb verdienen sie mehr Sorgfalt als ein einzelner [Prompt](./Prompt.md).
 
-Ein Systemprompt ist kein Gesetz. Das Modell befolgt ihn meistens, aber nicht immer, besonders wenn der Chat lang wird oder dein Prompt etwas anderes verlangt. Wenn eine Anweisung ignoriert wird, wiederhole sie direkt im Chat.
+Dauerhafte Vorgaben sparen Arbeit, weil du den immer gleichen [Kontext](./Kontext.md) nicht in jeden Chat tippen musst. Für wiederkehrende Aufgaben mit vielen Details ist eine [Prompt-Vorlage](./Prompt-Vorlage.md) oft die bessere Wahl, weil sie nur dann greift, wenn du sie brauchst.
 
-_Typischer Irrtum:_ Viele denken, der Systemprompt sei nur etwas für Technikinteressierte. Tatsächlich ist er die einfachste Einstellung mit dem größten Effekt: drei Sätze über dich und deine Arbeit, einmal eingetragen.
+Ein Systemprompt ist kein Gesetz. Das Modell befolgt ihn meistens, aber nicht immer, besonders wenn der Chat lang wird oder ein Prompt etwas anderes verlangt. Wenn eine Vorgabe ignoriert wird, wiederhole sie im Chat. Und verlass dich nicht allein auf Anweisungen, um einen Agenten von sensiblen Daten fernzuhalten. Dafür sind Berechtigungen und [Guardrails](./Guardrails.md) da.
+
+_Typischer Irrtum:_ Viele denken, einen Systemprompt schreiben nur Entwickler. Tatsächlich sind drei Sätze in deinen Custom instructions oder vier Zeilen Anweisungen für einen Agenten schon ein Systemprompt.
 
 _Im Alltag:_
 
-> „Ich muss ChatGPT jedes Mal neu sagen, dass er mich duzen und kurz antworten soll. Nervt.“
+> „Ich muss Copilot jedes Mal neu sagen, dass er mich duzen und kurz antworten soll. Nervt.“
 >
-> „Trag das in deinen Systemprompt ein, bei ChatGPT heißt das Custom Instructions. Dann gilt das in jedem neuen Chat automatisch.“
+> „Trag das in deine Custom instructions ein, unter Chat settings und Personalization. Dann gilt das in jedem neuen Chat automatisch.“

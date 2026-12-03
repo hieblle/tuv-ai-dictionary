@@ -1,23 +1,23 @@
 ---
-description: Ein Agent, den ein anderer Agent für eine Teilaufgabe startet, mit eigenem Kontextfenster und einem Bericht am Ende
+description: Ein Agent, den ein anderer Agent für eine Teilaufgabe startet, mit eigenem Kontext und einem Bericht am Ende
 english: Subagent
 aliases: [Sub-Agent, Unteragent, Teilagent, Child Agent, Worker]
 ---
 
-Ein Subagent ist ein [Agent](./Agent.md), den ein anderer Agent für eine Teilaufgabe startet. Der Hauptagent beschreibt die Aufgabe, der Subagent erledigt sie in einem eigenen [Kontextfenster](./Kontextfenster.md) und gibt am Ende einen Bericht zurück. Was dazwischen passiert, welche Dateien er gelesen und welche Suchen er gemacht hat, sieht der Hauptagent nicht.
+Ein Subagent ist ein [Agent](./Agent.md), den ein anderer Agent startet, um eine Teilaufgabe zu erledigen. Der Hauptagent beschreibt den Auftrag, der Subagent arbeitet ihn in einem eigenen [Kontextfenster](./Kontextfenster.md) ab und gibt am Ende einen Bericht zurück. Was dazwischen passiert, sieht der Hauptagent nicht.
 
-Das eigene Kontextfenster ist der Kern. Stell dir vor, du bittest eine Kollegin, aus 40 Lieferantenverträgen die Kündigungsfristen herauszusuchen. Sie liest alle 40 Verträge, du bekommst eine Tabelle mit 40 Zeilen. Die Verträge selbst landen nicht auf deinem Schreibtisch. Genauso arbeitet ein Subagent: Er nimmt die langen Dokumente, die vielen Suchergebnisse und die Zwischenschritte in seinen eigenen Kontext auf, und beim Hauptagenten kommt nur das Ergebnis an. So bleibt dessen Kontext sauber und das Hauptziel geht nicht in Details unter.
+Der eigene Kontext ist der Kern. Stell dir vor, du bittest eine Kollegin, aus 40 Kalibrierscheinen die Ablaufdaten herauszusuchen. Sie liest alle 40 Scheine, du bekommst eine Tabelle mit 40 Zeilen. Genauso arbeitet ein Subagent: Die langen Dokumente, die vielen Suchergebnisse und die Zwischenschritte bleiben bei ihm, nur das Ergebnis kommt beim Hauptagenten an. Dessen Kontext bleibt sauber, und das eigentliche Ziel geht nicht in Details unter.
 
-Der zweite Vorteil ist Tempo. Mehrere Subagenten können gleichzeitig arbeiten: einer durchsucht das CRM, einer die Mails, einer die Ablage. Ein einzelner Agent würde das nacheinander tun. Der Hauptagent wartet, sammelt die Berichte ein und macht daraus das Endergebnis. Das ist die Arbeitsteilung, die ein [Multi-Agent-System](./Multi-Agent-System.md) ausmacht, und der Subagent ist das ausführende Teil darin. Anders als beim [Handoff](./Handoff.md) behält der Hauptagent die Kontrolle. Der Subagent übernimmt nicht das Gespräch, er liefert zu.
+Der zweite Nutzen ist Ordnung. Jeder Subagent hat nur die Anweisungen, das Wissen und die Werkzeuge für seinen Bereich. Der Hauptagent wählt dann zwischen wenigen klar beschriebenen Spezialisten statt zwischen Dutzenden Tools. Das ist die Arbeitsteilung im [Multi-Agent-System](./Multi-Agent-System.md). Anders als bei einem vollständigen [Handoff](./Handoff.md) behält der Hauptagent die Kontrolle. Der Subagent übernimmt nicht, er liefert zu.
 
-Genau daraus entstehen die Risiken. Der Hauptagent sieht nur die Zusammenfassung und kann nicht prüfen, ob der Subagent gründlich war oder nach der Hälfte aufgehört hat. Ein Fehler im Bericht pflanzt sich fort: Der Subagent liest eine falsche Frist, der Hauptagent übernimmt sie ungeprüft, und am Ende steht sie selbstbewusst im fertigen Dokument. Wer einen Subagenten losschickt, sollte deshalb den Auftrag genau formulieren, eine klare Rückgabe verlangen („Tabelle mit Vertrag, Frist, Fundstelle“) und bei wichtigen Zahlen stichprobenartig in den [Trace](./Trace.md) des Subagenten schauen, sofern das Werkzeug ihn zeigt.
+Genau daraus ergeben sich die Risiken. Der Hauptagent sieht nur die Zusammenfassung und kann nicht beurteilen, ob der Subagent gründlich war oder auf halbem Weg aufgehört hat. Ein Fehler im Bericht wandert weiter: Der Subagent liest ein Datum falsch, der Hauptagent übernimmt es, und es steht im fertigen Dokument. Formuliere den Auftrag deshalb präzise, verlange ein klares Rückgabeformat („Tabelle mit Kalibrierschein, Ablaufdatum, Seite“) und prüfe wichtige Zahlen stichprobenartig im [Trace](./Trace.md).
 
-In Produkten begegnet dir das unter verschiedenen Namen. Claude Code startet Subagents für Recherche oder Codeprüfung, jeder mit eigenem Kontext und eigenem Werkzeugsatz. In Copilot Studio heißen sie Child Agents und bündeln einen Teilbereich eines größeren Agenten. Im OpenAI Agents SDK kann ein Agent andere Agenten wie Werkzeuge aufrufen. Das Prinzip ist überall dasselbe: eine Teilaufgabe, ein eigener Kontext, ein Bericht zurück.
+Microsoft verwendet Subagent als allgemeines Wort. In Copilot Studio heißt die eingebaute Form Child Agent: ein leichtgewichtiger Agent innerhalb deines Hauptagenten. Standardmäßig bekommt er seinen Auftrag vom Hauptagenten in normaler Sprache und gibt eine Zusammenfassung dessen zurück, was er getan hat. Brauchst du mehr Kontrolle, legst du feste Eingaben und Ausgaben fest. Die eigenständige Variante ist der Connected Agent, der eigene Einstellungen hat und getrennt veröffentlicht werden kann ([Child Agents und Connected Agents](./Child Agents und Connected Agents.md)). Eine dokumentierte Grenze, Stand Dezember 2026: Quellenangaben bleiben nicht immer erhalten, wenn ein Ergebnis an den aufrufenden Agenten zurückgegeben wird.
 
-_Typischer Irrtum:_ Ein Subagent ist kein zweites Modell mit mehr Wissen. Er läuft meist auf demselben Modell wie der Hauptagent und weiß nur, was in seinem Auftrag steht.
+_Typischer Irrtum:_ Ein Subagent ist kein zweites Modell mit mehr Wissen. Er läuft meist auf demselben Modell wie der Hauptagent und kennt nur, was in seinem Auftrag und seinen eigenen Quellen steht.
 
 _Im Alltag:_
 
-> „Der Agent hat die Recherche an einen Subagenten gegeben. Warum sehe ich dann nicht, welche Seiten der gelesen hat?“
+> „Der Hauptagent hat die Frage an den Child Agent für Normen gegeben. Warum hat die Antwort keine Quellen?“
 >
-> „Weil der Subagent seinen eigenen Kontext hat und nur den Bericht zurückgibt. Wenn dir eine Zahl komisch vorkommt, klapp seine Schritte auf oder frag gezielt nach der Quelle.“
+> „Weil nur die Zusammenfassung zurückkommt, und Quellenangaben können auf dem Weg verloren gehen. Öffne die Activity Map und schau nach, was der Child Agent tatsächlich durchsucht hat.“

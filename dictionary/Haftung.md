@@ -1,23 +1,25 @@
 ---
-description: Wer einsteht, wenn ein KI-Ergebnis falsch ist; in der Regel das Unternehmen oder die Person, die es verwendet, nicht der Anbieter
+description: Wer einsteht, wenn ein KI-Ergebnis falsch ist; in der Regel die Organisation oder die Person, die es verwendet, nicht der Anbieter
 english: Liability
 aliases: [Verantwortung, Prüfpflicht]
 ---
 
-Haftung bedeutet, wer für einen Schaden einsteht, der aus einem falschen KI-Ergebnis entsteht. Die Antwort überrascht viele: In der Regel ist es das Unternehmen oder die Person, die das Ergebnis verwendet hat, nicht der Anbieter des Werkzeugs. Wer eine KI-Antwort in ein Angebot, eine Kundenmail oder eine Entscheidung übernimmt, steht dafür so gerade, als hätte er sie selbst geschrieben.
+Haftung bedeutet, wer für einen Schaden einsteht, der aus einem falschen KI-Ergebnis entsteht. In der Regel ist es die Organisation oder die Person, die das Ergebnis verwendet hat, nicht der Anbieter des Werkzeugs. Wer eine KI-Antwort in ein Angebot, einen Bericht oder eine Entscheidung übernimmt, steht dafür so gerade, als hätte er sie selbst geschrieben.
 
-Der Grund liegt in den Nutzungsbedingungen. Die AGB von ChatGPT, Gemini, Claude und Microsoft Copilot sagen übereinstimmend, dass Ergebnisse fehlerhaft sein können, dass du sie prüfen musst und dass der Anbieter dafür nicht einsteht. Du nutzt das Werkzeug wie einen Taschenrechner, in den man auch falsche Zahlen eintippen kann. Eine Ausnahme bildet die Produkthaftung: Wenn ein KI-System selbst fehlerhaft ist und dadurch jemand zu Schaden kommt, kann der Hersteller haften. Die EU hat die Produkthaftungsregeln dafür erweitert, die Einzelheiten dazu sind Sache von Fachleuten.
+Der Grund liegt in den Nutzungsbedingungen. Microsoft hält für Copilot fest, wie andere Anbieter für ihre Assistenten, dass Ausgaben falsch sein können und dass du sie prüfen musst. Das Customer Copyright Commitment, das Microsoft Geschäftskunden gibt, ist eine enge Ausnahme für Ansprüche aus dem [Urheberrecht](./Urheberrecht.md), keine allgemeine Zusage, dass Inhalte stimmen. Eine weitere Ausnahme ist die Produkthaftung: Ist ein KI-System selbst fehlerhaft und kommt dadurch jemand zu Schaden, kann der Hersteller haften. Die EU hat ihre Produkthaftungsregeln auf Software und KI ausgeweitet.
 
-Für den Alltag zählt die Sorgfaltspflicht. Wer im Beruf Texte, Zahlen oder Bewertungen weitergibt, muss sie mit der üblichen Sorgfalt prüfen. Diese Pflicht ändert sich durch KI nicht. Eine [Halluzination](./Halluzination.md) im Kostenvoranschlag, ein erfundener Paragraph in einer Kündigung oder ein falscher Liefertermin in der Auftragsbestätigung sind rechtlich kein KI-Fehler, sondern ein Fehler der Person, die nicht geprüft hat. Deshalb ist [Human-in-the-Loop](./Human-in-the-Loop.md) keine Höflichkeit, sondern deine Absicherung. Intern regelt die [KI-Richtlinie](./KI-Richtlinie.md) meist, was vor dem Versand geprüft wird und wer freigibt.
+Im Alltag zählt die Sorgfaltspflicht. Wer Texte, Zahlen oder Einschätzungen weitergibt, muss sie mit der üblichen Sorgfalt prüfen. KI ändert an dieser Pflicht nichts. Eine [Halluzination](./Halluzination.md) wie ein erfundener Normenabschnitt in einem Auditbericht oder ein falsches Datum in einer Prüfbescheinigung ist rechtlich kein Fehler der KI, sondern ein Fehler der Person, die nicht geprüft hat. Deshalb ist [Human-in-the-Loop](./Human-in-the-Loop.md) keine Höflichkeit, sondern dein Schutz. Die [KI-Richtlinie](./KI-Richtlinie.md) regelt meist, was vor dem Versand geprüft wird und wer freigibt.
 
-Im Verhältnis zwischen Mitarbeitenden und Unternehmen haftet nach außen in der Regel das Unternehmen. Ob es intern auf Mitarbeitende zurückgreifen kann, hängt davon ab, ob jemand grob fahrlässig gehandelt hat, etwa indem er ein Werkzeug gegen die Richtlinie nutzte oder ein Ergebnis bewusst ungeprüft weitergab. Zwei weitere Felder haben eigene Einträge: Wer ein KI-Bild veröffentlicht, das einem fremden Werk zu nahe kommt, haftet nach dem [Urheberrecht](./Urheberrecht.md) selbst. Und der [EU AI Act](./EU AI Act.md) legt Pflichten für Betreiber bestimmter Systeme fest, etwa im Personalbereich.
+Dasselbe gilt für einen [Agenten](./Agent.md), den du baust. Gibt dein Agent einem Kunden eine falsche Auskunft oder verschickt er ein falsches Dokument, steht deine Organisation dafür ein. Jeder Agent braucht deshalb eine benannte verantwortliche Person, und alles, was das Haus verlässt, braucht eine Prüfung durch einen Menschen.
 
-Leitfäden von Bitkom und DIHK in Deutschland sowie von WKO und RTR in Österreich behandeln die Haftung in eigenen Kapiteln. Dieser Eintrag ersetzt keine Rechtsberatung. Bei konkreten Fällen, etwa einem Schaden beim Kunden, frag die Rechtsabteilung oder eine Kanzlei.
+Nach außen haftet in der Regel die Organisation, nicht die einzelne Mitarbeiterin. Ob sie intern Regress nehmen kann, hängt vom Grad des Verschuldens ab, etwa wenn jemand ein Werkzeug entgegen der Richtlinie nutzt oder ein ungeprüftes Ergebnis wissentlich weitergibt. Der [EU AI Act](./EU AI Act.md) legt zusätzlich Pflichten für Betreiber bestimmter Systeme fest, etwa im Personalbereich.
 
-_Typischer Irrtum:_ „Das hat die KI geschrieben, nicht ich.“ Vor Kunden, Gericht und Chef zählt das nicht. Wer das Ergebnis verwendet, verantwortet es.
+In Österreich geben die KI-Guidelines der WKO und die KI-Servicestelle der RTR Orientierung. Dieser Eintrag ist keine Rechtsberatung. Für konkrete Fälle fragst du die Rechtsabteilung.
+
+_Typischer Irrtum:_ „Das hat die KI geschrieben, nicht ich.“ Das zählt weder beim Kunden noch vor Gericht noch beim Chef. Wer das Ergebnis verwendet, verantwortet es.
 
 _Im Alltag:_
 
-> „Copilot hat im Angebot eine falsche Lieferfrist eingesetzt, der Kunde besteht jetzt darauf. Haftet Microsoft?“
+> „Copilot hat im Bericht ein falsches Prüfdatum eingesetzt, und der Kunde verlässt sich jetzt darauf. Haftet da nicht Microsoft?“
 >
-> „Nein, das Angebot ist von uns rausgegangen, also stehen wir dafür ein. Deshalb prüfen wir Fristen und Beträge vor dem Versand immer gegen das System.“
+> „Nein, der Bericht ist von uns rausgegangen, also stehen wir dafür ein. Deshalb gleichen wir Daten und Ergebnisse immer mit dem System ab, bevor etwas rausgeht.“

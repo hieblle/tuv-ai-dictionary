@@ -4,9 +4,9 @@
 
 The main dictionary explains what an agent is and how to work with one. This extension goes one step further: it is for people who assemble, test and run agents themselves, in Copilot Studio, Claude, ChatGPT or automation tools. The terms come from the documentation of Anthropic, OpenAI and Microsoft and from the Dictionary of AI Coding.
 
-As of: **November 2026**.
+As of: **December 2026**.
 
-In the [graph view](https://hieblle.github.io/tuv-ai-dictionary/?ext=agentic) the chapters of the extension can be shown via the chapter list in the bottom right.
+In the [graph view](https://hieblle.github.io/tuv-ai-dictionary/?ext=copilot_agentic) the chapters of the extension can be shown via the chapter list in the bottom right.
 
 ## Contents
 

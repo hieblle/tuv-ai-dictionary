@@ -8,14 +8,16 @@ A harness is the software around the language model that turns the model into an
 
 Think of it as the relationship between a skilled employee and their workplace. The [language model](./Sprachmodell.md) is the employee who thinks and writes. The harness is the workplace: the job description ([system prompt](./Systemprompt.md)), access to programs and data ([tool use](./Tool Use.md)), the rule for when an action needs an [approval](./Freigabe.md) first, and the routine that decides after each step what happens next. The harness calls the model, carries out what the model proposes and shows the model the result. Then the cycle starts again until the task is done.
 
-This explains why the same model performs differently in different products. Claude in a chat, Claude in an agent tool and a Copilot agent can run on the same model and still behave differently, because the harness provides other tools, other instructions and other limits. If you want to improve an agent, you usually work on the harness, not the model: better instructions, more suitable tools, stricter approvals.
+This explains why the same model performs differently in different products. Microsoft Copilot Chat, an agent from the Agent Builder and an agent from Copilot Studio can run on the same model and still behave differently, because the harness provides other tools, other instructions and other limits. If you want to improve an agent, you usually work on the harness, not the model: better instructions, more suitable tools, stricter approvals.
 
-You increasingly meet the term directly in the interface. In Copilot Studio you pick a harness when you create an agent, for example one for customer conversations or a general one (as of October 2026). That choice sets the basic equipment your agent gets before you add your own instructions and knowledge sources. The model behind it stays the same. [Compaction](./Compaction.md), the summarising of the history when the context window fills up, is also done by the harness and not by the model.
+In [Copilot Studio](./Copilot Studio.md) the word appears in the product itself. As of December 2026, Microsoft names three harnesses. The standard harness follows the topics and rules you define and suits predictable, rule-based agents. The Microsoft Copilot harness, which older material still calls the GitHub Copilot harness, takes a goal, breaks it into steps and tries another route when a step fails. It works with files, supports [skills](./Skill.md) and memory and runs each task in a [sandbox](./Sandbox.md). The Customer Conversation harness is built for customer conversations over chat and phone. The choice decides which features you get and how usage is billed, and an agent built on the Microsoft Copilot harness cannot be moved back to the standard harness. The details are under [Harness in Copilot Studio](./Harness in Copilot Studio.md). You choose the model separately.
+
+What happens to a long conversation is also the harness's job. Whether old messages are summarised ([compaction](./Compaction.md)) or simply dropped is decided by the harness, not by the model.
 
 _Common misconception:_ When an agent performs poorly, the model is rarely the reason. Usually the harness lacks the right tools or clear instructions.
 
 _In practice:_
 
-> “Copilot Studio wants me to choose a harness. What is that?”
+> “Copilot Studio offers several harnesses for my new agent. What is that?”
 >
-> “The basic setup around the model: tools, rules, approvals. You are choosing what kind of workplace your agent gets. The model is the same in all of them.”
+> “The basic setup around the model: tools, rules, the loop. For a lookup agent with clear rules the standard harness is enough. The Microsoft Copilot harness is for long, multi-step tasks, and there even testing can use up Copilot Credits.”

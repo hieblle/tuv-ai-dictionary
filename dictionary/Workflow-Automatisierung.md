@@ -1,23 +1,25 @@
 ---
-description: KI als Schritt in einen festen Ablauf einbauen, etwa mit Power Automate, Zapier, n8n oder Copilot Studio
+description: KI als Schritt in einen festen Ablauf einbauen, etwa mit Power Automate oder einem Agent Flow in Copilot Studio
 english: Workflow automation
-aliases: [Automatisierung, Power Automate]
+aliases: [Automatisierung, Power Automate, Agent Flow, Flow]
 ---
 
-Workflow-Automatisierung bedeutet, KI in einen festen Ablauf einzubauen, der ohne dein Zutun startet und durchläuft. Werkzeuge dafür sind Power Automate, Zapier, n8n oder Copilot Studio.
+Workflow-Automatisierung heißt, KI in einen festen Ablauf einzubauen, der ohne dein Zutun startet und durchläuft. In der Microsoft-Welt sind die Werkzeuge dafür Power Automate und die Flows in Copilot Studio.
 
-Ein Workflow hat immer dieselben Bausteine. Der Trigger ist das Ereignis, das den Ablauf startet: eine neue Mail im Postfach, ein abgeschicktes Formular, eine Datei landet in einem Ordner, jeden Montag um acht Uhr. Dann folgen Schritte, die nacheinander ausgeführt werden. Einer davon ist der KI-Schritt, etwa „fasse den Mailtext zusammen“, „ordne die Anfrage einer Kategorie zu“ oder „entwirf eine Antwort“. Am Ende steht die Ausgabe: ein Eintrag in einer Liste, eine Nachricht in Teams, eine Mail an die zuständige Person.
+Ein Workflow hat drei Bausteine. Der Auslöser (Trigger) ist das Ereignis, das ihn startet: eine neue Mail, ein abgeschicktes Formular, eine Datei, die in einem Ordner landet, jeden Montag um acht, oder der Aufruf durch einen Agenten. Dann folgen Aktionen, die nacheinander ausgeführt werden. Eine davon kann ein KI-Schritt sein, etwa „ordne die Anfrage einer Kategorie zu“. Am Ende steht die Ausgabe: ein Eintrag in einer Liste, eine Nachricht in Teams, eine Mail.
 
-Ein Beispiel aus der Verwaltung: Jede Rechnung, die im Postfach „rechnungen@“ ankommt, löst den Workflow aus. Ein Schritt speichert den Anhang in SharePoint. Der KI-Schritt liest Lieferant, Betrag und Fälligkeit aus und schreibt sie in eine Liste. Ein weiterer Schritt schickt der Buchhaltung eine Teams-Nachricht. So wird aus einem Chat, in dem du jede Rechnung einzeln hochlädst, ein Prozess, der von selbst läuft.
+Ein Beispiel: Jede Zertifizierungsanfrage, die über ein Formular eingeht, löst den Workflow aus. Der KI-Schritt liest Unternehmen, Norm und Zahl der Standorte aus. Eine Regel prüft, ob alle Pflichtfelder ausgefüllt sind, eine weitere berechnet die Audittage aus einer Tabelle. Dann bekommt die leitende Auditorin eine Genehmigungsanfrage. Nur das Auslesen ist KI, der Rest sind Regeln.
 
-Der Unterschied zum [Agenten](./Agent.md) liegt in der Planung. Ein Workflow hat einen festen Ablauf, den ein Mensch vorher gebaut hat. Die KI entscheidet nur innerhalb ihres einen Schritts. Ein Agent plant den Ablauf selbst und wählt bei jedem Schritt, was als Nächstes sinnvoll ist. Workflows sind damit vorhersehbarer, günstiger und leichter zu prüfen. Agenten sind flexibler, aber schwerer zu kontrollieren. Für wiederkehrende, gleichförmige Aufgaben passt der Workflow, für Aufgaben mit jedes Mal anderem Weg eher der Agent. Beides lässt sich kombinieren: Ein Workflow kann als einen Schritt einen Agenten aufrufen, den du im [Agent Builder](./Agent Builder.md) gebaut hast.
+Wo du das baust (Stand Dezember 2026): Power Automate ist das allgemeine Automatisierungswerkzeug mit einem großen Katalog an Connectors. In Copilot Studio heißt dieselbe Art von Automatisierung Agent Flow, und ein Agent kann ihn als Werkzeug aufrufen. Die neuere Copilot-Studio-Oberfläche bringt zusätzlich Workflows auf einer überarbeiteten Arbeitsfläche. Die Idee ist bei allen dreien dieselbe. Lizenz und Abrechnung unterscheiden sich, frag also deinen Admin, bevor du dich entscheidest.
 
-Beim Bauen eines Workflows mit KI-Schritt lohnt sich dieselbe Sorgfalt wie beim [Prompt Engineering](./Prompt Engineering.md). Der KI-Schritt bekommt einen festen Prompt, der für alle Eingaben gelten muss. Teste ihn mit zehn echten Beispielen, bevor der Workflow live geht, und baue einen Prüfschritt ein, wenn die Ausgabe Folgen hat. Was im Chat ein kleiner Fehler ist, wiederholt sich im Workflow hundertfach. Im Unternehmen ist das die Abwägung zwischen Augmentation und voller Automatisierung.
+Der Unterschied zum [Agenten](./Agent.md) liegt in der Planung. Ein Workflow hat eine feste Abfolge, die ein Mensch vorher gebaut hat, und die KI entscheidet nur innerhalb ihres einen Schritts. Ein Agent plant die Abfolge selbst. Workflows sind deshalb berechenbarer und leichter zu prüfen. Eine Faustregel: Wenn jemand die Regel aufschreiben kann, gehört sie in einen Flow, nicht in einen Prompt. Beides lässt sich gut kombinieren: Der Agent versteht die Anfrage, der Flow ist der Motor dahinter. Mehr unter [Agent Builder](./Agent Builder.md).
 
-_Typischer Irrtum:_ Ein Workflow mit KI-Schritt ist kein Agent, auch wenn Produkte ihn so nennen. Der Ablauf ist festgelegt, die KI füllt nur eine Lücke darin aus.
+Der KI-Schritt braucht sorgfältiges [Prompt Engineering](./Prompt Engineering.md): Sein fester Prompt muss für alle Eingaben funktionieren. Teste ihn mit zehn echten Beispielen, bevor der Workflow live geht, und bau einen Prüfschritt ein, wenn die Ausgabe Folgen hat.
+
+_Typischer Irrtum:_ Ein Workflow mit KI-Schritt ist kein Agent, auch wenn Produkte das so nennen. Die Abfolge ist fest, die KI füllt nur eine Lücke darin.
 
 _Im Alltag:_
 
-> „Ich lade jeden Tag zwanzig Rechnungen in Copilot und lasse mir Betrag und Fälligkeit raussuchen. Geht das nicht automatisch?“
+> „Ich lade jeden Tag zwanzig Laborberichte in Copilot hoch und lasse die Messwerte auslesen. Geht das nicht automatisch?“
 >
-> „Bau dir dafür einen Workflow in Power Automate. Trigger ist die neue Mail, der KI-Schritt liest die Daten aus, die Ausgabe geht in eine Liste. Dann musst du nur noch prüfen.“
+> „Bau dafür einen Flow. Auslöser ist die neue Datei im Ordner, der KI-Schritt liest die Werte aus, die Ausgabe geht in eine Liste. Dann musst du nur noch kontrollieren.“

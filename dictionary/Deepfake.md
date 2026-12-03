@@ -17,6 +17,6 @@ _Typischer Irrtum:_ „Ich erkenne meine Chefin an der Stimme.“ Genau darauf s
 
 _Im Alltag:_
 
-> „Der Geschäftsführer hat mich gerade angerufen, wir sollen heute noch 80.000 Euro an einen neuen Lieferanten überweisen, er sitzt gleich im Flieger.“
+> „Der Geschäftsführer hat mich gerade angerufen, wir sollen heute noch eine hohe Summe an einen neuen Lieferanten überweisen, er sitzt gleich im Flieger.“
 >
 > „Das kann ein Deepfake sein, genau so läuft CEO-Fraud. Ruf ihn auf seiner normalen Handynummer zurück, und ohne zweite Freigabe geht sowieso nichts raus.“

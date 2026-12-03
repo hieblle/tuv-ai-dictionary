@@ -1,25 +1,25 @@
 ---
-description: Microsofts Werkzeug zum Bauen, Testen und Veröffentlichen von Agenten mit Wissen, Tools und Kanälen, früher Power Virtual Agents
+description: Microsofts Low-Code-Werkzeug zum Bauen, Testen und Veröffentlichen von Agenten und Workflows, früher Power Virtual Agents
 english: Microsoft Copilot Studio
 aliases: [Microsoft Copilot Studio, Power Virtual Agents, PVA]
 ---
 
-Copilot Studio ist Microsofts Werkzeug zum Bauen von [Agenten](./Agent.md), die mehr können als Fragen beantworten. Du arbeitest in einer grafischen Oberfläche, meist ohne Code, und legst fest, was der Agent weiß, was er tun darf, wie er sich verhält und wo Nutzer ihn erreichen. Das Produkt hieß bis 2023 Power Virtual Agents und gehört technisch zur Power Platform.
+Copilot Studio ist Microsofts Werkzeug für [Agenten](./Agent.md), die mehr können als Fragen beantworten. Du arbeitest in einer grafischen Oberfläche unter copilotstudio.microsoft.com, weitgehend ohne Code, und legst fest, was der Agent weiß, was er tun darf, wie er sich verhält und wo man ihn erreicht. Bis 2023 hieß das Produkt Power Virtual Agents.
 
-Vier Bausteine machen einen Agenten in Copilot Studio aus. [Knowledge](./Knowledge.md) sind die Wissensquellen, aus denen er antwortet: SharePoint, Dateien, Websites, Datenbanken, angebundene Fachsysteme. [Tools](./Tools.md) sind die Fähigkeiten, mit denen er handelt: ein Ticket anlegen, einen Datensatz suchen, eine Mail schicken, einen Workflow starten. Früher hießen sie Actions, davor Plugins. [Topics](./Topics.md) sind vorgezeichnete Gesprächsabläufe für Fälle, die immer gleich laufen sollen, etwa eine Urlaubsanfrage mit festen Rückfragen. Und [Channels](./Channels.md) sind die Orte, an denen der fertige Agent läuft: Teams, Microsoft Copilot, eine Website, SharePoint, ein Messenger oder das Telefon. Dazu kommen die [Instructions](./Instructions.md), die das Verhalten in normaler Sprache beschreiben.
+Ein Agent besteht aus wenigen Bausteinen. [Instructions](./Instructions.md) beschreiben seine Aufgabe in normaler Sprache. [Knowledge](./Knowledge.md) sind die Quellen, aus denen er antwortet: SharePoint, Dateien, Websites, angebundene Fachsysteme. [Tools](./Tools.md) sind das, womit er handelt: einen Datensatz nachschlagen, ein Ticket anlegen, eine Mail senden, einen [Agent Flow](./Agent Flows.md) starten. Ein [Trigger](./Trigger.md) lässt ihn von selbst loslegen, zum Beispiel wenn eine Mail eintrifft. [Topics](./Topics.md) sind fest gebaute Gesprächsabläufe für die wenigen Fälle, die immer gleich laufen müssen. Und [Channels](./Channels.md) sind die Orte, an denen der fertige Agent läuft: Teams und Microsoft Copilot, SharePoint, eine Website.
 
-Der Ablauf im Alltag: Du legst den Agenten an, schreibst die Anweisungen, hängst Wissen an, fügst Tools hinzu, testest im Testfenster, veröffentlichst und verbindest einen Kanal. Danach siehst du in der Auswertung, welche Fragen der Agent nicht beantworten konnte, und besserst nach. Ein Agent ist kein Projekt mit Ende, sondern braucht jemanden, der ihn pflegt.
+Der Ablauf im Alltag: Agent anlegen, Anweisungen schreiben, Wissen und Tools hinzufügen, im Testbereich ausprobieren, veröffentlichen und einen Kanal anbinden.
 
-Die Abgrenzung zum [Agent Builder in Copilot](./Agent Builder in Copilot.md) ist eine Frage der Reichweite. Der Agent Builder reicht für Frage-Antwort-Agenten für dich und dein Team. Copilot Studio nimmst du, wenn der Agent handeln soll, Fachsysteme anbindet, für eine Abteilung oder für Kunden gedacht ist, zeitgesteuert oder durch Ereignisse von selbst loslaufen soll oder einen geregelten Weg von Test nach Produktion braucht.
+Stand Dezember 2026 läuft alles, was du baust, auf einer von drei Laufzeitumgebungen, den Harnesses ([Harness in Copilot Studio](./Harness in Copilot Studio.md)). Der Standard-Harness ist der etablierte Weg mit Topics, Triggern und Agent Flows. Der Microsoft-Copilot-Harness ist der neuere für lange, mehrstufige Aufgaben mit Dateien. In älteren Unterlagen heißt er auch GitHub-Copilot-Harness. Der Customer-Conversation-Harness ist für Kundenservice per Chat und Telefon gedacht. Die Wahl wirkt sich auf die Kosten aus: Auf dem Microsoft-Copilot-Harness verbrauchen schon Bauen und Testen [Copilot Credits](./Copilot Credits.md). Um auf dem Standard-Harness zu arbeiten, schaltest du in der Oberfläche „New experience“ aus.
 
-Seit 2026 unterscheidet Microsoft in Copilot Studio mehrere Laufzeiten, sogenannte Harnesses. Die klassische Laufzeit arbeitet mit Topics und Agent Flows. Eine neuere ist für lange, mehrstufige Aufgaben mit Dateien gedacht und wird nach Verbrauch abgerechnet, schon beim Bauen. Welche Laufzeit du wählst, bestimmt Funktionsumfang und Kosten.
+Der [Agent Builder in Copilot](./Agent Builder in Copilot.md) reicht für Frage-Antwort-Agenten für dich und dein Team. Copilot Studio nimmst du, wenn der Agent in anderen Systemen handeln, eine Abteilung oder Kunden bedienen oder von selbst starten soll, oder wenn er einen geregelten Weg vom Test in den Betrieb braucht.
 
-Lizenz: Für Nutzer mit [Microsoft Copilot](./Microsoft Copilot.md)-Lizenz sind Agenten aus Copilot Studio in Copilot, Teams und SharePoint weitgehend enthalten. Für alle anderen Fälle rechnet Microsoft in Copilot Credits ab, vorausbezahlt oder nach Verbrauch. Admins steuern über das Power Platform Admin Center, welche Verbindungen und Kanäle erlaubt sind.
+Zur Lizenz: Mit der kostenpflichtigen Copilot-Lizenz kannst du in Copilot Studio bauen. Für lizenzierte Nutzer sind Agenten auf dem Standard-Harness in Copilot Chat, Teams und SharePoint enthalten. Alles andere wird in Copilot Credits abgerechnet. Mit einer Testlizenz kannst du bauen und testen, aber nicht veröffentlichen.
 
-_Typischer Irrtum:_ „Ohne Code“ heißt nicht „ohne Aufwand“. Ein Agent mit Tools und Fachsystemen braucht klare Anforderungen, Tests mit echten Fällen, Berechtigungen und einen Verantwortlichen für den Betrieb, genau wie andere Software.
+_Typischer Irrtum:_ „No Code“ heißt nicht „kein Aufwand“. Ein Agent mit Tools braucht klare Anforderungen, Tests mit echten Fällen, Berechtigungen und jemanden, der für den Betrieb verantwortlich ist, wie jede andere Software.
 
 _Im Alltag:_
 
-> „Die IT sagt, unser HR-Agent soll in Copilot Studio gebaut werden, nicht im Agent Builder. Warum der Aufwand?“
+> „Warum soll unser Zertifikats-Agent in Copilot Studio gebaut werden und nicht im Agent Builder?“
 >
-> „Weil er Urlaubsanträge ins HR-System schreiben soll. Dafür braucht er ein Tool, und das gibt es nur in Copilot Studio. Reines Nachschlagen im Handbuch hätte der Agent Builder geschafft.“
+> „Weil er den Zertifikatsstatus in unserem System nachschlagen und eine Aufgabe anlegen soll, wenn eines abläuft. Dafür braucht er Tools und einen Trigger, und die gibt es nur in Copilot Studio.“

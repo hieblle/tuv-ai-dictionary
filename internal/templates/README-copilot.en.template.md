@@ -4,9 +4,9 @@
 
 This extension is for people who actively work with Microsoft Copilot, build their own agents in Copilot Studio, or roll out and manage Copilot in a company. It builds on the general terms in the main dictionary and links to them.
 
-Microsoft renames products and features frequently. This extension reflects the state as of **November 2026**. If you spot an outdated name, please open an issue or pull request.
+Microsoft renames products and features frequently. This extension reflects the state as of **December 2026**. If you spot an outdated name, please open an issue or pull request.
 
-In the [graph view](https://hieblle.github.io/tuv-ai-dictionary/?ext=copilot) the chapters of the extension can be shown via the chapter list in the bottom right. The Copilot terms then attach to the general network.
+In the [graph view](https://hieblle.github.io/tuv-ai-dictionary/?ext=copilot) this add-on is shown by default; its chapters can be hidden and shown via the chapter list in the bottom right. The Copilot terms then attach to the general network.
 
 ## Contents
 

@@ -1,22 +1,23 @@
 ---
-description: Werkzeuge, mit denen Fachabteilungen eigene Agenten ohne Programmieren zusammenstellen, etwa Copilot Studio oder GPT Builder
-aliases: [Copilot Studio, No-Code-Agent, GPT Builder]
+description: Werkzeuge, mit denen Fachabteilungen eigene Agenten ohne Programmieren zusammenstellen, in Microsoft Copilot oder Copilot Studio
+english: Agent builder
+aliases: [No-Code-Agent, Low-Code-Agent, Agenten-Baukasten]
 ---
 
-Ein Agent Builder ist ein Werkzeug, mit dem du einen eigenen [Agenten](./Agent.md) zusammenklickst, ohne zu programmieren. Du beschreibst in normaler Sprache, was der Agent tun soll, hängst Wissen an und wählst aus, auf welche Systeme er zugreifen darf.
+Ein Agent Builder ist ein Werkzeug, mit dem du einen eigenen [Agenten](./Agent.md) zusammenstellst, ohne Code zu schreiben. Du beschreibst in normaler Sprache, was er tun soll, hängst Wissen an und wählst aus, worauf er zugreifen darf.
 
-Die bekanntesten Beispiele: In Microsoft 365 Copilot gibt es den Agent Builder direkt im Chat für einfache Agenten und Copilot Studio für größere mit Anbindung an Firmensysteme. ChatGPT hat den GPT Builder, mit dem du Custom GPTs anlegst. Bei Claude erfüllen Projekte eine ähnliche Rolle, ergänzt um Skills und [Connectors](./Connector.md). Die Oberflächen sehen unterschiedlich aus, abgefragt wird überall dasselbe.
+Microsoft bietet zwei davon, und die Wahl zwischen ihnen ist die erste Entscheidung (Stand Dezember 2026). Der Agent Builder sitzt direkt in Microsoft Copilot: „New agent“ („Neuer Agent“) wählen, im Gespräch beschreiben, was du brauchst, oder die Registerkarte Configure („Konfigurieren“) ausfüllen, ausprobieren und teilen. Er ist für Assistenten über ein paar Dokumente oder Websites gedacht, für dich oder dein Team. In anderen Systemen handeln kann er nicht: keine Tickets, keine Flows, keine Trigger. Copilot Studio ist die größere Werkstatt. Dort bekommt ein Agent Werkzeuge, kann bei einem Ereignis starten und wird in Teams oder Microsoft Copilot veröffentlicht. Ein sinnvoller Weg: Probier die Aufgabe zuerst als Prompt in Copilot Chat. Wenn du sie jede Woche mit denselben Dokumenten wiederholst, nimm den Agent Builder. Wechsle zu Copilot Studio, wenn der Agent handeln, von selbst starten oder eine ganze Abteilung bedienen soll.
 
-Konfiguriert werden vier Dinge. Erstens die Anweisungen, also der [Systemprompt](./Systemprompt.md): Wer ist der Agent, welche Aufgabe hat er, in welchem Ton antwortet er, was soll er nicht tun. Zweitens das Wissen: hochgeladene Dateien, ein SharePoint-Ordner, eine Website, aus denen der Agent seine Antworten holt. Drittens die Tools ([Tool Use](./Tool Use.md)), also was der Agent tun darf: nur antworten, in Outlook suchen, ein Ticket anlegen, einen [Workflow](./Workflow-Automatisierung.md) starten. Viertens die [Freigaben](./Freigabe.md): welche Aktionen er allein ausführt, wo er fragt, und wer im Unternehmen den fertigen Agenten überhaupt nutzen darf.
+Egal in welchem Werkzeug, eingestellt wird dasselbe. Erstens die Anweisungen, also der [Systemprompt](./Systemprompt.md): für wen der Agent da ist, was seine Aufgabe ist, wie er antwortet, was er bei Unsicherheit tut. Zweitens das Wissen: Dateien, ein SharePoint-Ordner, eine Website, aus denen der Agent seine Antworten zieht. Drittens, in Copilot Studio, die Werkzeuge ([Tool Use](./Tool Use.md)): was der Agent tun darf, vom Nachschlagen eines Datensatzes bis zum Start eines [Workflows](./Workflow-Automatisierung.md). Viertens [Freigaben](./Freigabe.md) und Teilen: wo er erst fragt und wer ihn nutzen darf.
 
-Typische erste Agenten in Fachabteilungen sind Nachschlage-Agenten. HR baut einen Agenten, der Fragen zu Urlaub, Reisekosten und Elternzeit aus dem Mitarbeiterhandbuch beantwortet. Der Vertrieb baut einen, der Produktdaten und Preislisten kennt und Angebotstexte entwirft. Die Verwaltung baut einen, der erklärt, wie man Bestellungen im Einkaufssystem anlegt. Alle drei brauchen nur Anweisungen und Wissen, keine Tools, und sind an einem Nachmittag fertig.
+Typische erste Agenten sind Auskunftsagenten: einer für Fragen zur Audit-Checkliste, einer für die Reisekostenrichtlinie, einer fürs Onboarding. Sie brauchen nur Anweisungen und Wissen und sind an einem Nachmittag fertig.
 
-Typische Fehler wiederholen sich ebenso. Zu viel Wissen auf einmal, sodass der Agent veraltete und aktuelle Dokumente mischt. Keine Anweisung, was er bei Unsicherheit tun soll, sodass er lieber [halluziniert](./Halluzination.md), als zu sagen „das steht nicht in meinen Unterlagen“. Zu breite Zugriffsrechte, sodass der Agent Dateien sieht, die nicht alle Nutzer sehen dürften. Und kein Verantwortlicher, der den Agenten pflegt, wenn sich das Handbuch ändert. Vor der Veröffentlichung im Team hilft ein Test in der Sandbox mit zwanzig echten Fragen aus dem Alltag.
+Auch die typischen Fehler wiederholen sich. Zu viel Wissen auf einmal, sodass der Agent veraltete und aktuelle Dokumente mischt. Keine Anweisung für den Fall, dass er unsicher ist, sodass er lieber [halluziniert](./Halluzination.md), als zu sagen: „Das steht nicht in meinen Unterlagen.“ Und niemand, der den Agenten pflegt, wenn sich die Checkliste ändert. Teste vor dem Teilen mit echten Fragen, auch mit einer, die außerhalb seines Themas liegt.
 
-_Typischer Irrtum:_ Ein Agent aus dem Builder ist nicht automatisch sicher, nur weil die IT das Produkt freigegeben hat. Wer ihn baut, entscheidet über Wissen und Rechte und trägt dafür die Verantwortung.
+_Typischer Irrtum:_ Ein Agent aus dem Baukasten ist nicht automatisch sicher, nur weil die IT das Produkt freigegeben hat. Wer ihn baut, entscheidet über Wissen und Teilen und verantwortet das.
 
 _Im Alltag:_
 
-> „Ich würde gern einen Agenten für die häufigsten HR-Fragen bauen. Muss ich dafür die IT bemühen?“
+> „Ich möchte einen Agenten für die häufigsten Fragen zu unserer Audit-Checkliste bauen. Brauche ich dafür Copilot Studio?“
 >
-> „Für den Anfang nicht. Nimm den Agent Builder in Copilot, lade das Mitarbeiterhandbuch hoch und schreib rein, dass er bei Unsicherheit auf HR verweisen soll. Teste ihn mit den Fragen aus der letzten Woche.“
+> „Für den Anfang nicht. Nimm den Agent Builder in Copilot, füg die Checkliste aus SharePoint hinzu und schreib rein, dass er bei Unsicherheit an die leitende Auditorin verweisen soll. Teste ihn mit den Fragen der letzten Woche.“

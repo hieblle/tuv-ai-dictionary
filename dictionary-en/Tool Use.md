@@ -6,18 +6,20 @@ aliases: [Function calling, Tools, Werkzeugnutzung, Tool calling]
 
 Tool use (also called function calling) means that an AI does not just write text but can do things itself: search the web, calculate, read a file, send an email or run a program.
 
-The mechanics are simpler than they sound. The [language model](./Sprachmodell.md) itself cannot execute anything. It can only produce text. So it writes a call in an agreed format, for example: “Search SharePoint for quote monitors 2026.” The software around it recognises this call, actually runs the search and returns the result to the model as text. The model reads the result and decides how to proceed. Usually all you see of this is a note like “Searching SharePoint” or “Running calculation”.
+The [language model](./Sprachmodell.md) itself cannot execute anything. It can only produce text. So it writes a call in an agreed format, for example: “Search SharePoint for calibration certificates 2026.” The software around it recognises this call, runs the search and returns the result to the model as text. The model reads it and decides how to proceed. Usually all you see is a note that Copilot is searching or analysing.
 
-This back and forth is what separates tool use from plain answering. Without a tool, the model guesses what is in your quote. With a tool, it reads the file. Without a tool, it does arithmetic in its head and sometimes gets it wrong. With a tool, it calls a calculator. That is why the risk of a [hallucination](./Halluzination.md) drops when the AI has tools that reach real data.
+Without a tool, the model guesses what is in your report. With a tool, it reads the file. Without a tool, it does arithmetic in its head and sometimes gets it wrong. With a tool, it writes a small program and lets that calculate. That is why the risk of a [hallucination](./Halluzination.md) drops when tools reach real data.
 
-In everyday work you see tool use in Microsoft 365 Copilot when it draws on emails, calendar or files. ChatGPT uses web search, code execution and connected apps. Claude reads files, accesses [connectors](./Connector.md) and can work with connected systems. Which tools are available depends on the product, the license and the approvals from your IT department. The standard plug for such connections is called MCP. A tool gives access to a system, a skill gives the agent the instructions for using it sensibly.
+In Microsoft Copilot you see tool use when Copilot searches the web, draws on your emails and files, runs code to analyse an Excel file or generates an image. In Copilot Studio, Tools is the name of a whole page (as of December 2026). There you give your [agent](./Agent.md) connector actions such as “send an email” or “create an item”, agent flows with several fixed steps, saved prompts, or an MCP server, a standard way for a system to publish its tools. More under [connector](./Connector.md). Which tools are available depends on the licence and on what your admin allows.
 
-Tools also widen the room for error. A model can pick the wrong tool, pass the wrong details or misread the result. If a tool writes to the outside world, say an email or a database entry, the error is no longer just a sentence on the screen. That is why good products ask before such actions or let the agent work in a sandbox first.
+One detail decides whether a tool is used at all: the agent chooses tools by their names and descriptions. A tool called “Create IT ticket”, described as “use when the user reports a technical problem”, gets chosen. One called “Flow1” is not.
 
-_Common misconception:_ When ChatGPT or Copilot “searched the web”, that was not the model itself. The model phrased a search request, a program ran the search, and the model read the hits.
+Tools also widen the room for error. A model can pick the wrong tool, pass the wrong details or misread the result. If a tool writes, say an email or a record, the error is no longer just a sentence on the screen. That is why a tool in Copilot Studio can be set to ask the user before it runs, see [approval](./Freigabe.md).
+
+_Common misconception:_ When Copilot “searched the web”, that was not the model itself. The model phrased a search request, a program ran the search, and the model read the hits.
 
 _In practice:_
 
 > “Copilot just calculated the total from three Excel files for me. Can it really do that, or did it guess?”
 >
-> “If it shows next to the answer that it read the files and did the calculation, that was tool use. Then it is usually right. Without that note, I would be careful.”
+> “If it shows that it read the files and ran code for the calculation, that was tool use. Then it is usually right. Without that, I would recalculate one row.”
